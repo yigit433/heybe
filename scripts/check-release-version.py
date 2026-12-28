@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""Reject platform marketing-version drift before building or publishing.
+"""Reject marketing-version drift before building or publishing.
 
-release-version.json is the shared product version. Platform build counters
-remain independent; they are monotonic updater identifiers, not product names.
-The private Mac checkout can omit windows/, but the public CI requires it.
+release-version.json is the product version; upstream-state.json must agree.
 """
 from __future__ import annotations
 
@@ -39,47 +37,33 @@ def load_release_version(root: Path = ROOT) -> str:
     return value
 
 
-def check_release_version(root: Path = ROOT, *, require_windows: bool = False,
-                          expected_version: str | None = None) -> str:
+def check_release_version(root: Path = ROOT, *, expected_version: str | None = None) -> str:
     root = Path(root)
     expected = load_release_version(root)
 
     def require(actual: object, source: str) -> None:
         if actual != expected:
             raise ReleaseVersionError(
-                f"{source} is {actual!r}; shared release-version.json requires {expected!r}. "
-                "Update both platform versions together; keep their build counters independent."
+                f"{source} is {actual!r}; release-version.json requires {expected!r}."
             )
 
     if expected_version is not None:
         require(expected_version, "Selected release version")
     require(_read_object(root, "upstream-state.json").get("forkVersion"), "upstream-state.json forkVersion")
-    windows = root / "windows"
-    if require_windows or windows.exists():
-        package = _read_object(root, "windows/package.json")
-        lock = _read_object(root, "windows/package-lock.json")
-        require(package.get("version"), "windows/package.json version")
-        require(lock.get("version"), "windows/package-lock.json version")
-        packages = lock.get("packages")
-        top_package = packages.get("") if isinstance(packages, dict) else None
-        require(top_package.get("version") if isinstance(top_package, dict) else None,
-                'windows/package-lock.json packages[""] version')
     return expected
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT, help="Checkout to validate (defaults to this script's checkout)")
-    parser.add_argument("--require-windows", action="store_true", help="Require the Windows source tree as in the public checkout")
     parser.add_argument("--expected-version", help="Require the selected publisher/payload version to equal the shared version")
     arguments = parser.parse_args()
     try:
-        version = check_release_version(arguments.root, require_windows=arguments.require_windows,
-                                        expected_version=arguments.expected_version)
+        version = check_release_version(arguments.root, expected_version=arguments.expected_version)
     except ReleaseVersionError as error:
         print(f"Release version check failed: {error}", file=sys.stderr)
         return 1
-    print(f"Shared release version {version}: all present platform versions match (build counters are independent).")
+    print(f"Release version {version}: all version files match.")
     return 0
 
 

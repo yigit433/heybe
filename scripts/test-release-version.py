@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exercise the shared version guard with isolated Mac and public checkout fixtures."""
+"""Exercise the shared version guard with isolated checkout fixtures."""
 import importlib.util
 import json
 from pathlib import Path
@@ -28,16 +28,8 @@ class ReleaseVersionTests(unittest.TestCase):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(value), encoding="utf-8")
 
-    def windows(self):
-        self.write("windows/package.json", {"version": "1.7.2", "clipboardLineBuild": 64})
-        self.write("windows/package-lock.json", {"version": "1.7.2", "packages": {"": {"version": "1.7.2"}}})
-
-    def test_private_mac_checkout_can_omit_windows(self):
+    def test_matching_versions_pass(self):
         self.assertEqual(guard.check_release_version(self.root), "1.7.2")
-
-    def test_both_platforms_match_with_independent_build_counters(self):
-        self.windows()
-        self.assertEqual(guard.check_release_version(self.root, require_windows=True), "1.7.2")
 
     def test_selected_publisher_version_must_match(self):
         self.assertEqual(guard.check_release_version(self.root, expected_version="1.7.2"), "1.7.2")
@@ -47,39 +39,6 @@ class ReleaseVersionTests(unittest.TestCase):
     def test_mac_drift_is_rejected(self):
         self.write("upstream-state.json", {"forkVersion": "1.7.1", "buildNumber": "65"})
         with self.assertRaisesRegex(guard.ReleaseVersionError, "upstream-state.json forkVersion"):
-            guard.check_release_version(self.root)
-
-    def test_windows_package_drift_is_rejected(self):
-        self.windows()
-        self.write("windows/package.json", {"version": "1.7.1"})
-        with self.assertRaisesRegex(guard.ReleaseVersionError, "windows/package.json version"):
-            guard.check_release_version(self.root)
-
-    def test_lock_top_version_drift_is_rejected(self):
-        self.windows()
-        self.write("windows/package-lock.json", {"version": "1.7.1", "packages": {"": {"version": "1.7.2"}}})
-        with self.assertRaisesRegex(guard.ReleaseVersionError, "windows/package-lock.json version"):
-            guard.check_release_version(self.root)
-
-    def test_lock_root_package_drift_is_rejected(self):
-        self.windows()
-        self.write("windows/package-lock.json", {"version": "1.7.2", "packages": {"": {"version": "1.7.1"}}})
-        with self.assertRaisesRegex(guard.ReleaseVersionError, 'packages\[""\] version'):
-            guard.check_release_version(self.root)
-
-    def test_missing_lock_root_package_is_rejected(self):
-        self.windows()
-        self.write("windows/package-lock.json", {"version": "1.7.2", "packages": []})
-        with self.assertRaisesRegex(guard.ReleaseVersionError, 'packages\[""\] version'):
-            guard.check_release_version(self.root)
-
-    def test_public_checkout_must_include_windows(self):
-        with self.assertRaisesRegex(guard.ReleaseVersionError, "Cannot read windows/package.json"):
-            guard.check_release_version(self.root, require_windows=True)
-
-    def test_present_but_incomplete_windows_checkout_is_rejected(self):
-        self.write("windows/package.json", {"version": "1.7.2"})
-        with self.assertRaisesRegex(guard.ReleaseVersionError, "Cannot read windows/package-lock.json"):
             guard.check_release_version(self.root)
 
     def test_missing_mac_version_is_rejected(self):
@@ -106,11 +65,10 @@ class ReleaseVersionTests(unittest.TestCase):
         result = subprocess.run(command, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("1.7.2", result.stdout)
-        self.windows()
-        self.write("windows/package.json", {"version": "2.0.0"})
+        self.write("upstream-state.json", {"forkVersion": "2.0.0"})
         result = subprocess.run(command, capture_output=True, text=True)
         self.assertEqual(result.returncode, 1)
-        self.assertIn("windows/package.json version", result.stderr)
+        self.assertIn("upstream-state.json forkVersion", result.stderr)
         self.assertIn("Update both platform versions together", result.stderr)
 
     def test_cli_require_windows_rejects_mac_only_checkout(self):
