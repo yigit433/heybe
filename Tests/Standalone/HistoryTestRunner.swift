@@ -93,9 +93,28 @@ func XCTAssertNil(_ value: @autoclosure () throws -> Any?, _ message: String = "
 }
 
 func XCTAssertThrowsError<T>(_ value: @autoclosure () throws -> T, _ message: String = "",
-    file: StaticString = #filePath, line: UInt = #line) {
+    file: StaticString = #filePath, line: UInt = #line, _ inspect: (Error) -> Void = { _ in }) {
     do { _ = try value(); fail("Expected an error \(message)", file: file, line: line) }
-    catch { }
+    catch { inspect(error) }
+}
+
+/// A skipped case is reported as skipped, never as passed or failed.
+struct XCTSkip: Error {
+    let message: String
+    init(_ message: String = "") { self.message = message }
+}
+
+func XCTSkipIf(_ condition: Bool, _ message: String = "") throws {
+    if condition { throw XCTSkip(message) }
+}
+
+func XCTAssertGreaterThanOrEqual<T: Comparable>(_ actual: @autoclosure () throws -> T,
+    _ expected: @autoclosure () throws -> T, _ message: String = "",
+    file: StaticString = #filePath, line: UInt = #line) {
+    do {
+        let a = try actual(), b = try expected()
+        if !(a >= b) { fail("\(a) is not greater than or equal to \(b) \(message)", file: file, line: line) }
+    } catch { fail("Unexpected error: \(error) \(message)", file: file, line: line) }
 }
 
 func XCTAssertNotNil(_ value: @autoclosure () throws -> Any?, _ message: String = "",
@@ -104,7 +123,8 @@ func XCTAssertNotNil(_ value: @autoclosure () throws -> Any?, _ message: String 
     catch { fail("Unexpected error: \(error) \(message)", file: file, line: line) }
 }
 
-func XCTUnwrap<T>(_ value: T?, file: StaticString = #filePath, line: UInt = #line) throws -> T {
+func XCTUnwrap<T>(_ value: T?, _ message: String = "",
+    file: StaticString = #filePath, line: UInt = #line) throws -> T {
     guard let value else {
         fail("Expected a value", file: file, line: line)
         throw UnwrapFailure()
@@ -724,6 +744,7 @@ enum HistoryTestRunner {
         for (name, test) in cases {
             let before = assertionFailures
             do { try test() }
+            catch let skip as XCTSkip { print("SKIP \(name): \(skip.message)"); continue }
             catch { fail("\(name): \(error)", file: #filePath, line: #line) }
             if assertionFailures == before { print("PASS \(name)") }
         }
