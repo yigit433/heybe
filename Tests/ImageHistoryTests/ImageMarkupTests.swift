@@ -2,7 +2,7 @@ import AppKit
 import ImageIO
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class ImageMarkupTests: HistoryTestCase {
@@ -10,7 +10,7 @@ import XCTest
 
     func testMarkupErrorMessagesAreTranslatedInEveryCatalog() throws {
         let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-        let resources = root.appendingPathComponent("Sources/Tendedero/Resources")
+        let resources = root.appendingPathComponent("Sources/Heybe/Resources")
         let folders = try FileManager.default.contentsOfDirectory(atPath: resources.path).filter { $0.hasSuffix(".lproj") }
         XCTAssertGreaterThan(folders.count, 1)
         // Catalog keys are the English source strings; errorDescription itself may already be translated.

@@ -2,7 +2,7 @@ import AppKit
 import CryptoKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 /// Runs the shared product contract against the real Mac model and key router.
@@ -145,7 +145,7 @@ import XCTest
             "contractSHA256": SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined(),
             "platform": "macos", "hostPlatform": "darwin", "mode": "model", "sourceRevision": try revision(),
             "observations": observations, "errors": errors]
-        if let destination = ProcessInfo.processInfo.environment["CLIPBOARDLINE_PARITY_REPORT"], !destination.isEmpty {
+        if let destination = ProcessInfo.processInfo.environment["HEYBE_PARITY_REPORT"], !destination.isEmpty {
             let path = URL(fileURLWithPath: destination, relativeTo: checkout)
             try FileManager.default.createDirectory(at: path.deletingLastPathComponent(), withIntermediateDirectories: true)
             try JSONSerialization.data(withJSONObject: report, options: [.prettyPrinted, .sortedKeys]).write(to: path, options: .atomic)

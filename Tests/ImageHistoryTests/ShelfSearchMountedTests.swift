@@ -2,7 +2,7 @@ import AppKit
 import SwiftUI
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 /// Exercises SwiftUI's actual conditional representable, rather than mounting

@@ -2,7 +2,7 @@ import AppKit
 import Combine
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class LibraryNativeTests: HistoryTestCase {
@@ -256,9 +256,9 @@ import XCTest
         XCTAssertEqual(model.selectedIDs, Set([records[2].id, records[4].id]))
         let writer = try XCTUnwrap(controller.tableView(controller.table, pasteboardWriterForRow: 2) as? NSPasteboardItem)
         XCTAssertEqual(writer.string(forType: .string), "Fixture 2 · İstanbul\n\nFixture 4 · İstanbul")
-        XCTAssertEqual(writer.string(forType: NSPasteboard.PasteboardType("local.clipboardline.library-id")), records[2].id.uuidString)
+        XCTAssertEqual(writer.string(forType: NSPasteboard.PasteboardType("io.github.yigit433.heybe.library-id")), records[2].id.uuidString)
         let next = try XCTUnwrap(controller.tableView(controller.table, pasteboardWriterForRow: 4) as? NSPasteboardItem)
-        XCTAssertEqual(next.string(forType: NSPasteboard.PasteboardType("local.clipboardline.library-id")), records[4].id.uuidString)
+        XCTAssertEqual(next.string(forType: NSPasteboard.PasteboardType("io.github.yigit433.heybe.library-id")), records[4].id.uuidString)
         XCTAssertEqual(model.actionIDs, [records[2].id, records[4].id])
         controller.table.sortDescriptors = [NSSortDescriptor(key: "title", ascending: false)]
         wait { model.query.sort == .titleDescending && model.ids.first == records.last?.id && !model.loading }

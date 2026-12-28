@@ -1,0 +1,617 @@
+/* Upstream translations retained; untranslated fork additions fall back to English. */
+"%d app copies will move to recoverable Trash. %d original files stay in place; only their history entries are removed." = "앱 복사본 %d개는 복구 가능한 휴지통으로 이동합니다. 원본 파일 %d개는 그대로 두고 기록 항목만 삭제합니다.";
+"%d items" = "%d개 항목";
+"%d items copied" = "%d개 항목 복사됨";
+"%d selected" = "%d개 선택됨";
+"A free filename could not be found" = "사용 가능한 파일 이름을 찾을 수 없습니다";
+"About" = "정보";
+"Add Folder…" = "폴더 추가…";
+"Add tag…" = "태그 추가…";
+"Add to folder" = "폴더에 추가";
+"Added" = "추가됨";
+"All" = "전체";
+"Also watch folders" = "다른 폴더도 지켜보기";
+"Any time" = "언제든지";
+"Appearance" = "모양";
+"Application" = "응용 프로그램";
+"Apply domain" = "도메인 적용";
+"Both shelves" = "두 선반";
+"Bring the line down" = "빨랫줄 내리기";
+"Cancel" = "취소";
+"Capture copied links" = "복사한 링크 저장";
+"Change Shortcut" = "단축키 변경";
+"Change Shortcut…" = "단축키 변경…";
+"Changes could not be saved; keep this draft open" = "변경 사항을 저장할 수 없습니다. 초안을 열어 둡니다";
+"Changes saved" = "변경 사항 저장됨";
+"Check upstream releases…" = "상위 릴리스 확인…";
+"Choose a valid destination or a unique name (1–64 characters)" = "올바른 대상 위치를 선택하거나 중복되지 않는 이름을 입력하세요(1~64자)";
+"Clear filters" = "필터 지우기";
+"Clipboard" = "클립보드";
+"Close" = "닫기";
+"Close preview" = "미리보기 닫기";
+"Colors" = "색상";
+"Contacts the linked website or YouTube in the background. Private markers, local addresses and links with known secret parameters are skipped." = "연결된 웹사이트 또는 YouTube에 백그라운드로 접속합니다. 비공개 표식, 로컬 주소, 알려진 비밀 매개변수가 포함된 링크는 건너뜁니다.";
+"Content type" = "콘텐츠 유형";
+"Copied" = "복사됨";
+"Copied web addresses appear here when link capture is enabled" = "링크 캡처를 켜면 복사한 웹 주소가 여기에 표시됩니다";
+"Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "복사본은 로컬에 저장됩니다. 텍스트와 링크는 알림 없이 캡처됩니다. 웹 주소 하나는 링크에, 문단은 텍스트로 저장됩니다.";
+"Copy" = "복사하기";
+"Copy latest image" = "최신 이미지 복사";
+"Copy-latest shortcut" = "최신 항목 복사 단축키";
+"Could not change the login setting" = "로그인 설정을 변경할 수 없음";
+"Could not copy selected items" = "선택한 항목을 복사할 수 없습니다";
+"Could not export copies" = "복사본을 내보낼 수 없습니다";
+"Could not save a favorite copy" = "즐겨찾기 복사본을 저장할 수 없습니다";
+"Could not save text history" = "텍스트 기록을 저장할 수 없습니다";
+"Discard" = "버리기";
+"Dismiss" = "닫기";
+"Domain, e.g. youtube.com" = "도메인(예: youtube.com)";
+"Edit text" = "텍스트 편집";
+"Editing · changes are saved automatically" = "편집 중 · 변경 사항이 자동 저장됩니다";
+"Escape cancels. Delete removes the shortcut." = "Esc 키를 누르면 취소되고, Delete 키를 누르면 단축키가 지워져요.";
+"Export copies" = "복사본 내보내기";
+"Export copies…" = "복사본 내보내기…";
+"Exported %d · failed %d" = "%d개 내보냄 · %d개 실패";
+"Favorite an item, or add a folder or tag to keep it here." = "항목을 즐겨찾기에 추가하거나 폴더 또는 태그를 추가해 여기에 보관하세요.";
+"Favorites" = "고정된 항목";
+"Favorites, folders and tags keep items permanently. Other copies follow your history setting." = "즐겨찾기, 폴더, 태그는 항목을 계속 보관합니다. 다른 복사본은 기록 설정에 따라 유지됩니다.";
+"Fetch link titles and thumbnails" = "링크 제목과 미리 보기 가져오기";
+"File could not be read or safely saved" = "파일을 읽거나 안전하게 저장할 수 없습니다";
+"Filtered view" = "필터링된 보기";
+"Filters" = "필터";
+"Folder" = "폴더";
+"Folders" = "폴더";
+"General" = "일반";
+"Handle screenshots" = "스크린샷 관리";
+"Hang copied images" = "복사한 이미지 걸기";
+"Hang copied text" = "복사한 텍스트 걸기";
+"Hide line" = "빨랫줄 가리기";
+"History" = "기록";
+"Image" = "이미지";
+"Image preview" = "이미지 미리보기";
+"Images" = "이미지";
+"Its contents stay in your library." = "내용은 라이브러리에 보관됩니다.";
+"Keep for %d days" = "%d일 동안 보관";
+"Keyboard shortcuts" = "키보드 단축키";
+"Large" = "크게";
+"Last 30 days" = "최근 30일";
+"Last 7 days" = "최근 7일";
+"Last copied" = "마지막 복사";
+"Let Heybe handle your screenshots?" = "Heybe이 스크린샷을 관리하도록 할까요?";
+"Library" = "라이브러리";
+"Library could not be opened. Existing history is kept; capture is paused." = "라이브러리를 열 수 없습니다. 기존 기록은 유지하고 캡처를 일시 중지했습니다.";
+"Library could not be saved or opened" = "라이브러리를 저장하거나 열 수 없음";
+"Library…" = "라이브러리…";
+"Link" = "링크";
+"Link copied" = "링크 복사됨";
+"Link preview" = "링크 미리보기";
+"Link preview could not be saved; the link is kept" = "링크 미리보기를 저장할 수 없습니다. 링크는 유지됩니다";
+"Link previews" = "링크 미리보기";
+"Links" = "링크";
+"Loading" = "로드 중";
+"Loading…" = "로드 중…";
+"Markup" = "마크업";
+"Medium" = "중간";
+"Move %d items to recoverable Trash?" = "항목 %d개를 복구 가능한 휴지통으로 옮길까요?";
+"Move Heybe to the Applications folder and try again." = "Heybe을 응용 프로그램 폴더로 옮긴 다음 다시 시도하세요.";
+"Move app copies to Trash" = "앱 복사본을 휴지통으로 이동";
+"Move selected texts to recoverable Trash?" = "선택한 텍스트를 복구 가능한 휴지통으로 옮길까요?";
+"Move this text to recoverable Trash?" = "이 텍스트를 복구 가능한 휴지통으로 옮길까요?";
+"Move to Trash" = "휴지통으로 이동";
+"Move to Trash…" = "휴지통으로 이동…";
+"Move to folder" = "폴더로 이동";
+"My library" = "내 라이브러리";
+"Neutral glass" = "중립 유리";
+"New folder" = "새 폴더";
+"New images saved to this folder will hang on the line." = "이 폴더에 새로 저장되는 이미지가 빨랫줄에 걸려요.";
+"New note" = "새 메모";
+"New subfolder" = "새 하위 폴더";
+"Newest first" = "최신순";
+"Next item" = "다음 항목";
+"No matching items" = "일치하는 항목 없음";
+"None" = "없음";
+"Not now" = "나중에";
+"Note" = "메모";
+"Nothing here yet" = "아직 항목이 없습니다";
+"Off" = "끔";
+"Oldest first" = "오래된 순";
+"On the line" = "빨랫줄";
+"Open" = "열기";
+"Open at login" = "로그인 시 열기";
+"Open data folder" = "데이터 폴더 열기";
+"Open file" = "파일 열기";
+"Open folder" = "폴더 열기";
+"Open in browser" = "브라우저에서 열기";
+"Open library" = "라이브러리 열기";
+"Open screenshots folder" = "스크린샷 폴더 열기";
+"Over full screen apps" = "전체 화면 앱 위에서도";
+"Pin favorite" = "고정";
+"Press a key with Control or Command" = "Control 또는 Command와 함께 키를 누르세요";
+"Press the new shortcut" = "새 단축키를 누르세요";
+"Preview" = "미리보기";
+"Preview unavailable; your link is saved" = "미리보기를 사용할 수 없습니다. 링크는 저장되었습니다";
+"Previous item" = "이전 항목";
+"Quick Look" = "훑어보기";
+"Quit %@" = "%@ 종료";
+"Recent copies" = "최근 복사 항목";
+"Record shortcut…" = "단축키 기록…";
+"Refresh link preview" = "링크 미리보기 새로 고침";
+"Remove folder" = "폴더 제거";
+"Remove history entries" = "기록 항목 제거";
+"Remove selected images?" = "선택한 이미지를 제거할까요?";
+"Remove tag" = "태그 제거";
+"Remove this folder?" = "이 폴더를 제거할까요?";
+"Remove this tag?" = "이 태그를 제거할까요?";
+"Rename folder" = "폴더 이름 변경";
+"Rename tag" = "태그 이름 변경";
+"Reset zoom" = "확대/축소 재설정";
+"Restore" = "복원";
+"Save" = "저장";
+"Save shortcut" = "단축키 저장";
+"Save to Desktop" = "데스크탑에 저장";
+"Save to library" = "라이브러리에 저장";
+"Screenshots" = "스크린샷";
+"Screenshots hang instantly and skip the Desktop. Your macOS screenshot settings are restored when the app quits." = "스크린샷은 즉시 빨랫줄에 걸려 바탕화면에 저장되지 않습니다. 앱을 종료하면 macOS 스크린샷 설정을 복원합니다.";
+"Screenshots will hang on the line the instant you take them, without the floating thumbnail, and will not pile up on your Desktop. Drag one to a folder to keep it, or discard it with the cross. You can turn this off in Settings, and your settings come back when Heybe quits." = "스크린샷을 찍는 즉시 떠 있는 썸네일 없이 빨랫줄에 걸리고 바탕화면에 쌓이지 않습니다. 보관하려면 폴더로 드래그하고, 십자 버튼으로 버릴 수 있습니다. 설정에서 끌 수 있으며 Heybe을 종료하면 설정이 복원됩니다.";
+"Search this view" = "이 보기 검색";
+"Select an item to view its details" = "자세히 보려면 항목을 선택하세요";
+"Selected files could not be read; nothing was copied" = "선택한 파일을 읽을 수 없어 아무것도 복사되지 않았습니다";
+"Set copy-latest shortcut" = "최신 복사 항목 단축키 설정";
+"Settings" = "설정";
+"Settings…" = "설정…";
+"Shelf settings" = "선반 설정";
+"Shortcut" = "단축키";
+"Shortcut unavailable; the previous shortcut is kept" = "단축키를 사용할 수 없습니다. 이전 단축키를 유지합니다";
+"Show details" = "세부 정보 보기";
+"Show in Finder" = "Finder에서 보기";
+"Show line" = "빨랫줄 보기";
+"Show or hide the line" = "빨랫줄 표시/가리기";
+"Size" = "크기";
+"Small" = "작게";
+"Soft colors" = "부드러운 색상";
+"Some app copies could not be moved to Trash" = "일부 앱 복사본을 휴지통으로 옮길 수 없습니다";
+"Some text copies could not be moved to Trash" = "일부 텍스트 복사본을 휴지통으로 옮길 수 없습니다";
+"Sort" = "정렬";
+"Sounds" = "사운드";
+"Sources" = "출처";
+"Space" = "스페이스";
+"Stop Watching" = "지켜보기 중단";
+"Switch shelf" = "선반 전환";
+"Tab switches the active shelf" = "Tab 키로 활성 선반 전환";
+"Tag" = "태그";
+"Tags" = "태그";
+"Tags (match all)" = "태그(모두 일치)";
+"Take a screenshot and it will hang here" = "스크린샷을 찍으면 여기에 걸려요";
+"Take down" = "걷어내기";
+"Take down everything to the left" = "왼쪽 모두 걷어내기";
+"Take down everything to the right" = "오른쪽 모두 걷어내기";
+"Text" = "텍스트";
+"Text archive could not be opened; the existing file is kept" = "텍스트 보관 파일을 열 수 없습니다. 기존 파일은 유지됩니다";
+"Text archive is full; new text was not saved" = "텍스트 보관 파일이 가득 차 새 텍스트를 저장하지 못했습니다";
+"Text copied" = "텍스트 복사됨";
+"Text preview" = "텍스트 미리보기";
+"Texts" = "텍스트";
+"Texts appear here after you enable Hang copied text" = "복사한 텍스트 걸기를 켜면 여기에 텍스트가 표시됩니다";
+"This selection is too large to copy; select fewer items" = "선택 항목이 너무 커서 복사할 수 없습니다. 항목 수를 줄이세요";
+"Title" = "제목";
+"Toggle full screen" = "전체 화면 전환";
+"Trash" = "휴지통";
+"Try another filter or view your recent copies." = "다른 필터를 사용하거나 최근 복사 항목을 확인하세요.";
+"Turn on" = "켜기";
+"Turn on Fetch link titles and thumbnails in Settings to refresh link previews" = "링크 미리보기를 새로 고치려면 설정에서 ‘링크 제목과 미리 보기 가져오기’를 켜세요";
+"Unorganized" = "미분류";
+"Unpin" = "고정 해제";
+"Unsaved copies are kept for %d days" = "저장하지 않은 복사본은 %d일 동안 보관됩니다";
+"Unsaved copies expire to recoverable Trash. Saved items and original files are kept." = "저장하지 않은 복사본은 만료되면 복구 가능한 휴지통으로 이동합니다. 저장한 항목과 원본 파일은 유지됩니다.";
+"Untitled note" = "제목 없는 메모";
+"Use Control or Command with a key" = "Control 또는 Command와 키를 사용하세요";
+"Use ⌃⌥L" = "⌃⌥L 사용";
+"Version" = "버전";
+"View" = "보기";
+"View recent copies" = "최근 복사 항목 보기";
+"Watch" = "지켜보기";
+"Watch up to three folders for new images. Removing a folder leaves its files untouched." = "새 이미지를 감시할 폴더를 최대 3개까지 지정할 수 있습니다. 폴더를 제거해도 파일은 그대로 둡니다.";
+"When something new hangs" = "새 항목이 걸릴 때";
+"When the pointer rests in the menu bar" = "포인터가 메뉴 막대에 머무를 때";
+"You can restore them from Library → Trash. Original files stay in place." = "라이브러리 → 휴지통에서 복원할 수 있습니다. 원본 파일은 그대로 둡니다.";
+
+// Standard text editing
+"Edit" = "편집";
+"Undo" = "실행 취소";
+"Redo" = "다시 실행";
+"Cut" = "잘라내기";
+"Paste" = "붙여넣기";
+"Select all" = "모두 선택";
+
+"Remove from folder" = "폴더에서 제거";
+
+"All types" = "모든 유형";
+"Click the text to edit" = "편집하려면 텍스트 클릭";
+"Done" = "완료";
+"Extend selection down" = "선택 범위 아래로 확장";
+"Extend selection up" = "선택 범위 위로 확장";
+"Finish editing" = "편집 마치기";
+"Link thumbnail" = "링크 썸네일";
+"Move down" = "아래로 이동";
+"Move up" = "위로 이동";
+"Press a key, then click Save shortcut" = "키를 누른 다음 단축키 저장을 클릭하세요";
+"Reset all browsing shortcuts" = "모든 탐색 단축키 재설정";
+"Reset to default" = "기본값으로 재설정";
+"Select next item" = "다음 항목 선택";
+"Select previous item" = "이전 항목 선택";
+"Set shortcut" = "단축키 설정";
+"Show pinned items" = "고정된 항목 표시";
+"Single keys work while browsing the line, Library or a preview. Typing and standard editing shortcuts stay with the editor." = "빨랫줄, 라이브러리 또는 미리보기를 탐색할 때는 단일 키를 사용할 수 있습니다. 입력 및 표준 편집 단축키는 편집기에서 작동합니다.";
+"This shortcut is already used for %@" = "이 단축키는 이미 %@에 사용 중입니다";
+"This shortcut opens Library from other apps. The browsing shortcut above works on the line." = "이 단축키는 다른 앱에서 라이브러리를 엽니다. 위의 탐색 단축키는 빨랫줄에서 작동합니다.";
+"Visible shelves" = "표시할 선반";
+
+"Browsing shortcuts" = "탐색 단축키";
+"Navigation and selection" = "이동 및 선택";
+"Library actions" = "라이브러리 동작";
+
+/* Language, status and local image search. */
+"Language" = "언어";
+"System default" = "시스템 기본값";
+"Reopen to apply language" = "언어를 적용하려면 다시 열기";
+"Open edits are saved before the app reopens." = "앱을 다시 열기 전에 열려 있는 편집 내용을 저장합니다.";
+"The app could not reopen. Quit and open it to apply the language." = "앱을 다시 열 수 없습니다. 언어를 적용하려면 앱을 종료한 뒤 다시 여세요.";
+"The line is empty" = "빨랫줄이 비어 있음";
+"%d images · %d texts · %d links on the line" = "빨랫줄의 이미지 %d개 · 텍스트 %d개 · 링크 %d개";
+"Reading images… %d of %d" = "이미지 읽는 중… %d/%d";
+"Search in" = "검색 위치";
+"Text and visual content" = "텍스트 및 시각 콘텐츠";
+"Text only (including OCR)" = "텍스트만(OCR 포함)";
+"Visual content only" = "시각 콘텐츠만";
+"Image text is read locally. Describe images in English for best visual matches." = "이미지 텍스트는 로컬에서 읽습니다. 시각적으로 일치하는 항목을 잘 찾으려면 이미지 설명을 영어로 입력하세요.";
+
+"Best match" = "가장 잘 일치";
+
+"Grid" = "격자";
+
+"List" = "목록";
+
+"More" = "더 보기";
+
+"Title, Z–A" = "제목, Z–A";
+
+"Toggle sidebar" = "사이드바 표시 전환";
+
+"Hide details" = "세부사항 가리기";
+
+"Undo take down" = "내리기 실행 취소";
+"Toggle link shelf" = "링크 선반 전환";
+"Toggle text shelf" = "텍스트 선반 전환";
+"Toggle image shelf" = "이미지 선반 전환";
+"Pin to folder…" = "폴더에 고정…";
+"Pin %d items to a folder" = "항목 %d개를 폴더에 고정";
+"Pin without folder" = "폴더 없이 고정";
+
+/* Search across the visible shelves. */
+"Clear search" = "검색 지우기";
+"Search text and OCR" = "텍스트 및 OCR 검색";
+
+"Browse results" = "결과 탐색";
+
+"Search shelves" = "선반 검색";
+"Search visible shelves…" = "표시된 선반 검색…";
+
+/* Jump to either end of the active shelf. */
+"First item" = "첫 번째 항목";
+"Last item" = "마지막 항목";
+
+/* Keyboard workflow */
+"Paste into previous app" = "이전 앱에 붙여넣기";
+"Copy text from image" = "이미지의 텍스트 복사";
+"Select item %d" = "%d번 항목 선택";
+"Search folders…" = "폴더 검색…";
+"Search tags…" = "태그 검색…";
+"Add tag to %d items" = "%d개 항목에 태그 추가";
+"Create tag “%@”" = "“%@” 태그 만들기";
+"No matching folders" = "일치하는 폴더가 없습니다";
+"No matching tags" = "일치하는 태그가 없습니다";
+"Search shelves from other apps" = "다른 앱에서 선반 검색";
+"This shortcut opens the shelves with search ready." = "이 단축키는 바로 검색할 수 있도록 선반을 엽니다.";
+"Reading image text…" = "이미지의 텍스트를 읽는 중…";
+"Image text copied" = "이미지의 텍스트를 복사했습니다";
+"No text found in image" = "이미지에서 텍스트를 찾지 못했습니다";
+"Image text unavailable" = "이미지의 텍스트를 사용할 수 없습니다";
+"Could not copy image text" = "이미지의 텍스트를 복사하지 못했습니다";
+"Accessibility permission is needed to paste into another app." = "다른 앱에 붙여넣으려면 손쉬운 사용 권한이 필요합니다.";
+"Open Accessibility Settings" = "손쉬운 사용 설정 열기";
+"Select a text field in another app, then reopen the shelves." = "다른 앱에서 텍스트 입력란을 선택한 다음 선반을 다시 여세요.";
+"The target text field changed. Reopen the shelves and try again." = "대상 텍스트 입력란이 변경되었습니다. 선반을 다시 열고 다시 시도하세요.";
+"Could not paste into the target app." = "대상 앱에 붙여넣지 못했습니다.";
+"Pasted" = "붙여넣었습니다";
+
+// Manual in-app updates.
+"App updates" = "앱 업데이트";
+"Check for an update when you are ready." = "준비되면 업데이트를 확인하세요";
+"Check for updates…" = "업데이트 확인…";
+"Checking for updates…" = "업데이트 확인 중…";
+"Disconnect GitHub" = "GitHub 연결 해제";
+"Downloading update…" = "업데이트 다운로드 중…";
+"Enter a valid GitHub access token." = "올바른 GitHub 액세스 토큰을 입력하세요.";
+"For a private repository, create a fine-grained token for this repository with Contents: Read-only. The token is stored in this Mac’s Keychain." = "비공개 저장소의 경우 이 저장소에 한정된 세분화된 토큰을 만들고 Contents: Read-only 권한을 부여하세요. 토큰은 이 Mac의 Keychain에 저장됩니다.";
+"GitHub access" = "GitHub 액세스";
+"GitHub access token" = "GitHub 액세스 토큰";
+"GitHub could not access the private repository. Add a token with Contents: Read-only access to this repository." = "GitHub가 비공개 저장소에 접근할 수 없습니다. 이 저장소에 대한 Contents: Read-only 액세스 권한이 있는 토큰을 추가하세요.";
+"GitHub could not complete the update request. Try again later." = "GitHub가 업데이트 요청을 완료하지 못했습니다. 나중에 다시 시도하세요.";
+"GitHub token removed from this Mac." = "이 Mac에서 GitHub 토큰을 삭제했습니다.";
+"GitHub token saved in Keychain." = "GitHub 토큰을 Keychain에 저장했습니다.";
+"Install and reopen" = "설치하고 다시 열기";
+"Quit the app to finish installing the update." = "업데이트 설치를 마치려면 앱을 종료하세요.";
+"Release notes" = "릴리스 노트";
+"Save token" = "토큰 저장";
+"Save your open edits before installing the update." = "업데이트를 설치하기 전에 열려 있는 편집 내용을 저장하세요.";
+"The GitHub token could not be accessed in Keychain." = "Keychain에서 GitHub 토큰에 접근할 수 없습니다.";
+"The update download has an unexpected size." = "업데이트 다운로드 크기가 예상과 다릅니다";
+"The update was not installed." = "업데이트를 설치하지 못했습니다";
+"Token saved" = "토큰 저장됨";
+"Update check could not be completed." = "업데이트 확인을 완료할 수 없습니다";
+"Updates are available in the installed review app." = "설치된 리뷰 앱에서 업데이트를 사용할 수 있습니다.";
+"Updates are downloaded only when you choose Install. Your history and settings stay on this Mac." = "설치를 선택한 경우에만 업데이트를 다운로드합니다. 기록과 설정은 이 Mac에 유지됩니다.";
+"Verifying update…" = "업데이트 검증 중…";
+"Version %@ is ready to install." = "버전 %@를 설치할 준비가 되었습니다.";
+"You are up to date." = "최신 버전입니다";
+"The update repository is invalid." = "업데이트 저장소가 올바르지 않습니다.";
+"The release contains an invalid download address." = "릴리스에 올바르지 않은 다운로드 주소가 있습니다.";
+"The update manifest is malformed." = "업데이트 매니페스트 형식이 잘못되었습니다.";
+"The update manifest signature is invalid." = "업데이트 매니페스트 서명이 올바르지 않습니다.";
+"The update manifest contains invalid release information." = "업데이트 매니페스트에 올바르지 않은 릴리스 정보가 있습니다.";
+"The update belongs to another repository." = "이 업데이트는 다른 저장소의 것입니다.";
+"The update is not newer than the installed application." = "이 업데이트는 설치된 앱보다 최신이 아닙니다.";
+"The update archive exceeds the download limit." = "업데이트 아카이브가 다운로드 한도를 초과합니다.";
+"The update has no application information." = "업데이트에 앱 정보가 없습니다.";
+"The update belongs to another application." = "이 업데이트는 다른 앱의 것입니다.";
+"The update executable is invalid." = "업데이트 실행 파일이 올바르지 않습니다.";
+"The update staging directory is not private." = "업데이트 준비 폴더가 비공개가 아닙니다.";
+"The update is missing a supported architecture." = "업데이트에 지원되는 아키텍처가 없습니다.";
+"The application signature is missing." = "앱 서명이 없습니다.";
+"The application signature is invalid." = "앱 서명이 올바르지 않습니다.";
+"The signing certificate could not be read." = "서명 인증서를 읽을 수 없습니다.";
+"An ad-hoc or unrelated application cannot install updates." = "임시 서명 앱이나 관련 없는 앱은 업데이트를 설치할 수 없습니다.";
+"The application identity is missing." = "앱 ID가 없습니다.";
+"The application identity could not be read." = "앱 ID를 읽을 수 없습니다.";
+"The application identity is empty." = "앱 ID가 비어 있습니다.";
+"The installed build is invalid." = "설치된 빌드가 올바르지 않습니다.";
+"The downloaded version does not match the release." = "다운로드한 버전이 릴리스와 일치하지 않습니다.";
+"This update needs a newer version of macOS." = "이 업데이트에는 더 최신 버전의 macOS가 필요합니다.";
+"The update changed the trusted application identity." = "업데이트로 인해 신뢰하는 앱 ID가 변경되었습니다.";
+"The update is not signed by the installed application's publisher." = "업데이트가 설치된 앱의 게시자로 서명되지 않았습니다.";
+"The installed architectures have different signing identities." = "설치된 아키텍처의 서명 ID가 서로 다릅니다.";
+"The update download is incomplete." = "업데이트 다운로드가 완료되지 않았습니다.";
+"The update download failed its integrity check." = "업데이트 다운로드가 무결성 검사에 실패했습니다.";
+"The update staging directory is already in use." = "업데이트 준비 폴더가 이미 사용 중입니다.";
+"The update archive could not be opened." = "업데이트 아카이브를 열 수 없습니다.";
+"The installed application path is unsafe." = "설치된 앱의 경로가 안전하지 않습니다.";
+"Move the app to a writable Applications folder before updating." = "업데이트하기 전에 앱을 쓰기 가능한 응용 프로그램 폴더로 이동하세요.";
+"The update installer is missing." = "업데이트 설치 프로그램을 찾을 수 없습니다.";
+
+/* Image markup additions. */
+"Annotation color" = "주석 색상";
+"Annotation text" = "주석 텍스트";
+"Arrow" = "화살표";
+"Clear annotations" = "주석 지우기";
+"Delete annotation" = "주석 삭제";
+"Ellipse" = "타원";
+"Fill shape" = "도형 채우기";
+"Heavy" = "매우 두껍게";
+"Image markup" = "이미지 마크업";
+"Line" = "선";
+"Marker" = "마커";
+"Markup status" = "마크업 상태";
+"Pen" = "펜";
+"Rectangle" = "직사각형";
+"Select annotation" = "주석 선택";
+"Stroke width" = "선 두께";
+"Text annotation" = "텍스트 추가";
+"Thick" = "두껍게";
+"Thin" = "얇게";
+
+"Markup image" = "이미지 마크업";
+
+"Image changes could not be saved. Your edits are still here." = "이미지 변경 사항을 저장하지 못했습니다. 편집 내용은 여기에 유지됩니다.";
+
+"Image changes saved" = "이미지 변경 사항 저장됨";
+
+"Unsaved image changes" = "저장되지 않은 이미지 변경 사항";
+
+"Very large" = "매우 크게";
+
+"Annotation text size" = "주석 텍스트 크기";
+"Authorize saved token…" = "저장된 토큰 승인…";
+"macOS may ask once for access to a previously saved token. App updates keep this authorization." = "macOS가 저장된 토큰에 접근할 때 한 번 승인을 요청할 수 있습니다. 앱 업데이트 후에도 승인이 유지됩니다.";
+
+/* Automatic update checks. */
+"Automatically check for updates" = "업데이트 자동 확인";
+"Checks at launch, every 12 hours and when you open About. Installation starts only when you choose." = "시작할 때, 12시간마다, 정보 화면을 열 때 업데이트를 확인합니다. 설치는 사용자가 선택할 때만 시작됩니다.";
+"Update available" = "업데이트 사용 가능";
+"Heybe %@ is ready to install." = "Heybe %@을(를) 설치할 수 있습니다.";
+"Install update…" = "업데이트 설치…";
+"New versions also appear in the menu bar. macOS may ask to allow notifications." = "새 버전은 메뉴 막대에도 표시됩니다. macOS가 알림 허용을 요청할 수 있습니다.";
+
+"Name and pin…" = "이름을 지정하고 고정…";
+"Add a name for search…" = "검색할 이름 추가…";
+"Pin with name" = "이름을 지정하여 고정";
+"Enter a name (1–160 characters)" = "이름을 입력하세요(1~160자)";
+"Item %d of %d" = "항목 %d / %d";
+"Save and next" = "저장 후 다음";
+"This item is no longer available. Press Esc to leave." = "이 항목은 더 이상 사용할 수 없습니다. Esc 키를 눌러 나가세요.";
+"Annotation style" = "주석 스타일";
+"More annotation actions" = "추가 주석 작업";
+"Annotation tool" = "주석 도구";
+
+"Previous shelf page" = "이전 선반 페이지";
+
+"Next shelf page" = "다음 선반 페이지";
+
+/* Searchable action bar. */
+"Actions" = "동작";
+"Available on the shelves" = "선반에서 사용할 수 있음";
+"Available in Library" = "라이브러리에서 사용할 수 있음";
+"Available on the shelves or in Library" = "선반 또는 라이브러리에서 사용할 수 있음";
+"Edit item details" = "항목 세부사항 편집";
+"Finish editing first" = "먼저 편집을 완료하세요";
+"Library unavailable" = "라이브러리를 사용할 수 없음";
+"Library views" = "라이브러리 보기";
+"No annotations to clear" = "지울 주석이 없음";
+"No filters to clear" = "지울 필터가 없음";
+"No images on the line" = "선반에 이미지가 없음";
+"No items in this view" = "이 보기에 항목이 없음";
+"No items to the left" = "왼쪽에 항목이 없음";
+"No items to the right" = "오른쪽에 항목이 없음";
+"No matching actions" = "일치하는 동작이 없음";
+"No update available" = "사용 가능한 업데이트가 없음";
+"Nothing to redo" = "다시 실행할 작업이 없음";
+"Nothing to undo" = "실행 취소할 작업이 없음";
+"Open a shelf or Library first" = "먼저 선반 또는 라이브러리를 여세요";
+"Organization" = "정리";
+"Run action" = "동작 실행";
+"Search" = "검색";
+"Search actions…" = "동작 검색…";
+"Search contents" = "콘텐츠 검색";
+"Search library" = "라이브러리 검색";
+"Search visible shelves: text, links and image OCR" = "표시된 선반 검색: 텍스트, 링크 및 이미지 OCR";
+"Select a folder first" = "먼저 폴더를 선택하세요";
+"Select a link first" = "먼저 링크를 선택하세요";
+"Select a tag first" = "먼저 태그를 선택하세요";
+"Select a text item first" = "먼저 텍스트 항목을 선택하세요";
+"Select a top-level folder first" = "먼저 최상위 폴더를 선택하세요";
+"Select a video first" = "먼저 동영상을 선택하세요";
+"Select an annotation first" = "먼저 주석을 선택하세요";
+"Select an image in the screenshots inbox first" = "먼저 스크린샷 받은 편지함에서 이미지를 선택하세요";
+"Select an item first" = "먼저 항목을 선택하세요";
+"Select an item in Trash first" = "먼저 휴지통에서 항목을 선택하세요";
+"Select items in a different folder first" = "먼저 다른 폴더에서 항목을 선택하세요";
+"Select one image first" = "먼저 이미지 하나를 선택하세요";
+"Select one item first" = "먼저 항목 하나를 선택하세요";
+"Selected item" = "선택한 항목";
+"Shelves" = "선반";
+"Start editing text first" = "먼저 텍스트 편집을 시작하세요";
+"Start image markup first" = "먼저 이미지 마크업을 시작하세요";
+"Trim video" = "동영상 다듬기";
+"Update checks unavailable" = "업데이트를 확인할 수 없음";
+
+// Image cropping
+"Crop image" = "이미지 자르기";
+"Apply crop" = "자르기 적용";
+"Reset crop" = "자르기 초기화";
+"Cancel crop" = "자르기 취소";
+"Drag to select the crop area. Enter applies; Esc cancels." = "드래그하여 자를 영역을 선택하세요. Enter로 적용하고 Esc로 취소합니다.";
+
+// macOS 27 names the former Accessibility permission differently.
+"Allow this app in Privacy & Security → Device Control and Data Access to paste into another app." = "다른 앱에 붙여넣으려면 개인정보 보호 및 보안 → Device Control and Data Access에서 이 앱을 허용하세요.";
+"Open Device Control and Data Access" = "Device Control and Data Access 열기";
+"Last checked" = "마지막 확인";
+
+"Updates" = "업데이트";
+
+"Update…" = "업데이트…";
+
+"Checks at launch and every hour. You choose when to download and install." = "앱을 열 때와 매시간 확인합니다. 다운로드와 설치 시점은 직접 선택합니다.";
+
+"Signed updates · No account or token needed" = "서명된 업데이트 · 계정이나 토큰 필요 없음";
+
+"Copies to clear" = "지울 복사본";
+
+"%d unsaved copies" = "저장하지 않은 복사본 %d개";
+
+"Clear unsaved copies…" = "저장하지 않은 복사본 지우기…";
+
+"Clear unsaved copies?" = "저장하지 않은 복사본을 지울까요?";
+
+"%d unsaved copies will move to recoverable Library Trash. Pinned items, saved items, folders, tags and original files are kept." = "저장하지 않은 복사본 %d개가 복구 가능한 라이브러리 휴지통으로 이동합니다. 고정한 항목, 저장한 항목, 폴더, 태그 및 원본 파일은 유지됩니다.";
+
+
+"A shortcut could not be restored after recording. Choose another combination in Settings." = "기록 후 단축키를 복원하지 못했습니다. 설정에서 다른 키 조합을 선택하세요.";
+
+"Focus next pane" = "다음 패널로 포커스 이동";
+
+"Focus previous pane" = "이전 패널로 포커스 이동";
+
+"Undo Move to Trash" = "휴지통으로 이동 실행 취소";
+
+/* Image markup errors. */
+"The image markup document is invalid." = "이미지 마크업 문서가 올바르지 않습니다.";
+"This image could not be opened for markup." = "이 이미지를 마크업용으로 열 수 없습니다.";
+"Markup supports images up to 80 megapixels." = "마크업은 최대 8천만 화소의 이미지를 지원합니다.";
+"The marked image could not be rendered." = "마크업한 이미지를 렌더링할 수 없습니다.";
+
+
+/* Permanent deletion from Trash. */
+"Delete %d items permanently?" = "%d개 항목을 영구적으로 삭제하겠습니까?";
+"Delete permanently" = "영구적으로 삭제";
+"Delete permanently…" = "영구적으로 삭제…";
+"Deleted %d items permanently" = "%d개 항목을 영구적으로 삭제했습니다";
+"Empty Trash" = "휴지통 비우기";
+"Empty Trash and delete %d items permanently?" = "휴지통을 비우고 %d개 항목을 영구적으로 삭제하겠습니까?";
+"Empty Trash…" = "휴지통 비우기…";
+"They cannot be restored. Copies the app made go to the Mac’s Trash; original files elsewhere stay where they are." = "복구할 수 없습니다. 앱이 만든 사본은 Mac의 휴지통으로 이동하고, 다른 위치의 원본 파일은 그대로 유지됩니다.";
+"Trash is empty" = "휴지통이 비어 있습니다";
+
+/* Heybe theme. */
+"Kilim colors" = "킬림 색상";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@은(는) 다른 앱에서 사용 중입니다. 설정에서 다른 단축키를 선택하세요.";
+"%@ pastes the next one" = "%@(으)로 다음 항목 붙여넣기";
+"%d in the paste queue" = "붙여넣기 대기열에 %d개";
+"Add app" = "앱 추가";
+"Add app…" = "앱 추가…";
+"Add to paste queue" = "붙여넣기 대기열에 추가";
+"Allow this app again" = "이 앱 다시 허용";
+"Clear paste queue" = "붙여넣기 대기열 비우기";
+"Convert text" = "텍스트 변환";
+"Convert text…" = "텍스트 변환…";
+"Converted and copied" = "변환하여 복사했습니다";
+"Converted and copied, but not added to the shelf" = "변환하여 복사했지만 선반에 추가하지 못했습니다";
+"Could not copy the converted text" = "변환한 텍스트를 복사할 수 없습니다";
+"Could not paste the snippet, so it was copied" = "스니펫을 붙여넣을 수 없어 대신 복사했습니다";
+"Decode Base64" = "Base64 디코딩";
+"Decode URL text" = "URL 텍스트 디코딩";
+"Delete snippet" = "스니펫 삭제";
+"Delete this snippet?" = "이 스니펫을 삭제할까요?";
+"Edit snippet" = "스니펫 편집";
+"Encode as Base64" = "Base64로 인코딩";
+"Encode for URL" = "URL용으로 인코딩";
+"Format JSON" = "JSON 서식 정리";
+"Name" = "이름";
+"Never save copies from" = "복사 내용을 저장하지 않을 앱";
+"New snippet…" = "새 스니펫…";
+"Paste next (%d left)" = "다음 항목 붙여넣기(%d개 남음)";
+"Paste next from queue" = "대기열의 다음 항목 붙여넣기";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "어느 앱에서나 스니펫 단축키를 눌러 스니펫을 골라 붙여넣으세요. 앱이 받을 수 없으면 텍스트가 복사됩니다.";
+"Save snippet" = "스니펫 저장";
+"Search conversions…" = "변환 검색…";
+"Search snippets…" = "스니펫 검색…";
+"Select one text or link first" = "먼저 텍스트나 링크를 하나 선택하세요";
+"Slug for web addresses" = "웹 주소용 슬러그";
+"Snippet text" = "스니펫 텍스트";
+"Snippets" = "스니펫";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "이 앱들이 앞에 있을 때 복사한 텍스트, 링크, 이미지는 저장되지 않습니다. 브라우저는 특정 사이트가 아니라 모든 웹사이트에 적용됩니다. 스크린샷에는 영향이 없습니다.";
+"The paste queue is empty" = "붙여넣기 대기열이 비어 있습니다";
+"The snippets file could not be read. It was left unchanged." = "스니펫 파일을 읽을 수 없습니다. 파일은 변경되지 않았습니다.";
+"The text has no letters or digits" = "텍스트에 글자나 숫자가 없습니다";
+"The text has no valid URL encoding" = "유효한 URL 인코딩이 없습니다";
+"The text is not Base64-encoded text" = "Base64로 인코딩된 텍스트가 아닙니다";
+"The text is not valid JSON" = "유효한 JSON이 아닙니다";
+"UPPERCASE" = "대문자";
+"Works only while items are waiting in the paste queue." = "붙여넣기 대기열에 항목이 있을 때만 작동합니다.";
+"lowercase" = "소문자";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih}은 오늘 날짜, {saat}은 시각, {pano}는 복사한 텍스트로 바뀝니다. {date}, {time}, {clipboard}도 사용할 수 있습니다.";
+"Turn off" = "끄기";
+"A saddlebag for everything you copy" = "복사한 모든 것을 담는 안장 가방";
+"The story" = "이름 이야기";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "헤이베(heybe)는 먼 길을 갈 때 안장이나 어깨에 걸치는, 주머니가 두 개 달린 직물 가방입니다. 이 Heybe는 메뉴 막대에 걸려 있습니다. 이미지, 텍스트, 링크는 선반에서 기다리고, 간직할 만한 것은 라이브러리로 들어갑니다.";
+"What it carries" = "담긴 것들";
+"Paste in order" = "순서대로 붙여넣기";
+"Line up what you need, then paste it one by one in any app." = "필요한 것을 줄 세운 뒤 어느 앱에서나 하나씩 붙여넣으세요.";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "JSON을 정리하고, 대소문자를 바꾸고, 슬러그, Base64, URL 코드를 만드세요.";
+"Keep the text you write often, with the date, time and copied text filled in." = "자주 쓰는 글을 준비해 두면 날짜, 시간, 복사한 텍스트가 자동으로 채워집니다.";
+"Apps it leaves alone" = "제외할 앱";
+"Choose the apps whose copies are never saved." = "복사 내용을 저장하지 않을 앱을 고르세요.";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "복사한 내용은 이 Mac에만 남으며 업로드되지 않습니다. 기록은 암호화되지 않으니 암호는 암호 관리자에 보관하세요.";
+"Thanks" = "감사의 말";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "Heybe는 ClipBoardLine에서, ClipBoardLine은 Alejandro Buján의 Tendedero에서 나왔습니다. 두 프로젝트의 보증을 받지 않은 별개의 프로젝트이며 MIT 라이선스로 공유됩니다.";
+"Privacy" = "개인정보 보호";

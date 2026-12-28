@@ -2,7 +2,7 @@ import AppKit
 import ApplicationServices
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor private final class PasteAccessibilityFixture {

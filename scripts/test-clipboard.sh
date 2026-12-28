@@ -7,7 +7,7 @@ mkdir -p "$OUT/ModuleCache"
 SDK="${SDKROOT:-$(xcrun --show-sdk-path)}"
 swiftc -sdk "$SDK" -module-cache-path "$OUT/ModuleCache" \
   -D STANDALONE_TESTS -parse-as-library \
-  Sources/Tendedero/ClipboardWatcher.swift Sources/Tendedero/Inbox.swift \
-  Tests/TendederoTests/ClipboardWatcherTests.swift Tests/Standalone/ClipboardTestRunner.swift \
+  Sources/Heybe/ClipboardWatcher.swift Sources/Heybe/Inbox.swift \
+  Tests/HeybeTests/ClipboardWatcherTests.swift Tests/Standalone/ClipboardTestRunner.swift \
   -o "$OUT/clipboard-tests"
 "$OUT/clipboard-tests"

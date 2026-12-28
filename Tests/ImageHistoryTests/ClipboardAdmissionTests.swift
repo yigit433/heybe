@@ -1,7 +1,7 @@
 import AppKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor private final class AdmissionClipboard: ClipboardSource {

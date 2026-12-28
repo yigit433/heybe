@@ -2,7 +2,7 @@ import AppKit
 import ImageIO
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 func fixtureTrash(_ folder: URL) -> (URL) throws -> URL {

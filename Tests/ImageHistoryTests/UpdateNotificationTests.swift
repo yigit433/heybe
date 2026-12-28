@@ -1,7 +1,7 @@
 #if !STANDALONE_TESTS
 import XCTest
 import UserNotifications
-@testable import Tendedero
+@testable import Heybe
 
 final class UpdateNotificationTests: XCTestCase {
     @MainActor func testNotificationContainsOnlyVersionAndBuildWithoutCredentialOrDownloadURL() {

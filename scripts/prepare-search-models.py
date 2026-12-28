@@ -20,7 +20,7 @@ def fetch(url, path, expected=None):
     if path.is_file() and (expected is None or hashlib.sha256(path.read_bytes()).hexdigest() == expected): return
     path.parent.mkdir(parents=True, exist_ok=True)
     stage = path.with_name(path.name + '.download')
-    req = urllib.request.Request(url, headers={'User-Agent': 'ClipboardLine-model-build'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'Heybe-model-build'})
     with urllib.request.urlopen(req, timeout=120) as response, stage.open('wb') as f:
         while chunk := response.read(1024 * 1024): f.write(chunk)
     if expected and hashlib.sha256(stage.read_bytes()).hexdigest() != expected:

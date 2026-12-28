@@ -2,7 +2,7 @@ import AppKit
 import Carbon
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class KeyboardSpeedTests: HistoryTestCase {
@@ -122,7 +122,7 @@ import XCTest
         line.beginShelfSearch(.texts); line.updateShelfSearch("synthetic", for: .texts)
         wait { !line.shelfSearchIsSearching && line.texts.displayEntries.count == 2 }
         line.finishShelfSearchEditing(.texts, selectFirst: false)
-        let board = NSPasteboard(name: .init("local.clipboardline.edited-preview-paste.\(UUID())"))
+        let board = NSPasteboard(name: .init("io.github.yigit433.heybe.edited-preview-paste.\(UUID())"))
         defer { board.releaseGlobally() }
         board.clearContents()
         let ownPID: pid_t = 900, targetPID: pid_t = 101, field = NSObject()

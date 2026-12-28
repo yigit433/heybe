@@ -10,11 +10,20 @@ if [ -z "${SDKROOT:-}" ] && [[ "$(xcrun --find swiftc)" == /Library/Developer/Co
   SDK=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
 fi
 SOURCES=()
-for source in Sources/Tendedero/*.swift; do
+for source in Sources/Heybe/*.swift; do
   [[ "$source" == */main.swift ]] || SOURCES+=("$source")
 done
-swiftc -sdk "$SDK" -module-cache-path "$OUT/ModuleCache" \
+# Cases that import XCTest unconditionally run only under `swift test`.
+TESTS=()
+for test in Tests/ImageHistoryTests/*.swift; do
+  if grep -q '^import XCTest' "$test" && ! grep -q 'STANDALONE_TESTS' "$test"; then
+    echo "SKIP $test (needs XCTest)"
+  else
+    TESTS+=("$test")
+  fi
+done
+swiftc -wmo -num-threads "$(sysctl -n hw.physicalcpu)" -sdk "$SDK" -module-cache-path "$OUT/ModuleCache" \
   -D STANDALONE_TESTS -parse-as-library "${SOURCES[@]}" \
-  Tests/ImageHistoryTests/*.swift Tests/Standalone/HistoryTestRunner.swift \
+  "${TESTS[@]}" Tests/Standalone/HistoryTestRunner.swift \
   -o "$OUT/history-tests"
 "$OUT/history-tests"

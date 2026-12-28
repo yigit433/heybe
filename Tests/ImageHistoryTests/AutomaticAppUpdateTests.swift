@@ -1,7 +1,7 @@
 #if !STANDALONE_TESTS
 import CryptoKit
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 
 private enum SyntheticAutomaticUpdateFailure: Error { case offline, unexpectedRequest }
 

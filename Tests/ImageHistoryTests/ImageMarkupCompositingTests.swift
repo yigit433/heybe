@@ -3,7 +3,7 @@ import ImageIO
 import QuartzCore
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class ImageMarkupCompositingTests: HistoryTestCase {
@@ -94,7 +94,7 @@ import XCTest
                 XCTAssertLessThanOrEqual(differences.max() ?? 0, 2, "Orientation, alpha and vector geometry must match the previous renderer")
             }
         }
-        if ProcessInfo.processInfo.environment["CLIPBOARDLINE_MARKUP_BENCHMARK"] == "1" { try benchmarkRetainedBase() }
+        if ProcessInfo.processInfo.environment["HEYBE_MARKUP_BENCHMARK"] == "1" { try benchmarkRetainedBase() }
     }
 
     func testActiveCropOverlayDimsOnlyOutsideTheSelection() throws {
@@ -194,7 +194,7 @@ import XCTest
         let report: [String: Any] = ["benchmark": "retained-markup-base", "configuration": configuration,
             "scope": "Warm main-thread image/vector raster CPU microbenchmark. GPU compositing is not measured; this is not display FPS, native gesture latency or a release acceptance substitute.", "results": results]
         let json = try JSONSerialization.data(withJSONObject: report, options: [.sortedKeys])
-        print("CLIPBOARDLINE_MARKUP_BENCHMARK " + String(decoding: json, as: UTF8.self))
+        print("HEYBE_MARKUP_BENCHMARK " + String(decoding: json, as: UTF8.self))
     }
 
 #if DEBUG || STANDALONE_TESTS

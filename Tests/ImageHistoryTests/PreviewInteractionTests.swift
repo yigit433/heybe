@@ -1,7 +1,7 @@
 import AppKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class PreviewInteractionTests: HistoryTestCase {
@@ -126,7 +126,7 @@ import XCTest
     }
     func testEditingMenuSelectsAndCopiesUnicodePreviewTextToPrivateClipboard() throws {
         _ = NSApplication.shared
-        let board = NSPasteboard(name: NSPasteboard.Name("local.clipboardline.editing-test.\(UUID())"))
+        let board = NSPasteboard(name: NSPasteboard.Name("io.github.yigit433.heybe.editing-test.\(UUID())"))
         defer { board.releaseGlobally() }
         let value = "İstanbul 👋\n中文\nA note"
         let preview = TextPreview(text: value, copyPasteboard: board)

@@ -8,7 +8,7 @@ if [ -z "${SDKROOT:-}" ] && [[ "$DEVELOPER_DIR" == /Library/Developer/CommandLin
   SDK=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
 fi
 OUT="$PWD/.build/ui-tests"
-APP="$PWD/build/ClipboardLine UI Test.app"
+APP="$PWD/build/Heybe UI Test.app"
 python3 - "$APP" <<'PY'
 import pathlib,subprocess,sys
 executable=str(pathlib.Path(sys.argv[1])/'Contents/MacOS/FeatureTests')
@@ -18,7 +18,7 @@ if executable in [command.strip() for command in commands]:
 PY
 mkdir -p "$OUT/ModuleCache" "$APP/Contents/MacOS" "$APP/Contents/Resources"
 SOURCES=()
-for source in Sources/Tendedero/*.swift; do
+for source in Sources/Heybe/*.swift; do
   [[ "$source" == */main.swift ]] || SOURCES+=("$source")
 done
 swiftc -O -g -file-prefix-map "$PWD=." -sdk "$SDK" -module-cache-path "$OUT/ModuleCache" \
@@ -31,22 +31,22 @@ import plistlib,sys,shutil,json,subprocess
 app=Path(sys.argv[1])
 state=json.loads(Path("upstream-state.json").read_text())
 (app/'Contents/Info.plist').write_bytes(plistlib.dumps({
-    'CFBundleIdentifier':'local.clipboardline.uitests',
-    'CFBundleName':'ClipboardLine UI Test',
-    'CFBundleDisplayName':'ClipboardLine UI Test',
+    'CFBundleIdentifier':'io.github.yigit433.heybe.uitests',
+    'CFBundleName':'Heybe UI Test',
+    'CFBundleDisplayName':'Heybe UI Test',
     'CFBundleExecutable':'FeatureTests',
     'CFBundlePackageType':'APPL',
     'CFBundleShortVersionString':state['forkVersion'],
     'CFBundleVersion':state['buildNumber'],
-    'ClipboardLineForkRevision':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
+    'HeybeForkRevision':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
     'LSMinimumSystemVersion':'14.0',
     'NSHighResolutionCapable':True,
-    'UTExportedTypeDeclarations':[{'UTTypeIdentifier':'local.clipboardline.library-id','UTTypeConformsTo':['public.data'],'UTTypeDescription':'Library item identifier'}],
+    'UTExportedTypeDeclarations':[{'UTTypeIdentifier':'io.github.yigit433.heybe.library-id','UTTypeConformsTo':['public.data'],'UTTypeDescription':'Library item identifier'}],
 }))
-for resource in Path('Sources/Tendedero/Resources').glob('*.lproj'):
+for resource in Path('Sources/Heybe/Resources').glob('*.lproj'):
     shutil.copytree(resource,app/'Contents/Resources'/resource.name,dirs_exist_ok=True)
 PY
-if [ "${CLIPBOARDLINE_BUNDLE_MODELS:-0}" = "1" ]; then
+if [ "${HEYBE_BUNDLE_MODELS:-0}" = "1" ]; then
   bash scripts/bundle-search-models.sh "$APP"
 fi
 codesign --force --sign - "$APP"

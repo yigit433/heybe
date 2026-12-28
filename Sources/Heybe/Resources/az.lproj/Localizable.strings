@@ -1,0 +1,617 @@
+/* Upstream translations retained; untranslated fork additions fall back to English. */
+"%d app copies will move to recoverable Trash. %d original files stay in place; only their history entries are removed." = "%d proqram nüsxəsi bərpa edilə bilən Zibil qutusuna köçürüləcək. %d orijinal fayl yerində qalacaq; yalnız tarixçə qeydləri silinəcək.";
+"%d items" = "%d element";
+"%d items copied" = "%d element kopyalandı";
+"%d selected" = "%d seçilib";
+"A free filename could not be found" = "Boş fayl adı tapılmadı";
+"About" = "Haqqında";
+"Add Folder…" = "Qovluq əlavə et…";
+"Add tag…" = "Etiket əlavə et…";
+"Add to folder" = "Qovluğa əlavə et";
+"Added" = "Əlavə edildi";
+"All" = "Hamısı";
+"Also watch folders" = "Qovluqları da izlə";
+"Any time" = "İstənilən vaxt";
+"Appearance" = "Görünüş";
+"Application" = "Tətbiq";
+"Apply domain" = "Domeni tətbiq et";
+"Both shelves" = "Hər iki asılqan";
+"Bring the line down" = "İpi endir";
+"Cancel" = "Ləğv et";
+"Capture copied links" = "Kopyalanan keçidləri yadda saxla";
+"Change Shortcut" = "Qısayolu dəyiş";
+"Change Shortcut…" = "Qısayolu dəyiş…";
+"Changes could not be saved; keep this draft open" = "Dəyişiklikləri saxlamaq mümkün olmadı; qaralamanı açıq saxlayın";
+"Changes saved" = "Dəyişikliklər saxlandı";
+"Check upstream releases…" = "Əsas layihənin buraxılışlarını yoxla…";
+"Choose a valid destination or a unique name (1–64 characters)" = "Etibarlı təyinat və ya unikal ad seçin (1–64 simvol)";
+"Clear filters" = "Filtrləri təmizlə";
+"Clipboard" = "Mübadilə buferi";
+"Close" = "Bağla";
+"Close preview" = "Önizləməni bağla";
+"Colors" = "Rənglər";
+"Contacts the linked website or YouTube in the background. Private markers, local addresses and links with known secret parameters are skipped." = "Əlaqələndirilmiş sayta və ya YouTube-a arxa planda qoşulur. Şəxsi markerlər, yerli ünvanlar və məlum məxfi parametrləri olan keçidlər ötürülmür.";
+"Content type" = "Məzmun növü";
+"Copied" = "Kopyalandı";
+"Copied web addresses appear here when link capture is enabled" = "Keçidlərin tutulması aktiv olduqda kopyalanan veb ünvanları burada görünür";
+"Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "Nüsxələr yerli olaraq saxlanılır. Mətn və keçidlər səssizcə tutulur. Tək veb ünvanı Keçidlər bölməsinə düşür; abzaslar mətn kimi qalır.";
+"Copy" = "Kopyala";
+"Copy latest image" = "Ən son şəkli kopyala";
+"Copy-latest shortcut" = "Ən sonuncunu kopyalamaq üçün qısayol";
+"Could not change the login setting" = "Giriş ayarını dəyişmək alınmadı";
+"Could not copy selected items" = "Seçilmiş elementləri kopyalamaq mümkün olmadı";
+"Could not export copies" = "Nüsxələri ixrac etmək mümkün olmadı";
+"Could not save a favorite copy" = "Sabitlənmiş nüsxəni saxlamaq mümkün olmadı";
+"Could not save text history" = "Mətn tarixçəsini saxlamaq mümkün olmadı";
+"Discard" = "At";
+"Dismiss" = "Bildirişi bağla";
+"Domain, e.g. youtube.com" = "Domen, məsələn, youtube.com";
+"Edit text" = "Mətni redaktə et";
+"Editing · changes are saved automatically" = "Redaktə edilir · dəyişikliklər avtomatik saxlanılır";
+"Escape cancels. Delete removes the shortcut." = "Escape ləğv edir. Sil qısayolu silir.";
+"Export copies" = "Nüsxələri ixrac et";
+"Export copies…" = "Nüsxələri ixrac et…";
+"Exported %d · failed %d" = "İxrac edildi: %d · uğursuz oldu: %d";
+"Favorite an item, or add a folder or tag to keep it here." = "Elementi sabitləyin və ya burada saxlamaq üçün qovluq yaxud etiket əlavə edin.";
+"Favorites" = "Sabitlənənlər";
+"Favorites, folders and tags keep items permanently. Other copies follow your history setting." = "Sabitlənmiş elementlər, qovluqlar və etiketlər həmişəlik saxlanılır. Digər nüsxələr tarixçə ayarlarınıza uyğun saxlanılır.";
+"Fetch link titles and thumbnails" = "Keçid başlıqlarını və miniatürlərini al";
+"File could not be read or safely saved" = "Faylı oxumaq və ya təhlükəsiz saxlamaq mümkün olmadı";
+"Filtered view" = "Filtrlənmiş görünüş";
+"Filters" = "Filtrlər";
+"Folder" = "Qovluq";
+"Folders" = "Qovluqlar";
+"General" = "Ümumi";
+"Handle screenshots" = "Ekran şəkillərini idarə et";
+"Hang copied images" = "Kopyalanmış şəkilləri as";
+"Hang copied text" = "Kopyalanmış mətni as";
+"Hide line" = "İpi gizlət";
+"History" = "Tarixçə";
+"Image" = "Şəkil";
+"Image preview" = "Şəklin önizləməsi";
+"Images" = "Şəkillər";
+"Its contents stay in your library." = "Məzmunu kitabxananızda qalır.";
+"Keep for %d days" = "%d gün saxla";
+"Keyboard shortcuts" = "Klaviatura qısayolları";
+"Large" = "Böyük";
+"Last 30 days" = "Son 30 gün";
+"Last 7 days" = "Son 7 gün";
+"Last copied" = "Son kopyalanan";
+"Let Heybe handle your screenshots?" = "Ekran şəkillərinizi Heybe idarə etsin?";
+"Library" = "Kitabxana";
+"Library could not be opened. Existing history is kept; capture is paused." = "Kitabxananı açmaq mümkün olmadı. Mövcud tarixçə saxlanılır; tutma dayandırılıb.";
+"Library could not be saved or opened" = "Kitabxananı saxlamaq və ya açmaq mümkün olmadı";
+"Library…" = "Kitabxana…";
+"Link" = "Keçid";
+"Link copied" = "Keçid kopyalandı";
+"Link preview" = "Keçid önizləməsi";
+"Link preview could not be saved; the link is kept" = "Keçid önizləməsini saxlamaq mümkün olmadı; keçid saxlanıldı";
+"Link previews" = "Keçid önizləmələri";
+"Links" = "Keçidlər";
+"Loading" = "Yüklənir";
+"Loading…" = "Yüklənir…";
+"Markup" = "İşarələmə";
+"Medium" = "Orta";
+"Move %d items to recoverable Trash?" = "%d elementi bərpa edilə bilən Zibil qutusuna köçürmək istəyirsiniz?";
+"Move Heybe to the Applications folder and try again." = "Heybe-ı Applications (Proqramlar) qovluğuna köçürün və yenidən cəhd edin.";
+"Move app copies to Trash" = "Tətbiq nüsxələrini Zibil qutusuna köçür";
+"Move selected texts to recoverable Trash?" = "Seçilmiş mətnləri bərpa edilə bilən Zibil qutusuna köçürmək istəyirsiniz?";
+"Move this text to recoverable Trash?" = "Bu mətni bərpa edilə bilən Zibil qutusuna köçürmək istəyirsiniz?";
+"Move to Trash" = "Zibil qutusuna at";
+"Move to Trash…" = "Zibil qutusuna köçür…";
+"Move to folder" = "Qovluğa köçür";
+"My library" = "Kitabxanam";
+"Neutral glass" = "Neytral şüşə";
+"New folder" = "Yeni qovluq";
+"New images saved to this folder will hang on the line." = "Bu qovluğa saxlanan yeni şəkillər ipdən asılacaq.";
+"New note" = "Yeni qeyd";
+"New subfolder" = "Yeni alt qovluq";
+"Newest first" = "Ən yenilər əvvəl";
+"Next item" = "Növbəti element";
+"No matching items" = "Uyğun element yoxdur";
+"None" = "Yoxdur";
+"Not now" = "İndi yox";
+"Note" = "Qeyd";
+"Nothing here yet" = "Hələlik burada heç nə yoxdur";
+"Off" = "Söndürülüb";
+"Oldest first" = "Ən köhnələr əvvəl";
+"On the line" = "İpdə";
+"Open" = "Aç";
+"Open at login" = "Sistemə girişdə aç";
+"Open data folder" = "Məlumat qovluğunu aç";
+"Open file" = "Faylı aç";
+"Open folder" = "Qovluğu aç";
+"Open in browser" = "Brauzerdə aç";
+"Open library" = "Kitabxananı aç";
+"Open screenshots folder" = "Ekran şəkilləri qovluğunu aç";
+"Over full screen apps" = "Tam ekran proqramların üzərində";
+"Pin favorite" = "Sabitlə";
+"Press a key with Control or Command" = "Control və ya Command düyməsi ilə birlikdə bir düyməyə basın";
+"Press the new shortcut" = "Yeni qısayolu basın";
+"Preview" = "Önizləmə";
+"Preview unavailable; your link is saved" = "Önizləmə əlçatan deyil; keçidiniz saxlanılıb";
+"Previous item" = "Əvvəlki element";
+"Quick Look" = "Tez baxış";
+"Quit %@" = "%@ proqramından çıx";
+"Recent copies" = "Son nüsxələr";
+"Record shortcut…" = "Qısayolu yaz…";
+"Refresh link preview" = "Keçid önizləməsini yenilə";
+"Remove folder" = "Qovluğu sil";
+"Remove history entries" = "Tarixçə qeydlərini sil";
+"Remove selected images?" = "Seçilmiş şəkilləri silmək istəyirsiniz?";
+"Remove tag" = "Etiketi sil";
+"Remove this folder?" = "Bu qovluğu silmək istəyirsiniz?";
+"Remove this tag?" = "Bu etiketi silmək istəyirsiniz?";
+"Rename folder" = "Qovluğun adını dəyiş";
+"Rename tag" = "Etiketin adını dəyiş";
+"Reset zoom" = "Miqyası sıfırla";
+"Restore" = "Bərpa et";
+"Save" = "Saxla";
+"Save shortcut" = "Qısayolu saxla";
+"Save to Desktop" = "İş masasında saxla";
+"Save to library" = "Kitabxanada saxla";
+"Screenshots" = "Ekran şəkilləri";
+"Screenshots hang instantly and skip the Desktop. Your macOS screenshot settings are restored when the app quits." = "Ekran şəkilləri çəkilən kimi ipə asılır və İş masasına düşmür. Tətbiq bağlananda macOS ekran şəkli ayarları bərpa olunur.";
+"Screenshots will hang on the line the instant you take them, without the floating thumbnail, and will not pile up on your Desktop. Drag one to a folder to keep it, or discard it with the cross. You can turn this off in Settings, and your settings come back when Heybe quits." = "Ekran şəkilləri çəkilən kimi, üzən miniatür olmadan ipə asılacaq və İş masasında yığılmayacaq. Saxlamaq üçün şəkli qovluğa sürükləyin, yaxud xaça basıb atın. Bunu Parametrlərdə söndürə bilərsiniz; Heybe bağlananda ayarlarınız bərpa olunur.";
+"Search this view" = "Bu görünüşdə axtar";
+"Select an item to view its details" = "Təfərrüatlarına baxmaq üçün element seçin";
+"Selected files could not be read; nothing was copied" = "Seçilmiş faylları oxumaq mümkün olmadı; heç nə kopyalanmadı";
+"Set copy-latest shortcut" = "Ən sonuncunu kopyalamaq üçün qısayol təyin et";
+"Settings" = "Parametrlər";
+"Settings…" = "Parametrlər…";
+"Shelf settings" = "Asılqan ayarları";
+"Shortcut" = "Qısayol";
+"Shortcut unavailable; the previous shortcut is kept" = "Qısayol əlçatan deyil; əvvəlki qısayol saxlanıldı";
+"Show details" = "Təfərrüatları göstər";
+"Show in Finder" = "Finder-də göstər";
+"Show line" = "İpi göstər";
+"Show or hide the line" = "İpi göstər və ya gizlət";
+"Size" = "Ölçü";
+"Small" = "Kiçik";
+"Soft colors" = "Yumşaq rənglər";
+"Some app copies could not be moved to Trash" = "Bəzi tətbiq nüsxələrini Zibil qutusuna köçürmək mümkün olmadı";
+"Some text copies could not be moved to Trash" = "Bəzi mətn nüsxələrini Zibil qutusuna köçürmək mümkün olmadı";
+"Sort" = "Sırala";
+"Sounds" = "Səslər";
+"Sources" = "Mənbələr";
+"Space" = "Boşluq";
+"Stop Watching" = "İzləməyi dayandır";
+"Switch shelf" = "Asılqanı dəyiş";
+"Tab switches the active shelf" = "Tab aktiv asılqanı dəyişir";
+"Tag" = "Etiket";
+"Tags" = "Etiketlər";
+"Tags (match all)" = "Etiketlər (hamısı uyğun gəlsin)";
+"Take a screenshot and it will hang here" = "Ekran şəkli çəkin, burada asılacaq";
+"Take down" = "İpdən götür";
+"Take down everything to the left" = "Soldakıların hamısını götür";
+"Take down everything to the right" = "Sağdakıların hamısını götür";
+"Text" = "Mətn";
+"Text archive could not be opened; the existing file is kept" = "Mətn arxivini açmaq mümkün olmadı; mövcud fayl saxlanıldı";
+"Text archive is full; new text was not saved" = "Mətn arxivi doludur; yeni mətn saxlanmadı";
+"Text copied" = "Mətn kopyalandı";
+"Text preview" = "Mətn önizləməsi";
+"Texts" = "Mətnlər";
+"Texts appear here after you enable Hang copied text" = "Kopyalanmış mətni as seçimini aktiv etdikdən sonra mətnlər burada görünəcək";
+"This selection is too large to copy; select fewer items" = "Seçim kopyalamaq üçün çox böyükdür; daha az element seçin";
+"Title" = "Başlıq";
+"Toggle full screen" = "Tam ekranı dəyiş";
+"Trash" = "Zibil qutusu";
+"Try another filter or view your recent copies." = "Başqa filtr sınayın və ya son nüsxələrinizə baxın.";
+"Turn on" = "Aktiv et";
+"Turn on Fetch link titles and thumbnails in Settings to refresh link previews" = "Keçid önizləmələrini yeniləmək üçün Parametrlərdə “Keçid başlıqlarını və miniatürlərini al” seçimini aktiv edin";
+"Unorganized" = "Təşkil edilməyib";
+"Unpin" = "Sabiti çıxar";
+"Unsaved copies are kept for %d days" = "Saxlanmamış nüsxələr %d gün saxlanılır";
+"Unsaved copies expire to recoverable Trash. Saved items and original files are kept." = "Saxlanmamış nüsxələrin müddəti bitdikdə onlar bərpa edilə bilən Zibil qutusuna köçürülür. Saxlanmış elementlər və orijinal fayllar qorunur.";
+"Untitled note" = "Adsız qeyd";
+"Use Control or Command with a key" = "Bir düymə ilə birlikdə Control və ya Command düyməsindən istifadə edin";
+"Use ⌃⌥L" = "⌃⌥L kombinasiyasından istifadə et";
+"Version" = "Versiya";
+"View" = "Görünüş";
+"View recent copies" = "Son nüsxələrə bax";
+"Watch" = "İzlə";
+"Watch up to three folders for new images. Removing a folder leaves its files untouched." = "Yeni şəkillər üçün üç qovluğa qədər izləyin. Qovluğu silmək onun fayllarına toxunmur.";
+"When something new hangs" = "Yeni bir şey asılanda";
+"When the pointer rests in the menu bar" = "Göstərici menyu panelində dayananda";
+"You can restore them from Library → Trash. Original files stay in place." = "Onları Kitabxana → Zibil qutusundan bərpa edə bilərsiniz. Orijinal fayllar yerində qalır.";
+
+// Standard text editing
+"Edit" = "Düzəliş";
+"Undo" = "Geri al";
+"Redo" = "Təkrar et";
+"Cut" = "Kəs";
+"Paste" = "Yapışdır";
+"Select all" = "Hamısını seç";
+
+"Remove from folder" = "Qovluqdan çıxar";
+
+"All types" = "Bütün növlər";
+"Click the text to edit" = "Redaktə etmək üçün mətnə klikləyin";
+"Done" = "Hazır";
+"Extend selection down" = "Seçimi aşağı genişləndir";
+"Extend selection up" = "Seçimi yuxarı genişləndir";
+"Finish editing" = "Redaktəni bitir";
+"Link thumbnail" = "Keçid miniatürü";
+"Move down" = "Aşağı köçür";
+"Move up" = "Yuxarı köçür";
+"Press a key, then click Save shortcut" = "Bir düyməyə basın, sonra Qısayolu saxla düyməsinə klikləyin";
+"Reset all browsing shortcuts" = "Bütün baxış qısayollarını sıfırla";
+"Reset to default" = "Standarta sıfırla";
+"Select next item" = "Növbəti elementi seç";
+"Select previous item" = "Əvvəlki elementi seç";
+"Set shortcut" = "Qısayol təyin et";
+"Show pinned items" = "Sabitlənmiş elementləri göstər";
+"Single keys work while browsing the line, Library or a preview. Typing and standard editing shortcuts stay with the editor." = "İpi, Kitabxananı və ya önizləməni gəzərkən tək düymələr işləyir. Yazı yazmaq və standart redaktə qısayolları redaktorda qalır.";
+"This shortcut is already used for %@" = "Bu qısayol artıq %@ üçün istifadə olunur";
+"This shortcut opens Library from other apps. The browsing shortcut above works on the line." = "Bu qısayol digər tətbiqlərdən Kitabxananı açır. Yuxarıdakı baxış qısayolu ipdə işləyir.";
+"Visible shelves" = "Görünən asılqanlar";
+
+"Browsing shortcuts" = "Baxış qısayolları";
+"Navigation and selection" = "Naviqasiya və seçim";
+"Library actions" = "Kitabxana əməliyyatları";
+
+/* Language, status and local image search. */
+"Language" = "Dil";
+"System default" = "Sistem standartı";
+"Reopen to apply language" = "Dili tətbiq etmək üçün yenidən açın";
+"Open edits are saved before the app reopens." = "Tətbiq yenidən açılmazdan əvvəl açıq redaktələr saxlanılır.";
+"The app could not reopen. Quit and open it to apply the language." = "Tətbiqi yenidən açmaq mümkün olmadı. Dili tətbiq etmək üçün çıxın və yenidən açın.";
+"The line is empty" = "İp boşdur";
+"%d images · %d texts · %d links on the line" = "İpdə %d şəkil · %d mətn · %d keçid var";
+"Reading images… %d of %d" = "Şəkillər oxunur… %d / %d";
+"Search in" = "Axtarış yeri";
+"Text and visual content" = "Mətn və vizual məzmun";
+"Text only (including OCR)" = "Yalnız mətn (OCR daxil)";
+"Visual content only" = "Yalnız vizual məzmun";
+"Image text is read locally. Describe images in English for best visual matches." = "Şəkil mətni yerli olaraq oxunur. Vizual uyğunluqların yaxşı olması üçün şəkilləri ingiliscə təsvir edin.";
+
+"Best match" = "Ən yaxşı uyğunluq";
+
+"Grid" = "Tor";
+
+"List" = "Siyahı";
+
+"More" = "Daha çox";
+
+"Title, Z–A" = "Başlıq, Z–A";
+
+"Toggle sidebar" = "Yan paneli göstər/gizlət";
+
+"Hide details" = "Təfərrüatları gizlət";
+
+"Undo take down" = "Retirada əməliyyatını geri al";
+"Toggle link shelf" = "Keçid rəfini aç/bağla";
+"Toggle text shelf" = "Mətn rəfini aç/bağla";
+"Toggle image shelf" = "Şəkil rəfini aç/bağla";
+"Pin to folder…" = "Qovluğa bərkit…";
+"Pin %d items to a folder" = "%d elementi qovluğa bərkit";
+"Pin without folder" = "Qovluqsuz bərkit";
+
+/* Search across the visible shelves. */
+"Clear search" = "Axtarışı təmizlə";
+"Search text and OCR" = "Mətndə və OCR-də axtar";
+
+"Browse results" = "Nəticələrə keç";
+
+"Search shelves" = "Asılqanlarda axtar";
+"Search visible shelves…" = "Açıq asılqanlarda axtar…";
+
+/* Jump to either end of the active shelf. */
+"First item" = "İlk element";
+"Last item" = "Son element";
+
+/* Keyboard workflow */
+"Paste into previous app" = "Əvvəlki tətbiqə yapışdır";
+"Copy text from image" = "Şəkildəki mətni kopyala";
+"Select item %d" = "%d nömrəli elementi seç";
+"Search folders…" = "Qovluq axtar…";
+"Search tags…" = "Etiket axtar…";
+"Add tag to %d items" = "%d elementə etiket əlavə et";
+"Create tag “%@”" = "“%@” etiketini yarat";
+"No matching folders" = "Uyğun qovluq yoxdur";
+"No matching tags" = "Uyğun etiket yoxdur";
+"Search shelves from other apps" = "Digər tətbiqlərdən asılqanlarda axtar";
+"This shortcut opens the shelves with search ready." = "Bu qısayol asılqanları axtarışa hazır şəkildə açır.";
+"Reading image text…" = "Şəkildəki mətn oxunur…";
+"Image text copied" = "Şəkildəki mətn kopyalandı";
+"No text found in image" = "Şəkildə mətn tapılmadı";
+"Image text unavailable" = "Şəkildəki mətn əlçatan deyil";
+"Could not copy image text" = "Şəkildəki mətn kopyalana bilmədi";
+"Accessibility permission is needed to paste into another app." = "Başqa tətbiqə yapışdırmaq üçün Əlçatanlıq icazəsi lazımdır.";
+"Open Accessibility Settings" = "Əlçatanlıq ayarlarını aç";
+"Select a text field in another app, then reopen the shelves." = "Başqa tətbiqdə mətn sahəsi seçin, sonra asılqanları yenidən açın.";
+"The target text field changed. Reopen the shelves and try again." = "Hədəf mətn sahəsi dəyişdi. Asılqanları yenidən açıb təkrar sınayın.";
+"Could not paste into the target app." = "Hədəf tətbiqə yapışdırmaq mümkün olmadı.";
+"Pasted" = "Yapışdırıldı";
+
+// Manual in-app updates.
+"App updates" = "Tətbiq yeniləmələri";
+"Check for an update when you are ready." = "Hazır olduqda yeniləməni yoxlayın.";
+"Check for updates…" = "Yeniləmələri yoxla…";
+"Checking for updates…" = "Yeniləmələr yoxlanılır…";
+"Disconnect GitHub" = "GitHub bağlantısını kəs";
+"Downloading update…" = "Yeniləmə endirilir…";
+"Enter a valid GitHub access token." = "Etibarlı GitHub giriş tokeni daxil edin.";
+"For a private repository, create a fine-grained token for this repository with Contents: Read-only. The token is stored in this Mac’s Keychain." = "Şəxsi repo üçün bu repoya aid incə tənzimlənmiş token yaradın və Contents: Read-only icazəsi verin. Token bu Mac-ın Keychain-ində saxlanılır.";
+"GitHub access" = "GitHub girişi";
+"GitHub access token" = "GitHub giriş tokeni";
+"GitHub could not access the private repository. Add a token with Contents: Read-only access to this repository." = "GitHub şəxsi repoya daxil ola bilmədi. Bu repoya Contents: Read-only giriş icazəsi olan token əlavə edin.";
+"GitHub could not complete the update request. Try again later." = "GitHub yeniləmə sorğusunu tamamlaya bilmədi. Bir az sonra yenidən sınayın.";
+"GitHub token removed from this Mac." = "GitHub tokeni bu Mac-dan silindi.";
+"GitHub token saved in Keychain." = "GitHub tokeni Keychain-də saxlanıldı.";
+"Install and reopen" = "Quraşdır və yenidən aç";
+"Quit the app to finish installing the update." = "Yeniləmənin quraşdırılmasını tamamlamaq üçün tətbiqdən çıxın.";
+"Release notes" = "Buraxılış qeydləri";
+"Save token" = "Tokeni saxla";
+"Save your open edits before installing the update." = "Yeniləməni quraşdırmazdan əvvəl açıq redaktələrinizi saxlayın.";
+"The GitHub token could not be accessed in Keychain." = "GitHub tokeninə Keychain-də daxil olmaq mümkün olmadı.";
+"The update download has an unexpected size." = "Yeniləmə yükləməsinin ölçüsü gözlənilməzdir.";
+"The update was not installed." = "Yeniləmə quraşdırılmadı.";
+"Token saved" = "Token saxlanıldı";
+"Update check could not be completed." = "Yeniləmə yoxlamasını tamamlamaq mümkün olmadı.";
+"Updates are available in the installed review app." = "Quraşdırılmış nəzərdən keçirmə tətbiqində yeniləmələr mövcuddur.";
+"Updates are downloaded only when you choose Install. Your history and settings stay on this Mac." = "Yeniləmələr yalnız Quraşdır seçdiyinizdə endirilir. Tarixçəniz və ayarlarınız bu Mac-da qalır.";
+"Verifying update…" = "Yeniləmə yoxlanılır…";
+"Version %@ is ready to install." = "%@ versiyası quraşdırılmağa hazırdır.";
+"You are up to date." = "Tətbiqiniz güncəldir.";
+"The update repository is invalid." = "Yeniləmə reposu yararsızdır.";
+"The release contains an invalid download address." = "Buraxılışda yararsız yükləmə ünvanı var.";
+"The update manifest is malformed." = "Yeniləmə manifesti zədəlidir.";
+"The update manifest signature is invalid." = "Yeniləmə manifestinin imzası yararsızdır.";
+"The update manifest contains invalid release information." = "Yeniləmə manifestində yararsız buraxılış məlumatı var.";
+"The update belongs to another repository." = "Yeniləmə başqa repoya aiddir.";
+"The update is not newer than the installed application." = "Yeniləmə quraşdırılmış tətbiqdən daha yeni deyil.";
+"The update archive exceeds the download limit." = "Yeniləmə arxivi yükləmə limitini aşır.";
+"The update has no application information." = "Yeniləmədə tətbiq məlumatı yoxdur.";
+"The update belongs to another application." = "Yeniləmə başqa tətbiqə aiddir.";
+"The update executable is invalid." = "Yeniləmənin icra faylı yararsızdır.";
+"The update staging directory is not private." = "Yeniləmənin hazırlıq qovluğu şəxsi deyil.";
+"The update is missing a supported architecture." = "Yeniləmədə dəstəklənən arxitektura yoxdur.";
+"The application signature is missing." = "Tətbiqin imzası yoxdur.";
+"The application signature is invalid." = "Tətbiqin imzası yararsızdır.";
+"The signing certificate could not be read." = "İmza sertifikatı oxuna bilmədi.";
+"An ad-hoc or unrelated application cannot install updates." = "Müvəqqəti imzalı və ya əlaqəsiz tətbiq yeniləmə quraşdıra bilməz.";
+"The application identity is missing." = "Tətbiqin kimliyi yoxdur.";
+"The application identity could not be read." = "Tətbiqin kimliyi oxuna bilmədi.";
+"The application identity is empty." = "Tətbiqin kimliyi boşdur.";
+"The installed build is invalid." = "Quraşdırılmış versiyanın quruluş nömrəsi yararsızdır.";
+"The downloaded version does not match the release." = "Yüklənmiş versiya buraxılışla uyğun gəlmir.";
+"This update needs a newer version of macOS." = "Bu yeniləmə macOS-un daha yeni versiyasını tələb edir.";
+"The update changed the trusted application identity." = "Yeniləmə etibarlı tətbiq kimliyini dəyişdi.";
+"The update is not signed by the installed application's publisher." = "Yeniləmə quraşdırılmış tətbiqin nəşriyyatçısı tərəfindən imzalanmayıb.";
+"The installed architectures have different signing identities." = "Quraşdırılmış arxitekturaların imza kimlikləri fərqlidir.";
+"The update download is incomplete." = "Yeniləmənin yüklənməsi tamamlanmayıb.";
+"The update download failed its integrity check." = "Yeniləmənin yüklənməsi bütövlük yoxlamasından keçmədi.";
+"The update staging directory is already in use." = "Yeniləmənin hazırlıq qovluğu artıq istifadədədir.";
+"The update archive could not be opened." = "Yeniləmə arxivi açıla bilmədi.";
+"The installed application path is unsafe." = "Quraşdırılmış tətbiqin yolu təhlükəlidir.";
+"Move the app to a writable Applications folder before updating." = "Yeniləməzdən əvvəl tətbiqi yazıla bilən Applications qovluğuna köçür.";
+"The update installer is missing." = "Yeniləmə quraşdırıcısı yoxdur.";
+
+/* Image markup additions. */
+"Annotation color" = "İşarə rəngi";
+"Annotation text" = "İşarə mətni";
+"Arrow" = "Ox";
+"Clear annotations" = "İşarələri təmizlə";
+"Delete annotation" = "İşarəni sil";
+"Ellipse" = "Ellips";
+"Fill shape" = "Fiquru doldur";
+"Heavy" = "Çox qalın";
+"Image markup" = "Şəkli işarələ";
+"Line" = "Xətt";
+"Marker" = "Vurğulayıcı";
+"Markup status" = "İşarələmə vəziyyəti";
+"Pen" = "Qələm";
+"Rectangle" = "Düzbucaqlı";
+"Select annotation" = "İşarəni seç";
+"Stroke width" = "Xətt qalınlığı";
+"Text annotation" = "Mətn əlavə et";
+"Thick" = "Qalın";
+"Thin" = "Nazik";
+
+"Markup image" = "Şəkli işarələ";
+
+"Image changes could not be saved. Your edits are still here." = "Şəkil dəyişiklikləri saxlanmadı. Düzəlişləriniz burada qorunur.";
+
+"Image changes saved" = "Şəkil dəyişiklikləri saxlandı";
+
+"Unsaved image changes" = "Saxlanmamış şəkil dəyişiklikləri";
+
+"Very large" = "Çox böyük";
+
+"Annotation text size" = "İşarə mətninin ölçüsü";
+"Authorize saved token…" = "Saxlanmış tokenə icazə ver…";
+"macOS may ask once for access to a previously saved token. App updates keep this authorization." = "macOS saxlanmış tokenə giriş üçün bir dəfə icazə istəyə bilər. Tətbiq yeniləmələri bu icazəni qoruyur.";
+
+/* Automatic update checks. */
+"Automatically check for updates" = "Yeniləmələri avtomatik yoxla";
+"Checks at launch, every 12 hours and when you open About. Installation starts only when you choose." = "Açılışda, hər 12 saatdan bir və Haqqında bölməsini açanda yoxlayır. Quraşdırma yalnız siz seçəndə başlayır.";
+"Update available" = "Yeniləmə mövcuddur";
+"Heybe %@ is ready to install." = "Heybe %@ quraşdırılmağa hazırdır.";
+"Install update…" = "Yeniləməni quraşdır…";
+"New versions also appear in the menu bar. macOS may ask to allow notifications." = "Yeni versiyalar menyu çubuğunda da görünür. macOS bildiriş icazəsi istəyə bilər.";
+
+"Name and pin…" = "Ad ver və bərkit…";
+"Add a name for search…" = "Axtarış üçün ad əlavə et…";
+"Pin with name" = "Adla bərkit";
+"Enter a name (1–160 characters)" = "Ad daxil edin (1–160 simvol)";
+"Item %d of %d" = "Element %d / %d";
+"Save and next" = "Saxla və növbəti";
+"This item is no longer available. Press Esc to leave." = "Bu element artıq əlçatan deyil. Çıxmaq üçün Esc basın.";
+"Annotation style" = "İşarələmə üslubu";
+"More annotation actions" = "Digər işarələmə əməliyyatları";
+"Annotation tool" = "İşarələmə aləti";
+
+"Previous shelf page" = "Əvvəlki asılqan səhifəsi";
+
+"Next shelf page" = "Növbəti asılqan səhifəsi";
+
+/* Searchable action bar. */
+"Actions" = "Əməliyyatlar";
+"Available on the shelves" = "Rəflərdə istifadə edilə bilər";
+"Available in Library" = "Kitabxanada istifadə edilə bilər";
+"Available on the shelves or in Library" = "Rəflərdə və ya Kitabxanada istifadə edilə bilər";
+"Edit item details" = "Elementin təfərrüatlarını redaktə et";
+"Finish editing first" = "Əvvəlcə redaktəni tamamlayın";
+"Library unavailable" = "Kitabxana əlçatan deyil";
+"Library views" = "Kitabxana görünüşləri";
+"No annotations to clear" = "Təmizlənəcək qeyd yoxdur";
+"No filters to clear" = "Təmizlənəcək filtr yoxdur";
+"No images on the line" = "Rəfdə şəkil yoxdur";
+"No items in this view" = "Bu görünüşdə element yoxdur";
+"No items to the left" = "Solda element yoxdur";
+"No items to the right" = "Sağda element yoxdur";
+"No matching actions" = "Uyğun əməliyyat tapılmadı";
+"No update available" = "Yeni yeniləmə yoxdur";
+"Nothing to redo" = "Təkrarlanacaq əməliyyat yoxdur";
+"Nothing to undo" = "Geri alınacaq əməliyyat yoxdur";
+"Open a shelf or Library first" = "Əvvəlcə rəfi və ya Kitabxananı açın";
+"Organization" = "Təşkil etmə";
+"Run action" = "Əməliyyatı icra et";
+"Search" = "Axtarış";
+"Search actions…" = "Əməliyyat axtar…";
+"Search contents" = "Məzmunda axtar";
+"Search library" = "Kitabxanada axtar";
+"Search visible shelves: text, links and image OCR" = "Görünən rəflərdə axtar: mətn, keçidlər və şəkillərin OCR mətni";
+"Select a folder first" = "Əvvəlcə qovluq seçin";
+"Select a link first" = "Əvvəlcə keçid seçin";
+"Select a tag first" = "Əvvəlcə etiket seçin";
+"Select a text item first" = "Əvvəlcə mətn elementi seçin";
+"Select a top-level folder first" = "Əvvəlcə əsas qovluq seçin";
+"Select a video first" = "Əvvəlcə video seçin";
+"Select an annotation first" = "Əvvəlcə qeyd seçin";
+"Select an image in the screenshots inbox first" = "Əvvəlcə ekran görüntülərinin gələnlər qutusundan şəkil seçin";
+"Select an item first" = "Əvvəlcə element seçin";
+"Select an item in Trash first" = "Əvvəlcə Zibil qutusundan element seçin";
+"Select items in a different folder first" = "Əvvəlcə başqa qovluqdan elementlər seçin";
+"Select one image first" = "Əvvəlcə yalnız bir şəkil seçin";
+"Select one item first" = "Əvvəlcə yalnız bir element seçin";
+"Selected item" = "Seçilmiş element";
+"Shelves" = "Rəflər";
+"Start editing text first" = "Əvvəlcə mətni redaktə etməyə başlayın";
+"Start image markup first" = "Əvvəlcə şəkli işarələməyə başlayın";
+"Trim video" = "Videonu kəs";
+"Update checks unavailable" = "Yeniləmə yoxlaması əlçatan deyil";
+
+// Image cropping
+"Crop image" = "Şəkli kəs";
+"Apply crop" = "Kəsməni tətbiq et";
+"Reset crop" = "Kəsməni sıfırla";
+"Cancel crop" = "Kəsməni ləğv et";
+"Drag to select the crop area. Enter applies; Esc cancels." = "Kəsiləcək sahəni seçmək üçün sürükləyin. Enter tətbiq edir; Esc ləğv edir.";
+
+// macOS 27 names the former Accessibility permission differently.
+"Allow this app in Privacy & Security → Device Control and Data Access to paste into another app." = "Başqa tətbiqə yapışdırmaq üçün Məxfilik və Təhlükəsizlik → Device Control and Data Access bölməsində bu tətbiqə icazə verin.";
+"Open Device Control and Data Access" = "Device Control and Data Access bölməsini aç";
+"Last checked" = "Son yoxlama";
+
+"Updates" = "Yeniləmələr";
+
+"Update…" = "Yenilə…";
+
+"Checks at launch and every hour. You choose when to download and install." = "Başlanğıcda və hər saat yoxlayır. Nə vaxt endirib quraşdıracağınızı siz seçirsiniz.";
+
+"Signed updates · No account or token needed" = "İmzalanmış yeniləmələr · Hesab və ya token lazım deyil";
+
+"Copies to clear" = "Silinəcək nüsxələr";
+
+"%d unsaved copies" = "%d saxlanmamış nüsxə";
+
+"Clear unsaved copies…" = "Saxlanmamış nüsxələri sil…";
+
+"Clear unsaved copies?" = "Saxlanmamış nüsxələr silinsin?";
+
+"%d unsaved copies will move to recoverable Library Trash. Pinned items, saved items, folders, tags and original files are kept." = "%d saxlanmamış nüsxə Kitabxananın bərpa edilə bilən Zibil qutusuna köçürüləcək. Sabitlənmiş və saxlanmış elementlər, qovluqlar, etiketlər və orijinal fayllar qorunacaq.";
+
+
+"A shortcut could not be restored after recording. Choose another combination in Settings." = "Qeyddən sonra qısayol yenidən aktivləşdirilə bilmədi. Ayarlarda başqa düymə birləşməsi seçin.";
+
+"Focus next pane" = "Növbəti bölməyə fokuslan";
+
+"Focus previous pane" = "Əvvəlki bölməyə fokuslan";
+
+"Undo Move to Trash" = "Zibil qutusuna köçürməni geri al";
+
+/* Image markup errors. */
+"The image markup document is invalid." = "Şəkil işarələmə sənədi yanlışdır.";
+"This image could not be opened for markup." = "Bu şəkil işarələmə üçün açıla bilmədi.";
+"Markup supports images up to 80 megapixels." = "İşarələmə 80 meqapiksələ qədər şəkilləri dəstəkləyir.";
+"The marked image could not be rendered." = "İşarələnmiş şəkil hazırlana bilmədi.";
+
+
+/* Permanent deletion from Trash. */
+"Delete %d items permanently?" = "%d element birdəfəlik silinsin?";
+"Delete permanently" = "Birdəfəlik sil";
+"Delete permanently…" = "Birdəfəlik sil…";
+"Deleted %d items permanently" = "%d element birdəfəlik silindi";
+"Empty Trash" = "Zibil qutusunu boşalt";
+"Empty Trash and delete %d items permanently?" = "Zibil qutusu boşaldılıb %d element birdəfəlik silinsin?";
+"Empty Trash…" = "Zibil qutusunu boşalt…";
+"They cannot be restored. Copies the app made go to the Mac’s Trash; original files elsewhere stay where they are." = "Onları bərpa etmək olmaz. Tətbiqin yaratdığı nüsxələr Mac-in Zibil qutusuna gedir; başqa yerlərdəki orijinal fayllar yerində qalır.";
+"Trash is empty" = "Zibil qutusu boşdur";
+
+/* Heybe theme. */
+"Kilim colors" = "Kilim rəngləri";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ başqa tətbiqdə istifadə olunur. Ayarlardan başqa qısayol seçin.";
+"%@ pastes the next one" = "%@ növbətini yapışdırır";
+"%d in the paste queue" = "Yapışdırma növbəsində %d element";
+"Add app" = "Tətbiq əlavə et";
+"Add app…" = "Tətbiq əlavə et…";
+"Add to paste queue" = "Yapışdırma növbəsinə əlavə et";
+"Allow this app again" = "Bu tətbiqə yenidən icazə ver";
+"Clear paste queue" = "Yapışdırma növbəsini təmizlə";
+"Convert text" = "Mətni çevir";
+"Convert text…" = "Mətni çevir…";
+"Converted and copied" = "Çevrildi və kopyalandı";
+"Converted and copied, but not added to the shelf" = "Çevrildi və kopyalandı, amma rəfə əlavə edilmədi";
+"Could not copy the converted text" = "Çevrilən mətn kopyalana bilmədi";
+"Could not paste the snippet, so it was copied" = "Hazır mətn yapışdırıla bilmədi, əvəzinə kopyalandı";
+"Decode Base64" = "Base64 kodunu aç";
+"Decode URL text" = "URL kodunu aç";
+"Delete snippet" = "Hazır mətni sil";
+"Delete this snippet?" = "Bu hazır mətn silinsin?";
+"Edit snippet" = "Hazır mətni redaktə et";
+"Encode as Base64" = "Base64-ə çevir";
+"Encode for URL" = "URL üçün kodla";
+"Format JSON" = "JSON-u formatla";
+"Name" = "Ad";
+"Never save copies from" = "Bu tətbiqlərdən kopyalananları saxlama";
+"New snippet…" = "Yeni hazır mətn…";
+"Paste next (%d left)" = "Növbətini yapışdır (%d qalıb)";
+"Paste next from queue" = "Növbətini yapışdır";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "İstənilən tətbiqdə hazır mətn qısayolunu basıb mətni seçin və yapışdırın. Tətbiq qəbul etməsə, mətn kopyalanır.";
+"Save snippet" = "Hazır mətni saxla";
+"Search conversions…" = "Çevirmə axtar…";
+"Search snippets…" = "Hazır mətn axtar…";
+"Select one text or link first" = "Əvvəlcə bir mətn və ya keçid seçin";
+"Slug for web addresses" = "Veb ünvan üçün qısa ad (slug)";
+"Snippet text" = "Hazır mətnin məzmunu";
+"Snippets" = "Hazır mətnlər";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "Bu tətbiqlərdən biri öndə olarkən kopyalanan mətn, keçid və şəkillər saxlanmır. Brauzer əlavə etsəniz, tək bir sayt deyil, bütün saytlar əhatə olunur. Ekran görüntülərinə təsir etmir.";
+"The paste queue is empty" = "Yapışdırma növbəsi boşdur";
+"The snippets file could not be read. It was left unchanged." = "Hazır mətn faylı oxuna bilmədi. Fayl dəyişdirilmədi.";
+"The text has no letters or digits" = "Mətndə hərf və ya rəqəm yoxdur";
+"The text has no valid URL encoding" = "Mətndə etibarlı URL kodlaşdırması yoxdur";
+"The text is not Base64-encoded text" = "Mətn Base64 ilə kodlaşdırılmış mətn deyil";
+"The text is not valid JSON" = "Mətn etibarlı JSON deyil";
+"UPPERCASE" = "BÖYÜK HƏRF";
+"Works only while items are waiting in the paste queue." = "Yalnız yapışdırma növbəsində element olanda işləyir.";
+"lowercase" = "kiçik hərf";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} bugünkü tarixə, {saat} vaxta, {pano} kopyalanmış mətnə çevrilir. {date}, {time} və {clipboard} da işləyir.";
+"Turn off" = "Söndür";
+"A saddlebag for everything you copy" = "Kopyaladığınız hər şey üçün bir heybə";
+"The story" = "Adın hekayəsi";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "Heybə uzun yolda yəhərin və ya çiyinin üstünə atılan, iki gözlü toxunma torbadır. Bu heybə isə menyu zolağından asılıb. Şəkillər, mətnlər və keçidlər asılqanlarda gözləyir, saxlamağa dəyənlər Kitabxanaya düşür.";
+"What it carries" = "Heybədə nələr var";
+"Paste in order" = "Ardıcıl yapışdırma";
+"Line up what you need, then paste it one by one in any app." = "Lazım olanları növbəyə düzün, istənilən tətbiqdə bir-bir yapışdırın.";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "JSON-u səliqəyə salın, hərfləri böyüdüb kiçildin; slug, Base64 və URL kodu yaradın.";
+"Keep the text you write often, with the date, time and copied text filled in." = "Tez-tez yazdıqlarınız hazır olsun; tarix, saat və kopyalanan mətn özü dolsun.";
+"Apps it leaves alone" = "İstisna tətbiqlər";
+"Choose the apps whose copies are never saved." = "Kopyaladıqlarınız saxlanmayacaq tətbiqləri seçin.";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "Kopyaladıqlarınız bu Mac-də qalır, heç yerə yüklənmir. Tarixçə şifrələnmir; parollarınızı parol menecerində saxlayın.";
+"Thanks" = "Əməyi keçənlər";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "Heybe ClipBoardLine-dan, o isə Alejandro Bujánın Tendedero tətbiqindən yaranıb. Heybe ayrı layihədir, onların heç biri tərəfindən təsdiqlənməyib və MIT Lisenziyası ilə paylaşılır.";
+"Privacy" = "Məxfilik";

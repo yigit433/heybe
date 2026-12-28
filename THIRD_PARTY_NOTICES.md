@@ -4,16 +4,16 @@ The application source and bundled components have separate licenses. The projec
 
 ## Source ancestry
 
-ClipBoardLine is an independent modified version of [Tendedero by Alejandro Buján](https://github.com/alejandrobujan/tendedero). Retain the complete [LICENSE](LICENSE), including its original copyright and the reserved Tendedero name/icon terms. ClipBoardLine uses its own name and original artwork from `scripts/make-review-icon.swift`; it is not endorsed by Tendedero's author. The upstream icon and documentation images are not ClipBoardLine assets and are excluded from this public source snapshot.
+Heybe is an independent modified version of [ClipBoardLine](https://github.com/orkunisitmak/clipboardline), which is a modified version of [Tendedero by Alejandro Buján](https://github.com/alejandrobujan/tendedero). Retain the complete [LICENSE](LICENSE), including its original copyright and the reserved Tendedero name/icon terms. Heybe uses its own name and original artwork from `scripts/make-icon.swift`; it is not endorsed by either upstream project.
 
 Selected adaptations retain source attribution:
 
 - Clipboard image capture: Anubhav-Rai's Tendedero [PR #1](https://github.com/alejandrobujan/tendedero/pull/1), revision `0f4b3df1d05ed88303b0c3bb3311aa4c08d57745`, under the repository's MIT terms.
-- MobileCLIP bridge/tokenizer: JOHN-AMAO's Tendedero [PR #3](https://github.com/alejandrobujan/tendedero/pull/3), revision prefix `e3558ea`, under MIT. Relevant source attribution remains in `Sources/Tendedero/Clip.swift`.
+- MobileCLIP bridge/tokenizer: JOHN-AMAO's Tendedero [PR #3](https://github.com/alejandrobujan/tendedero/pull/3), revision prefix `e3558ea`, under MIT. Relevant source attribution remains in `Sources/Heybe/Clip.swift`.
 
 ## Sparkle 2.10.0
 
-macOS links the pinned [Sparkle 2.10.0](https://github.com/sparkle-project/Sparkle/tree/2.10.0) framework. Its [complete license](https://github.com/sparkle-project/Sparkle/blob/2.10.0/LICENSE) includes the main MIT terms and the notices for bundled BSD/zlib-style components. Preserve the entire notice, not only its first paragraph. The community builder copies this file as `Contents/Resources/LICENSE-Sparkle.txt`; Sparkle's versioned framework and nested components keep their existing notices.
+macOS links the pinned [Sparkle 2.10.0](https://github.com/sparkle-project/Sparkle/tree/2.10.0) framework. Its [complete license](https://github.com/sparkle-project/Sparkle/blob/2.10.0/LICENSE) includes the main MIT terms and the notices for bundled BSD/zlib-style components. Preserve the entire notice, not only its first paragraph. The builder copies this file as `Contents/Resources/LICENSE-Sparkle.txt`; Sparkle's versioned framework and nested components keep their existing notices.
 
 ## Optional original MobileCLIP-S2 models
 
@@ -26,28 +26,12 @@ The optional offline model assets are pinned to Apple Core ML model revision `3e
 
 When models are included, the builder preserves `LICENSE-MobileCLIP-S2`, `LICENSE-Apple-code`, `ACKNOWLEDGEMENTS-MobileCLIP` and `model-source.json` in `Contents/Resources/CLIP/`. Keep these files with any redistributed model bundle. Source builds without these models continue to offer the local OCR path.
 
-## Windows offline semantic models and ONNX Runtime
-
-Windows bundles the same original MobileCLIP-S2 model family as separately
-pinned FP32 ONNX graphs, exported from Apple's original checkpoint and clean
-source. The exact export, checkpoint/tokenizer hashes, numerical verification
-and provenance are described in [Windows model preparation](docs/windows-search-models.md).
-The archive includes the complete Apple model license, code license,
-acknowledgements and `model-source.json`; installed resources preserve them in
-`resources/CLIP/`. They retain Apple's separate terms and are not relicensed
-under this project's MIT source license.
-
-ONNX Runtime Web/Common 1.30.0 supplies the local WASM CPU engine. Preserve the
-[complete Microsoft MIT license](windows/assets/licenses/LICENSE-ONNXRuntime.txt)
-and [complete upstream third-party notices](windows/assets/licenses/THIRD_PARTY_NOTICES-ONNXRuntime.txt)
-with the installed application, alongside the Windows dependency notices.
-
 ## Platform components
 
-macOS uses operating-system frameworks including AppKit, SwiftUI, Vision, Core ML and SQLite's system interface. They are not copied into this source repository. Windows dependencies and their bundled notices are described in the Windows package documentation and dependency lockfile; audit them independently when adding or changing a package.
+macOS uses operating-system frameworks including AppKit, SwiftUI, Vision, Core ML and SQLite's system interface. They are not copied into this source repository.
 
 ## Türkçe
 
-Uygulama kodu, modeller, framework'ler ve görseller ayrı lisanslara tabidir. Projenin MIT lisansı diğer bileşenlerin lisansının yerine geçmez. Alejandro Buján'ın telif bildirimi ve Tendedero'nun isim/ikon koşulları [LICENSE](LICENSE) içinde korunur; ClipBoardLine kendi adını ve özgün ikonunu kullanır.
+Uygulama kodu, modeller, framework'ler ve görseller ayrı lisanslara tabidir. Projenin MIT lisansı diğer bileşenlerin lisansının yerine geçmez. Alejandro Buján'ın telif bildirimi ve Tendedero'nun isim/ikon koşulları [LICENSE](LICENSE) içinde korunur; Heybe, ClipBoardLine'ın değiştirilmiş bir sürümüdür; kendi adını ve özgün ikonunu kullanır.
 
 Sparkle dağıtımında tam lisans metnini; model kullanıldığında Apple'ın model lisansını, kod lisansını, `ACKNOWLEDGEMENTS` dosyasını ve model kaynak kaydını koruyun. Özgün MobileCLIP-S2 ağırlıkları bu proje tarafından MIT olarak yeniden lisanslanmaz. Kaynak kod paketine özel imza anahtarı, Keychain dosyası veya kullanıcı geçmişi dahil edilmez.

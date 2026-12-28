@@ -2,7 +2,7 @@ import AppKit
 import AVFoundation
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class RecordingTrimPersistenceTests: HistoryTestCase {
@@ -11,9 +11,8 @@ import XCTest
     }
     private func movie(_ f: SyntheticFixture, ext: String = "mp4") throws -> URL {
         let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-        let relative = "windows/tests/fixtures/recordings/synthetic-rgb-tone.\(ext)"
-        let candidates = [root.appendingPathComponent(relative), root.appendingPathComponent("local/public-source/clipboardline-desktop/" + relative)]
-        let source = try XCTUnwrap(candidates.first { FileManager.default.fileExists(atPath: $0.path) })
+        let relative = "Tests/Fixtures/recordings/synthetic-rgb-tone.\(ext)"
+        let source = root.appendingPathComponent(relative)
         let target = f.folder.appendingPathComponent("Original reference.\(ext)")
         try FileManager.default.copyItem(at: source, to: target)
         return target

@@ -1,5 +1,5 @@
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 
 @MainActor
 final class ExternalOpenGuardTests: XCTestCase {

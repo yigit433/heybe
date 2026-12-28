@@ -4,7 +4,7 @@ import Combine
 #endif
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 final class PublicUpdateChannelTests: HistoryTestCase {
