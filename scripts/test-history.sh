@@ -10,7 +10,7 @@ if [ -z "${SDKROOT:-}" ] && [[ "$(xcrun --find swiftc)" == /Library/Developer/Co
   SDK=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
 fi
 SOURCES=()
-for source in Sources/Tendedero/*.swift; do
+for source in Sources/Heybe/*.swift; do
   [[ "$source" == */main.swift ]] || SOURCES+=("$source")
 done
 # Cases that import XCTest unconditionally run only under `swift test`.

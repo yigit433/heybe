@@ -2,7 +2,7 @@ import AppKit
 import Carbon
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class ShelfSearchNavigationTests: HistoryTestCase {

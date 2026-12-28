@@ -3,7 +3,7 @@ import Combine
 import SwiftUI
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class ShelfProjectionTests: HistoryTestCase {

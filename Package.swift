@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "Tendedero",
+    name: "Heybe",
     platforms: [.macOS(.v14)],
     dependencies: [
         .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.10.0")
@@ -10,10 +10,10 @@ let package = Package(
     targets: [
         // Resources holds the translations. scripts/build-app.sh copies them
         // into the app, so SwiftPM leaves them alone.
-        .executableTarget(name: "Tendedero", dependencies: [.product(name: "Sparkle", package: "Sparkle")],
-                          path: "Sources/Tendedero", exclude: ["Resources"],
+        .executableTarget(name: "Heybe", dependencies: [.product(name: "Sparkle", package: "Sparkle")],
+                          path: "Sources/Heybe", exclude: ["Resources"],
                           linkerSettings: [.unsafeFlags(["-Xlinker", "-rpath", "-Xlinker", "@executable_path/../Frameworks"])]),
-        .testTarget(name: "TendederoTests", dependencies: ["Tendedero"]),
-        .testTarget(name: "ImageHistoryTests", dependencies: ["Tendedero"], path: "Tests/ImageHistoryTests")
+        .testTarget(name: "HeybeTests", dependencies: ["Heybe"]),
+        .testTarget(name: "ImageHistoryTests", dependencies: ["Heybe"], path: "Tests/ImageHistoryTests")
     ]
 )

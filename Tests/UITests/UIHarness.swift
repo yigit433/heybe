@@ -64,7 +64,7 @@ import QuartzCore
  var nativeTextView:NSTextView?
  var nativeTextVariant="Raw text"
  var nativeTextCaptures=[[String:Any]]()
- let copyBoard=NSPasteboard(name:NSPasteboard.Name("local.clipboardline.library-ui-copy"))
+ let copyBoard=NSPasteboard(name:NSPasteboard.Name("io.github.yigit433.heybe.library-ui-copy"))
  let mockPasteTargetPID:pid_t=424242
  let mockPasteField=NSObject()
  var mockPasteActivating=false
@@ -167,7 +167,7 @@ import QuartzCore
    simulatedPaste.captureTarget()
    delegate=AppDelegate(line:line,clipboardSource:clipboard,watchesFiles:false,copyPasteboard:copyBoard,directPaste:simulatedPaste)
    delegate.applicationDidFinishLaunching(n)
-   let menu=NSMenu(), app=NSMenu(), item=NSMenuItem(title:"ClipboardLine UI Test",action:nil,keyEquivalent:"")
+   let menu=NSMenu(), app=NSMenu(), item=NSMenuItem(title:"Heybe UI Test",action:nil,keyEquivalent:"")
    app.addItem(ClosureMenuItem("Settings…",key:","){self.delegate.showSettings()})
    app.addItem(ClosureMenuItem("Add 200 synthetic images"){self.addStressImages()})
    app.addItem(ClosureMenuItem("Add shelf paging fixtures"){self.addShelfPagingFixtures()})
@@ -239,7 +239,7 @@ import QuartzCore
   let stack=NSStackView();stack.orientation = .vertical;stack.spacing=9;stack.alignment = .leading;stack.translatesAutoresizingMaskIntoConstraints=false
   for (index,action) in actions.enumerated(){let button=NSButton(title:action.0,target:self,action:#selector(runFixtureAction(_:)));button.tag=index;button.bezelStyle = .rounded;button.setAccessibilityLabel(action.0);stack.addArrangedSubview(button)}
   let panel=NSPanel(contentRect:NSRect(x:0,y:0,width:320,height:CGFloat(actions.count)*35+40),styleMask:[.titled,.closable],backing:.buffered,defer:false)
-  panel.title="Fixture tools — ClipboardLine UI Test";panel.isReleasedWhenClosed=false;panel.hidesOnDeactivate=false;panel.collectionBehavior=[.fullScreenAuxiliary,.canJoinAllSpaces]
+  panel.title="Fixture tools — Heybe UI Test";panel.isReleasedWhenClosed=false;panel.hidesOnDeactivate=false;panel.collectionBehavior=[.fullScreenAuxiliary,.canJoinAllSpaces]
   panel.contentView!.addSubview(stack)
   NSLayoutConstraint.activate([stack.leadingAnchor.constraint(equalTo:panel.contentView!.leadingAnchor,constant:20),stack.topAnchor.constraint(equalTo:panel.contentView!.topAnchor,constant:20)])
   panel.center();controlsWindow=panel;panel.makeKeyAndOrderFront(nil)
@@ -258,7 +258,7 @@ import QuartzCore
    nativeTextWatcher.start();selectNativeTextVariant(at:0);return
   }
   let panel=NSPanel(contentRect:NSRect(x:0,y:0,width:720,height:360),styleMask:[.titled,.closable,.resizable],backing:.buffered,defer:false)
-  panel.title="Native text copy fixture — ClipboardLine UI Test"
+  panel.title="Native text copy fixture — Heybe UI Test"
   panel.isReleasedWhenClosed=false;panel.hidesOnDeactivate=false;panel.delegate=self
   panel.minSize=NSSize(width:640,height:330)
   let stack=NSStackView();stack.orientation = .vertical;stack.alignment = .leading;stack.spacing=12;stack.translatesAutoresizingMaskIntoConstraints=false
@@ -614,7 +614,7 @@ import QuartzCore
    let timings=self.reflectedShelfPresentationTimings()
    save(["status":"complete","passed":allChecks,"fixture":"isolated synthetic history; no real clipboard or external AX access",
     "measurement":"Native toggle synchronous elapsed time, process CPU, 16 ms main-run-loop timer lateness and read-only CALayer presentation transform; not display FPS",
-    "backgroundImageIndexingPaused":true,"processID":ProcessInfo.processInfo.processIdentifier,"sourceRevision":Bundle.main.object(forInfoDictionaryKey:"ClipboardLineForkRevision") as? String ?? "unknown","version":Bundle.main.object(forInfoDictionaryKey:"CFBundleShortVersionString") as? String ?? "unknown","reduceMotion":reduceMotion,"openDwellSeconds":0.60,"closeDwellSeconds":0.48,"groups":groups,"rapidReversals":reversals,"reducedMotionValidation":reducedMotion,"candidatePresentationTimingsAvailable":!timings.isEmpty,"candidatePresentationTimings":Array(timings.dropFirst(min(timingStart,timings.count)))])
+    "backgroundImageIndexingPaused":true,"processID":ProcessInfo.processInfo.processIdentifier,"sourceRevision":Bundle.main.object(forInfoDictionaryKey:"HeybeForkRevision") as? String ?? "unknown","version":Bundle.main.object(forInfoDictionaryKey:"CFBundleShortVersionString") as? String ?? "unknown","reduceMotion":reduceMotion,"openDwellSeconds":0.60,"closeDwellSeconds":0.48,"groups":groups,"rapidReversals":reversals,"reducedMotionValidation":reducedMotion,"candidatePresentationTimingsAvailable":!timings.isEmpty,"candidatePresentationTimings":Array(timings.dropFirst(min(timingStart,timings.count)))])
    self.finishShelfToggleBenchmark()
   }
  }
@@ -868,7 +868,7 @@ import QuartzCore
  func applicationWillTerminate(_ n:Notification){
   nativeTextWatcher.stop();record();timer?.invalidate();delegate.applicationWillTerminate(n)
   TextClipboardWatcher.isEnabled=false;ClipboardWatcher.isEnabled=false
-  if !LanguagePreferences.relaunching {UserDefaults.standard.removePersistentDomain(forName:"local.clipboardline.uitests")}
+  if !LanguagePreferences.relaunching {UserDefaults.standard.removePersistentDomain(forName:"io.github.yigit433.heybe.uitests")}
   f.cleanup()
  }
 }

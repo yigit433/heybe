@@ -2,7 +2,7 @@ import AppKit
 import AVFoundation
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class UpstreamMergeTests: HistoryTestCase {
@@ -117,6 +117,6 @@ import XCTest
         XCTAssertFalse(Shortcut(keyCode: 200, modifiers: .command, key: "a").isUsable)
         XCTAssertFalse(Shortcut(keyCode: 0, modifiers: .shift, key: "a").isUsable)
         XCTAssertFalse(Shortcut(keyCode: 0, modifiers: [.command, .capsLock], key: "a").isUsable)
-        XCTAssertEqual(AppDelegate.updatesURL.absoluteString, "https://github.com/alejandrobujan/tendedero/releases")
+        XCTAssertEqual(AppDelegate.updatesURL.absoluteString, "https://github.com/orkunisitmak/clipboardline/releases")
     }
 }

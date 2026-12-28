@@ -1,7 +1,7 @@
 #if !STANDALONE_TESTS
 import AppKit
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 
 private final class UpdateProgressCapture: @unchecked Sendable {
     private let lock = NSLock()

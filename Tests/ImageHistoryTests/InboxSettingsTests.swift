@@ -1,10 +1,10 @@
 import Foundation
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 
 final class InboxSettingsTests: XCTestCase {
     func testScreenshotSpecificLocationOverridesLegacyLocation() {
-        let folder = URL(fileURLWithPath: "/tmp/clipboardline-inbox")
+        let folder = URL(fileURLWithPath: "/tmp/heybe-inbox")
         let current: [String: Any] = [
             "location": folder.path,
             "locationScreenshot": "/Users/example/Desktop"
@@ -14,7 +14,7 @@ final class InboxSettingsTests: XCTestCase {
     }
 
     func testRestoreLeavesSettingsChangedInOptions() {
-        let folder = URL(fileURLWithPath: "/tmp/clipboardline-inbox")
+        let folder = URL(fileURLWithPath: "/tmp/heybe-inbox")
         let current: [String: Any] = [
             "location": folder.path,
             "locationScreenshot": "/Users/example/Desktop",
@@ -32,7 +32,7 @@ final class InboxSettingsTests: XCTestCase {
     }
 
     func testNewSnapshotDoesNotTreatInboxManagedValuesAsUserSettings() {
-        let folder = URL(fileURLWithPath: "/tmp/clipboardline-inbox")
+        let folder = URL(fileURLWithPath: "/tmp/heybe-inbox")
         let current: [String: Any] = [
             "location": folder.path,
             "locationScreenshot": folder.path,
@@ -48,7 +48,7 @@ final class InboxSettingsTests: XCTestCase {
     }
 
     func testNewSnapshotPreservesFullPreferencesWhenInboxIsNotApplied() {
-        let folder = URL(fileURLWithPath: "/tmp/clipboardline-inbox")
+        let folder = URL(fileURLWithPath: "/tmp/heybe-inbox")
         let current: [String: Any] = [
             "location": folder.path,
             "locationScreenshot": "/Users/example/Desktop",
@@ -68,7 +68,7 @@ final class InboxSettingsTests: XCTestCase {
     }
 
     func testFreshSnapshotPreservesDisabledThumbnailBeforeInboxIsApplied() {
-        let folder = URL(fileURLWithPath: "/tmp/clipboardline-inbox")
+        let folder = URL(fileURLWithPath: "/tmp/heybe-inbox")
         let current: [String: Any] = [
             "location": "/Users/example/Desktop",
             "locationScreenshot": "/Users/example/Desktop",
@@ -88,7 +88,7 @@ final class InboxSettingsTests: XCTestCase {
     }
 
     func testReapplyingInboxUpdatesOnlyUserChangedSavedSettings() {
-        let folder = URL(fileURLWithPath: "/tmp/clipboardline-inbox")
+        let folder = URL(fileURLWithPath: "/tmp/heybe-inbox")
         let current: [String: Any] = [
             "location": folder.path,
             "locationScreenshot": "/Users/example/Desktop",

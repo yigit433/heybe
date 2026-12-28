@@ -741,14 +741,17 @@ enum HistoryTestRunner {
             ("testZoomedImageMouseDragPansBothAxesAndClampsWithoutMovingWindow", textZoom.testZoomedImageMouseDragPansBothAxesAndClampsWithoutMovingWindow),
             ("testPreviewWheelZoomAndResetStayLocal", textZoom.testPreviewWheelZoomAndResetStayLocal)
         ]
-        for (name, test) in cases {
+        // HEYBE_TEST_FILTER="Paste,Snippet" runs only the cases whose name contains one of the terms.
+        let terms = (ProcessInfo.processInfo.environment["HEYBE_TEST_FILTER"] ?? "").split(separator: ",").map(String.init)
+        let selected = terms.isEmpty ? cases : cases.filter { entry in terms.contains { entry.0.contains($0) } }
+        for (name, test) in selected {
             let before = assertionFailures
             do { try test() }
             catch let skip as XCTSkip { print("SKIP \(name): \(skip.message)"); continue }
             catch { fail("\(name): \(error)", file: #filePath, line: #line) }
             if assertionFailures == before { print("PASS \(name)") }
         }
-        print("\(cases.count) synthetic history/layout cases, \(assertionFailures) failures")
+        print("\(selected.count) synthetic history/layout cases, \(assertionFailures) failures")
         if assertionFailures != 0 { exit(1) }
     }
 }

@@ -157,7 +157,7 @@ class ObservationPolicyTests(unittest.TestCase):
 
     def test_conflicted_localization_keeps_human_decision(self):
         self.assertEqual(labels_for(self.m, conflict=True,
-                         files=['Sources/Tendedero/Resources/tr.lproj/Localizable.strings', 'windows/locales.js']),
+                         files=['Sources/Heybe/Resources/tr.lproj/Localizable.strings', 'windows/locales.js']),
                          {'triage/needs-maintainer', 'triage/sensitive', 'triage/localization', 'triage/conflict'})
 
     def test_missing_checks_never_produce_a_ready_label(self):
@@ -173,7 +173,7 @@ class ObservationPolicyTests(unittest.TestCase):
 
     def test_policy_workflows_native_code_and_identity_files_are_sensitive(self):
         for path in ['.coderabbit.yaml', '.mergify.yml', '.github/CODEOWNERS', 'AGENTS.md',
-                     'Sources/Tendedero/PublicLinkNetwork.swift', 'Sources/UpdateInstaller/main.swift',
+                     'Sources/Heybe/PublicLinkNetwork.swift', 'Sources/UpdateInstaller/main.swift',
                      'windows/preload.cjs', 'windows/lib/network.cjs', 'windows/native/windows-bridge.ps1',
                      'scripts/check-secrets.py', 'contracts/shelf-behavior.json', 'Package.swift',
                      'update-config.json', 'credential-broker-config.json']:

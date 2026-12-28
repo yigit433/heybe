@@ -1,7 +1,7 @@
 import AppKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor final class CrossShelfPreviewTests: HistoryTestCase {
@@ -107,7 +107,7 @@ import XCTest
         let line = Line(defaults: f.defaults, inbox: f.inbox, now: { f.date }, breeze: false,
             copyImage: { imageCopies.append($0) }, copyText: { textCopies.append($0) }, library: store)
         search(line)
-        let board = NSPasteboard(name: NSPasteboard.Name("local.clipboardline.cross-shelf.\(UUID())"))
+        let board = NSPasteboard(name: NSPasteboard.Name("io.github.yigit433.heybe.cross-shelf.\(UUID())"))
         defer { board.releaseGlobally() }
         let app = AppDelegate(line: line, watchesFiles: false, copyPasteboard: board)
         app.showPreview(line.displayItems[1].id)

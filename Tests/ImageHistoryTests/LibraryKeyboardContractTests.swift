@@ -2,7 +2,7 @@ import AppKit
 import CryptoKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 /// Executes the portable Library contract through the shipping model, Store and
@@ -154,7 +154,7 @@ import XCTest
             "platform": "macos", "hostPlatform": "darwin", "mode": "model", "sourceRevision": try revision(),
             "observations": observations, "errors": errors
         ]
-        if let destination = ProcessInfo.processInfo.environment["CLIPBOARDLINE_LIBRARY_KEYBOARD_REPORT"], !destination.isEmpty {
+        if let destination = ProcessInfo.processInfo.environment["HEYBE_LIBRARY_KEYBOARD_REPORT"], !destination.isEmpty {
             let path = URL(fileURLWithPath: destination, relativeTo: checkout)
             try FileManager.default.createDirectory(at: path.deletingLastPathComponent(), withIntermediateDirectories: true)
             try JSONSerialization.data(withJSONObject: report, options: [.prettyPrinted, .sortedKeys]).write(to: path, options: .atomic)
@@ -162,8 +162,8 @@ import XCTest
         // Existing CI uploads its shelf report as a single file. Keep the
         // additional, independently hashed contract in that same authenticated
         // artifact without expanding workflow or credential permissions.
-        if ProcessInfo.processInfo.environment["CLIPBOARDLINE_LIBRARY_KEYBOARD_REPORT"] == nil,
-           let destination = ProcessInfo.processInfo.environment["CLIPBOARDLINE_PARITY_REPORT"], !destination.isEmpty {
+        if ProcessInfo.processInfo.environment["HEYBE_LIBRARY_KEYBOARD_REPORT"] == nil,
+           let destination = ProcessInfo.processInfo.environment["HEYBE_PARITY_REPORT"], !destination.isEmpty {
             let path = URL(fileURLWithPath: destination, relativeTo: checkout)
             var envelope = try required(JSONSerialization.jsonObject(with: Data(contentsOf: path)), [String: Any].self)
             envelope["libraryKeyboard"] = report

@@ -1,0 +1,555 @@
+/* Upstream translations retained; untranslated fork additions fall back to English. */
+"%d app copies will move to recoverable Trash. %d original files stay in place; only their history entries are removed." = "%d copies de l’app seront déplacées vers la corbeille récupérable. Les %d fichiers d’origine resteront à leur place ; seules leurs entrées d’historique seront supprimées.";
+"%d items" = "%d éléments";
+"%d items copied" = "%d éléments copiés";
+"%d selected" = "%d sélectionnés";
+"A free filename could not be found" = "Impossible de trouver un nom de fichier disponible";
+"About" = "À propos";
+"Add Folder…" = "Ajouter un dossier…";
+"Add tag…" = "Ajouter une étiquette…";
+"Add to folder" = "Ajouter au dossier";
+"Added" = "Ajouté";
+"All" = "Tout";
+"Also watch folders" = "Surveiller aussi des dossiers";
+"Any time" = "À tout moment";
+"Appearance" = "Apparence";
+"Application" = "Application";
+"Apply domain" = "Appliquer le domaine";
+"Both shelves" = "Les deux étagères";
+"Bring the line down" = "Faire descendre la corde";
+"Cancel" = "Annuler";
+"Capture copied links" = "Enregistrer les liens copiés";
+"Change Shortcut" = "Modifier le raccourci";
+"Change Shortcut…" = "Modifier le raccourci…";
+"Changes could not be saved; keep this draft open" = "Impossible d’enregistrer les modifications ; gardez ce brouillon ouvert";
+"Changes saved" = "Modifications enregistrées";
+"Check upstream releases…" = "Rechercher les versions amont…";
+"Choose a valid destination or a unique name (1–64 characters)" = "Choisissez une destination valide ou un nom unique (1–64 caractères)";
+"Clear filters" = "Effacer les filtres";
+"Clipboard" = "Presse-papiers";
+"Close" = "Fermer";
+"Close preview" = "Fermer l’aperçu";
+"Colors" = "Couleurs";
+"Contacts the linked website or YouTube in the background. Private markers, local addresses and links with known secret parameters are skipped." = "Contacte le site web associé ou YouTube en arrière-plan. Les marqueurs privés, les adresses locales et les liens avec des paramètres secrets connus sont ignorés.";
+"Content type" = "Type de contenu";
+"Copied" = "Copié";
+"Copied web addresses appear here when link capture is enabled" = "Les adresses web copiées s’affichent ici lorsque la capture des liens est activée";
+"Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "Les copies sont enregistrées localement. La capture du texte et des liens est silencieuse. Une adresse web seule va dans Liens ; les paragraphes restent du texte.";
+"Copy" = "Copier";
+"Copy latest image" = "Copier la dernière image";
+"Copy-latest shortcut" = "Raccourci de copie de la dernière image";
+"Could not change the login setting" = "Impossible de modifier l’ouverture à la connexion";
+"Could not copy selected items" = "Impossible de copier les éléments sélectionnés";
+"Could not export copies" = "Impossible d’exporter les copies";
+"Could not save a favorite copy" = "Impossible d’enregistrer un élément épinglé";
+"Could not save text history" = "Impossible d’enregistrer l’historique du texte";
+"Discard" = "Jeter";
+"Dismiss" = "Ignorer";
+"Domain, e.g. youtube.com" = "Domaine, p. ex. youtube.com";
+"Edit text" = "Modifier le texte";
+"Editing · changes are saved automatically" = "Modification · les changements sont enregistrés automatiquement";
+"Escape cancels. Delete removes the shortcut." = "Échap annule. Effacer supprime le raccourci.";
+"Export copies" = "Exporter les copies";
+"Export copies…" = "Exporter les copies…";
+"Exported %d · failed %d" = "Exportées : %d · échecs : %d";
+"Favorite an item, or add a folder or tag to keep it here." = "Épinglez un élément, ou ajoutez un dossier ou une étiquette pour le conserver ici.";
+"Favorites" = "Épinglés";
+"Favorites, folders and tags keep items permanently. Other copies follow your history setting." = "Les éléments épinglés, les dossiers et les étiquettes sont conservés indéfiniment. Les autres copies suivent les limites de l’historique.";
+"Fetch link titles and thumbnails" = "Récupérer les titres et miniatures des liens";
+"File could not be read or safely saved" = "Impossible de lire ou d’enregistrer le fichier en toute sécurité";
+"Filtered view" = "Vue filtrée";
+"Filters" = "Filtres";
+"Folder" = "Dossier";
+"Folders" = "Dossiers";
+"General" = "Général";
+"Handle screenshots" = "Gérer les captures d’écran";
+"Hang copied images" = "Accrocher les images copiées";
+"Hang copied text" = "Afficher le texte copié sur la corde";
+"Hide line" = "Masquer la corde";
+"History" = "Historique";
+"Image" = "Image";
+"Image preview" = "Aperçu de l’image";
+"Image, text and link shelves, with a private local library." = "Étagères d’images, de texte et de liens, avec une bibliothèque locale privée.";
+"Images" = "Images";
+"Its contents stay in your library." = "Son contenu reste dans votre bibliothèque.";
+"Keep for %d days" = "Conserver pendant %d jours";
+"Keyboard shortcuts" = "Raccourcis clavier";
+"Large" = "Grande";
+"Last 30 days" = "30 derniers jours";
+"Last 7 days" = "7 derniers jours";
+"Last copied" = "Dernière copie";
+"Let Heybe handle your screenshots?" = "Laisser Heybe gérer vos captures d’écran ?";
+"Library" = "Bibliothèque";
+"Library could not be opened. Existing history is kept; capture is paused." = "Impossible d’ouvrir la bibliothèque. L’historique existant est conservé ; la capture est suspendue.";
+"Library could not be saved or opened" = "Impossible d’enregistrer ou d’ouvrir la bibliothèque";
+"Library…" = "Bibliothèque…";
+"Link" = "Lien";
+"Link copied" = "Lien copié";
+"Link preview" = "Aperçu du lien";
+"Link preview could not be saved; the link is kept" = "Impossible d’enregistrer l’aperçu du lien ; le lien est conservé";
+"Link previews" = "Aperçus des liens";
+"Links" = "Liens";
+"Loading" = "Chargement";
+"Loading…" = "Chargement…";
+"Markup" = "Annotation";
+"Medium" = "Moyenne";
+"Move %d items to recoverable Trash?" = "Déplacer %d éléments vers la corbeille récupérable ?";
+"Move Heybe to the Applications folder and try again." = "Placez Heybe dans le dossier Applications, puis réessayez.";
+"Move app copies to Trash" = "Déplacer les copies de l’app vers la corbeille";
+"Move selected texts to recoverable Trash?" = "Déplacer les textes sélectionnés vers la corbeille récupérable ?";
+"Move this text to recoverable Trash?" = "Déplacer ce texte vers la corbeille récupérable ?";
+"Move to Trash" = "Placer dans la corbeille";
+"Move to Trash…" = "Déplacer vers la corbeille…";
+"Move to folder" = "Déplacer vers le dossier";
+"My library" = "Ma bibliothèque";
+"Neutral glass" = "Verre neutre";
+"New folder" = "Nouveau dossier";
+"New images saved to this folder will hang on the line." = "Les nouvelles images enregistrées dans ce dossier s’accrocheront à la corde.";
+"New note" = "Nouvelle note";
+"New subfolder" = "Nouveau sous-dossier";
+"Newest first" = "Plus récent d’abord";
+"Next item" = "Élément suivant";
+"No matching items" = "Aucun élément correspondant";
+"None" = "Aucun";
+"Not now" = "Plus tard";
+"Note" = "Mémo";
+"Nothing here yet" = "Rien ici pour le moment";
+"Off" = "Désactivé";
+"Oldest first" = "Plus ancien d’abord";
+"On the line" = "Sur la corde";
+"Open" = "Ouvrir";
+"Open at login" = "Ouvrir à l’ouverture de session";
+"Open data folder" = "Ouvrir le dossier de données";
+"Open file" = "Ouvrir le fichier";
+"Open folder" = "Ouvrir le dossier";
+"Open in browser" = "Ouvrir dans le navigateur";
+"Open library" = "Ouvrir la bibliothèque";
+"Open screenshots folder" = "Ouvrir le dossier des captures";
+"Over full screen apps" = "Au-dessus des apps en plein écran";
+"Pin favorite" = "Épingler";
+"Press a key with Control or Command" = "Appuyez sur une touche avec Contrôle ou Commande";
+"Press the new shortcut" = "Appuyez sur le nouveau raccourci";
+"Preview" = "Aperçu";
+"Preview unavailable; your link is saved" = "Aperçu indisponible ; votre lien est enregistré";
+"Previous item" = "Élément précédent";
+"Quick Look" = "Coup d’œil";
+"Quit %@" = "Quitter %@";
+"Recent copies" = "Copies récentes";
+"Record shortcut…" = "Enregistrer un raccourci…";
+"Refresh link preview" = "Actualiser l’aperçu du lien";
+"Remove folder" = "Supprimer le dossier";
+"Remove history entries" = "Supprimer les entrées de l’historique";
+"Remove selected images?" = "Supprimer les images sélectionnées ?";
+"Remove tag" = "Supprimer l’étiquette";
+"Remove this folder?" = "Supprimer ce dossier ?";
+"Remove this tag?" = "Supprimer cette étiquette ?";
+"Rename folder" = "Renommer le dossier";
+"Rename tag" = "Renommer l’étiquette";
+"Reset zoom" = "Réinitialiser le zoom";
+"Restore" = "Restaurer";
+"Save" = "Enregistrer";
+"Save shortcut" = "Enregistrer le raccourci";
+"Save to Desktop" = "Enregistrer sur le bureau";
+"Save to library" = "Enregistrer dans la bibliothèque";
+"Screenshots" = "Captures d’écran";
+"Screenshots hang instantly and skip the Desktop. Your macOS screenshot settings are restored when the app quits." = "Les captures d’écran apparaissent instantanément sur la corde et évitent le Bureau. Les réglages de capture d’écran de macOS sont rétablis à la fermeture de l’app.";
+"Screenshots will hang on the line the instant you take them, without the floating thumbnail, and will not pile up on your Desktop. Drag one to a folder to keep it, or discard it with the cross. You can turn this off in Settings, and your settings come back when Heybe quits." = "Les captures d’écran apparaissent sur la corde dès que vous les prenez, sans vignette flottante et sans s’accumuler sur le Bureau. Faites-en glisser une vers un dossier pour la conserver, ou supprimez-la avec la croix. Vous pouvez désactiver cette option dans Réglages ; vos réglages sont restaurés à la fermeture de Heybe.";
+"Search this view" = "Rechercher dans cette vue";
+"Select an item to view its details" = "Sélectionnez un élément pour afficher ses détails";
+"Selected files could not be read; nothing was copied" = "Impossible de lire les fichiers sélectionnés ; rien n’a été copié";
+"Set copy-latest shortcut" = "Définir le raccourci de copie de la dernière image";
+"Settings" = "Réglages";
+"Settings…" = "Réglages…";
+"Shelf settings" = "Réglages des étagères";
+"Shortcut" = "Raccourci";
+"Shortcut unavailable; the previous shortcut is kept" = "Raccourci indisponible ; l’ancien raccourci est conservé";
+"Show details" = "Afficher les détails";
+"Show in Finder" = "Afficher dans le Finder";
+"Show line" = "Afficher la corde";
+"Show or hide the line" = "Afficher ou masquer la corde";
+"Size" = "Taille";
+"Small" = "Petite";
+"Soft colors" = "Couleurs douces";
+"Some app copies could not be moved to Trash" = "Impossible de déplacer certaines copies de l’app vers la corbeille";
+"Some text copies could not be moved to Trash" = "Impossible de déplacer certaines copies de texte vers la corbeille";
+"Sort" = "Trier";
+"Sounds" = "Sons";
+"Sources" = "Sources";
+"Space" = "Espace";
+"Stop Watching" = "Ne plus surveiller";
+"Switch shelf" = "Changer d’étagère";
+"Tab switches the active shelf" = "La touche Tabulation change l’étagère active";
+"Tag" = "Étiquette";
+"Tags" = "Étiquettes";
+"Tags (match all)" = "Étiquettes (toutes obligatoires)";
+"Take a screenshot and it will hang here" = "Prenez une capture d’écran et elle s’accrochera ici";
+"Take down" = "Décrocher";
+"Take down everything to the left" = "Tout décrocher à gauche";
+"Take down everything to the right" = "Tout décrocher à droite";
+"Text" = "Texte";
+"Text archive could not be opened; the existing file is kept" = "Impossible d’ouvrir l’archive de texte ; le fichier existant est conservé";
+"Text archive is full; new text was not saved" = "L’archive de texte est pleine ; le nouveau texte n’a pas été enregistré";
+"Text copied" = "Texte copié";
+"Text preview" = "Aperçu du texte";
+"Texts" = "Textes";
+"Texts appear here after you enable Hang copied text" = "Les textes apparaissent ici lorsque vous activez « Afficher le texte copié »";
+"This selection is too large to copy; select fewer items" = "Cette sélection est trop volumineuse pour être copiée ; sélectionnez moins d’éléments";
+"Title" = "Titre";
+"Toggle full screen" = "Activer ou désactiver le plein écran";
+"Trash" = "Corbeille";
+"Try another filter or view your recent copies." = "Essayez un autre filtre ou consultez vos copies récentes.";
+"Turn on" = "Activer";
+"Turn on Fetch link titles and thumbnails in Settings to refresh link previews" = "Activez « Récupérer les titres et miniatures des liens » dans Réglages pour actualiser les aperçus des liens";
+"Unorganized" = "Non classé";
+"Unpin" = "Désépingler";
+"Unsaved copies are kept for %d days" = "Les copies non enregistrées sont conservées pendant %d jours";
+"Unsaved copies expire to recoverable Trash. Saved items and original files are kept." = "À leur expiration, les copies non enregistrées sont envoyées dans la corbeille récupérable. Les éléments enregistrés et les fichiers d’origine sont conservés.";
+"Untitled note" = "Note sans titre";
+"Use Control or Command with a key" = "Utilisez Contrôle ou Commande avec une touche";
+"Use ⌃⌥L" = "Utilisez ⌃⌥L";
+"Version" = "Numéro de version";
+"View" = "Afficher";
+"View recent copies" = "Afficher les copies récentes";
+"Watch" = "Surveiller";
+"Watch up to three folders for new images. Removing a folder leaves its files untouched." = "Surveillez jusqu’à trois dossiers pour détecter les nouvelles images. La suppression d’un dossier ne modifie pas ses fichiers.";
+"When something new hangs" = "Quand une nouvelle capture s’accroche";
+"When the pointer rests in the menu bar" = "Quand le pointeur reste dans la barre des menus";
+"You can restore them from Library → Trash. Original files stay in place." = "Vous pouvez les restaurer depuis Bibliothèque → Corbeille. Les fichiers d’origine restent à leur place.";
+
+// Standard text editing
+"Edit" = "Édition";
+"Undo" = "Annuler";
+"Redo" = "Rétablir";
+"Cut" = "Couper";
+"Paste" = "Coller";
+"Select all" = "Tout sélectionner";
+
+"Remove from folder" = "Retirer du dossier";
+
+"All types" = "Tous les types";
+"Click the text to edit" = "Cliquez sur le texte pour le modifier";
+"Done" = "Terminé";
+"Extend selection down" = "Étendre la sélection vers le bas";
+"Extend selection up" = "Étendre la sélection vers le haut";
+"Finish editing" = "Terminer la modification";
+"Link thumbnail" = "Vignette du lien";
+"Move down" = "Déplacer vers le bas";
+"Move up" = "Déplacer vers le haut";
+"Press a key, then click Save shortcut" = "Appuyez sur une touche, puis cliquez sur Enregistrer le raccourci";
+"Reset all browsing shortcuts" = "Réinitialiser tous les raccourcis de navigation";
+"Reset to default" = "Rétablir les valeurs par défaut";
+"Select next item" = "Sélectionner l’élément suivant";
+"Select previous item" = "Sélectionner l’élément précédent";
+"Set shortcut" = "Définir le raccourci";
+"Show pinned items" = "Afficher les éléments épinglés";
+"Single keys work while browsing the line, Library or a preview. Typing and standard editing shortcuts stay with the editor." = "Les touches seules fonctionnent lors de la navigation sur la corde, dans la Bibliothèque ou dans un aperçu. La saisie et les raccourcis d’édition standard restent actifs dans l’éditeur.";
+"This shortcut is already used for %@" = "Ce raccourci est déjà utilisé pour %@";
+"This shortcut opens Library from other apps. The browsing shortcut above works on the line." = "Ce raccourci ouvre la Bibliothèque depuis d’autres apps. Le raccourci de navigation ci-dessus fonctionne sur la corde.";
+"Visible shelves" = "Étagères visibles";
+
+"Browsing shortcuts" = "Raccourcis de navigation";
+"Navigation and selection" = "Navigation et sélection";
+"Library actions" = "Actions de la bibliothèque";
+
+/* Language, status and local image search. */
+"Language" = "Langue";
+"System default" = "Réglage système par défaut";
+"Reopen to apply language" = "Rouvrez l’app pour appliquer la langue";
+"Open edits are saved before the app reopens." = "Les modifications en cours sont enregistrées avant le redémarrage de l’app.";
+"The app could not reopen. Quit and open it to apply the language." = "Impossible de rouvrir l’app. Quittez-la puis ouvrez-la pour appliquer la langue.";
+"The line is empty" = "La corde est vide";
+"%d images · %d texts · %d links on the line" = "%d images · %d textes · %d liens sur la corde";
+"Reading images… %d of %d" = "Lecture des images… %d sur %d";
+"Search in" = "Rechercher dans";
+"Text and visual content" = "Texte et contenu visuel";
+"Text only (including OCR)" = "Texte uniquement (OCR compris)";
+"Visual content only" = "Contenu visuel uniquement";
+"Image text is read locally. Describe images in English for best visual matches." = "Le texte des images est reconnu localement. Décrivez les images en anglais pour obtenir les meilleures correspondances visuelles.";
+
+"Best match" = "Meilleure correspondance";
+
+"Grid" = "Grille";
+
+"List" = "Liste";
+
+"More" = "Plus";
+
+"Title, Z–A" = "Titre, Z–A";
+
+"Toggle sidebar" = "Afficher ou masquer la barre latérale";
+
+"Hide details" = "Masquer les détails";
+
+"Undo take down" = "Annuler le retrait";
+"Toggle link shelf" = "Afficher/masquer les liens";
+"Toggle text shelf" = "Afficher/masquer les textes";
+"Toggle image shelf" = "Afficher/masquer les images";
+"Pin to folder…" = "Épingler dans un dossier…";
+"Pin %d items to a folder" = "Épingler %d éléments dans un dossier";
+"Pin without folder" = "Épingler sans dossier";
+
+/* Search across the visible shelves. */
+"Clear search" = "Effacer la recherche";
+"Search text and OCR" = "Rechercher dans le texte et l’OCR";
+
+"Browse results" = "Parcourir les résultats";
+
+"Search shelves" = "Rechercher dans les lignes";
+"Search visible shelves…" = "Rechercher dans les lignes visibles…";
+
+/* Jump to either end of the active shelf. */
+"First item" = "Premier élément";
+"Last item" = "Dernier élément";
+
+/* Keyboard workflow */
+"Paste into previous app" = "Coller dans l’application précédente";
+"Copy text from image" = "Copier le texte de l’image";
+"Select item %d" = "Sélectionner l’élément %d";
+"Search folders…" = "Rechercher des dossiers…";
+"Search tags…" = "Rechercher des étiquettes…";
+"Add tag to %d items" = "Ajouter une étiquette à %d éléments";
+"Create tag “%@”" = "Créer l’étiquette « %@ »";
+"No matching folders" = "Aucun dossier correspondant";
+"No matching tags" = "Aucune étiquette correspondante";
+"Search shelves from other apps" = "Rechercher dans les lignes depuis d’autres applications";
+"This shortcut opens the shelves with search ready." = "Ce raccourci ouvre les lignes avec la recherche prête.";
+"Reading image text…" = "Lecture du texte de l’image…";
+"Image text copied" = "Texte de l’image copié";
+"No text found in image" = "Aucun texte trouvé dans l’image";
+"Image text unavailable" = "Texte de l’image indisponible";
+"Could not copy image text" = "Impossible de copier le texte de l’image";
+"Accessibility permission is needed to paste into another app." = "L’autorisation Accessibilité est nécessaire pour coller dans une autre application.";
+"Open Accessibility Settings" = "Ouvrir les réglages d’accessibilité";
+"Select a text field in another app, then reopen the shelves." = "Sélectionnez un champ de texte dans une autre application, puis rouvrez les lignes.";
+"The target text field changed. Reopen the shelves and try again." = "Le champ de texte cible a changé. Rouvrez les lignes et réessayez.";
+"Could not paste into the target app." = "Impossible de coller dans l’application cible.";
+"Pasted" = "Collé";
+
+// Manual in-app updates.
+"App updates" = "Mises à jour de l’app";
+"Check for an update when you are ready." = "Recherchez une mise à jour lorsque vous le souhaitez.";
+"Check for updates…" = "Rechercher des mises à jour…";
+"Checking for updates…" = "Recherche des mises à jour…";
+"Disconnect GitHub" = "Déconnecter GitHub";
+"Downloading update…" = "Téléchargement de la mise à jour…";
+"Enter a valid GitHub access token." = "Saisissez un jeton d’accès GitHub valide.";
+"For a private repository, create a fine-grained token for this repository with Contents: Read-only. The token is stored in this Mac’s Keychain." = "Pour un dépôt privé, créez un jeton à accès précis pour ce dépôt avec l’autorisation Contents: Read-only. Le jeton est stocké dans le Keychain de ce Mac.";
+"GitHub access" = "Accès à GitHub";
+"GitHub access token" = "Jeton d’accès GitHub";
+"GitHub could not access the private repository. Add a token with Contents: Read-only access to this repository." = "GitHub n’a pas pu accéder au dépôt privé. Ajoutez un jeton avec l’autorisation Contents: Read-only pour ce dépôt.";
+"GitHub could not complete the update request. Try again later." = "GitHub n’a pas pu terminer la demande de mise à jour. Réessayez plus tard.";
+"GitHub token removed from this Mac." = "Le jeton GitHub a été supprimé de ce Mac.";
+"GitHub token saved in Keychain." = "Jeton GitHub enregistré dans Keychain.";
+"Install and reopen" = "Installer et rouvrir";
+"Quit the app to finish installing the update." = "Quittez l’app pour terminer l’installation de la mise à jour.";
+"Release notes" = "Notes de version";
+"Save token" = "Enregistrer le jeton";
+"Save your open edits before installing the update." = "Enregistrez vos modifications en cours avant d’installer la mise à jour.";
+"The GitHub token could not be accessed in Keychain." = "Impossible d’accéder au jeton GitHub dans Keychain.";
+"The update download has an unexpected size." = "La taille du téléchargement de la mise à jour est inattendue.";
+"The update was not installed." = "La mise à jour n’a pas été installée.";
+"Token saved" = "Jeton enregistré";
+"Update check could not be completed." = "Impossible de terminer la recherche de mises à jour.";
+"Updates are available in the installed review app." = "Des mises à jour sont disponibles dans l’app de révision installée.";
+"Updates are downloaded only when you choose Install. Your history and settings stay on this Mac." = "Les mises à jour sont téléchargées uniquement lorsque vous choisissez Installer. Votre historique et vos réglages restent sur ce Mac.";
+"Verifying update…" = "Vérification de la mise à jour…";
+"Version %@ is ready to install." = "La version %@ est prête à être installée.";
+"You are up to date." = "Vous disposez de la dernière version.";
+"The update repository is invalid." = "Le dépôt des mises à jour n’est pas valide.";
+"The release contains an invalid download address." = "La version contient une adresse de téléchargement non valide.";
+"The update manifest is malformed." = "Le manifeste de mise à jour est mal formé.";
+"The update manifest signature is invalid." = "La signature du manifeste de mise à jour n’est pas valide.";
+"The update manifest contains invalid release information." = "Le manifeste de mise à jour contient des informations de version non valides.";
+"The update belongs to another repository." = "La mise à jour appartient à un autre dépôt.";
+"The update is not newer than the installed application." = "La mise à jour n’est pas plus récente que l’application installée.";
+"The update archive exceeds the download limit." = "L’archive de mise à jour dépasse la limite de téléchargement.";
+"The update has no application information." = "La mise à jour ne contient aucune information sur l’application.";
+"The update belongs to another application." = "La mise à jour appartient à une autre application.";
+"The update executable is invalid." = "L’exécutable de la mise à jour n’est pas valide.";
+"The update staging directory is not private." = "Le dossier de préparation de la mise à jour n’est pas privé.";
+"The update is missing a supported architecture." = "Il manque une architecture prise en charge dans la mise à jour.";
+"The application signature is missing." = "La signature de l’application est absente.";
+"The application signature is invalid." = "La signature de l’application n’est pas valide.";
+"The signing certificate could not be read." = "Le certificat de signature n’a pas pu être lu.";
+"An ad-hoc or unrelated application cannot install updates." = "Une application à signature ad hoc ou sans rapport ne peut pas installer de mises à jour.";
+"The application identity is missing." = "L’identité de l’application est absente.";
+"The application identity could not be read." = "L’identité de l’application n’a pas pu être lue.";
+"The application identity is empty." = "L’identité de l’application est vide.";
+"The installed build is invalid." = "Le build installé n’est pas valide.";
+"The downloaded version does not match the release." = "La version téléchargée ne correspond pas à la version publiée.";
+"This update needs a newer version of macOS." = "Cette mise à jour nécessite une version plus récente de macOS.";
+"The update changed the trusted application identity." = "La mise à jour a modifié l’identité de confiance de l’application.";
+"The update is not signed by the installed application's publisher." = "La mise à jour n’est pas signée par l’éditeur de l’application installée.";
+"The installed architectures have different signing identities." = "Les architectures installées ont des identités de signature différentes.";
+"The update download is incomplete." = "Le téléchargement de la mise à jour est incomplet.";
+"The update download failed its integrity check." = "Le téléchargement de la mise à jour a échoué à la vérification d’intégrité.";
+"The update staging directory is already in use." = "Le dossier de préparation de la mise à jour est déjà utilisé.";
+"The update archive could not be opened." = "L’archive de mise à jour n’a pas pu être ouverte.";
+"The installed application path is unsafe." = "Le chemin de l’application installée n’est pas sûr.";
+"Move the app to a writable Applications folder before updating." = "Déplacez l’application dans un dossier Applications accessible en écriture avant de mettre à jour.";
+"The update installer is missing." = "L’installeur de mise à jour est introuvable.";
+
+/* Image markup additions. */
+"Annotation color" = "Couleur d’annotation";
+"Annotation text" = "Texte de l’annotation";
+"Arrow" = "Flèche";
+"Clear annotations" = "Effacer les annotations";
+"Delete annotation" = "Supprimer l’annotation";
+"Ellipse" = "Forme elliptique";
+"Fill shape" = "Remplir la forme";
+"Heavy" = "Très épais";
+"Image markup" = "Annoter l’image";
+"Line" = "Ligne";
+"Marker" = "Surligneur";
+"Markup status" = "État de l’annotation";
+"Pen" = "Stylo";
+"Rectangle" = "Forme rectangulaire";
+"Select annotation" = "Sélectionner une annotation";
+"Stroke width" = "Épaisseur du trait";
+"Text annotation" = "Ajouter du texte";
+"Thick" = "Épais";
+"Thin" = "Fin";
+
+"Markup image" = "Annoter l’image";
+
+"Image changes could not be saved. Your edits are still here." = "Impossible d’enregistrer les modifications. Vos retouches sont conservées ici.";
+
+"Image changes saved" = "Modifications de l’image enregistrées";
+
+"Unsaved image changes" = "Modifications de l’image non enregistrées";
+
+"Very large" = "Très grand";
+
+"Annotation text size" = "Taille du texte d’annotation";
+"Authorize saved token…" = "Autoriser le jeton enregistré…";
+"macOS may ask once for access to a previously saved token. App updates keep this authorization." = "macOS peut demander une autorisation unique pour accéder au jeton enregistré. Les mises à jour conservent cette autorisation.";
+
+/* Automatic update checks. */
+"Automatically check for updates" = "Rechercher automatiquement les mises à jour";
+"Checks at launch, every 12 hours and when you open About. Installation starts only when you choose." = "Recherche les mises à jour au lancement, toutes les 12 heures et à l’ouverture d’À propos. L’installation commence uniquement à votre demande.";
+"Update available" = "Mise à jour disponible";
+"Heybe %@ is ready to install." = "Heybe %@ est prêt à être installé.";
+"Install update…" = "Installer la mise à jour…";
+"New versions also appear in the menu bar. macOS may ask to allow notifications." = "Les nouvelles versions apparaissent aussi dans la barre des menus. macOS peut demander l’autorisation d’envoyer des notifications.";
+
+"Name and pin…" = "Nommer et épingler…";
+"Add a name for search…" = "Ajouter un nom pour la recherche…";
+"Pin with name" = "Épingler avec un nom";
+"Enter a name (1–160 characters)" = "Saisissez un nom (1 à 160 caractères)";
+"Item %d of %d" = "Élément %d sur %d";
+"Save and next" = "Enregistrer et suivant";
+"This item is no longer available. Press Esc to leave." = "Cet élément n’est plus disponible. Appuyez sur Échap pour quitter.";
+"Annotation style" = "Style d’annotation";
+"More annotation actions" = "Autres actions d’annotation";
+"Annotation tool" = "Outil d’annotation";
+
+"Previous shelf page" = "Page précédente de la corde";
+
+"Next shelf page" = "Page suivante de la corde";
+
+/* Searchable action bar. */
+"Actions" = "Actions";
+"Available on the shelves" = "Disponible dans les étagères";
+"Available in Library" = "Disponible dans la bibliothèque";
+"Available on the shelves or in Library" = "Disponible dans les étagères ou la bibliothèque";
+"Edit item details" = "Modifier les détails de l’élément";
+"Finish editing first" = "Terminez d’abord la modification";
+"Library unavailable" = "Bibliothèque indisponible";
+"Library views" = "Vues de la bibliothèque";
+"No annotations to clear" = "Aucune annotation à effacer";
+"No filters to clear" = "Aucun filtre à effacer";
+"No images on the line" = "Aucune image sur la corde";
+"No items in this view" = "Aucun élément dans cette vue";
+"No items to the left" = "Aucun élément à gauche";
+"No items to the right" = "Aucun élément à droite";
+"No matching actions" = "Aucune action correspondante";
+"No update available" = "Aucune mise à jour disponible";
+"Nothing to redo" = "Rien à rétablir";
+"Nothing to undo" = "Rien à annuler";
+"Open a shelf or Library first" = "Ouvrez d’abord une étagère ou la bibliothèque";
+"Organization" = "Organisation";
+"Run action" = "Exécuter l’action";
+"Search" = "Recherche";
+"Search actions…" = "Rechercher des actions…";
+"Search contents" = "Rechercher du contenu";
+"Search library" = "Rechercher dans la bibliothèque";
+"Search visible shelves: text, links and image OCR" = "Rechercher dans les étagères visibles : texte, liens et OCR des images";
+"Select a folder first" = "Sélectionnez d’abord un dossier";
+"Select a link first" = "Sélectionnez d’abord un lien";
+"Select a tag first" = "Sélectionnez d’abord une étiquette";
+"Select a text item first" = "Sélectionnez d’abord un élément de texte";
+"Select a top-level folder first" = "Sélectionnez d’abord un dossier principal";
+"Select a video first" = "Sélectionnez d’abord une vidéo";
+"Select an annotation first" = "Sélectionnez d’abord une annotation";
+"Select an image in the screenshots inbox first" = "Sélectionnez d’abord une image dans la boîte de réception des captures";
+"Select an item first" = "Sélectionnez d’abord un élément";
+"Select an item in Trash first" = "Sélectionnez d’abord un élément dans la corbeille";
+"Select items in a different folder first" = "Sélectionnez d’abord des éléments dans un autre dossier";
+"Select one image first" = "Sélectionnez d’abord une seule image";
+"Select one item first" = "Sélectionnez d’abord un seul élément";
+"Selected item" = "Élément sélectionné";
+"Shelves" = "Étagères";
+"Start editing text first" = "Commencez d’abord à modifier le texte";
+"Start image markup first" = "Commencez d’abord à annoter l’image";
+"Trim video" = "Rogner la vidéo";
+"Update checks unavailable" = "Vérification des mises à jour indisponible";
+
+// Image cropping
+"Crop image" = "Recadrer l’image";
+"Apply crop" = "Appliquer le recadrage";
+"Reset crop" = "Réinitialiser le recadrage";
+"Cancel crop" = "Annuler le recadrage";
+"Drag to select the crop area. Enter applies; Esc cancels." = "Faites glisser pour sélectionner la zone à recadrer. Entrée applique ; Échap annule.";
+
+// macOS 27 names the former Accessibility permission differently.
+"Allow this app in Privacy & Security → Device Control and Data Access to paste into another app." = "Pour coller dans une autre app, autorisez cette app dans Confidentialité et sécurité → Device Control and Data Access.";
+"Open Device Control and Data Access" = "Ouvrir Device Control and Data Access";
+"Last checked" = "Dernière vérification";
+
+"Updates" = "Mises à jour";
+
+"Update…" = "Mise à jour…";
+
+"Checks at launch and every hour. You choose when to download and install." = "Vérifie au lancement et toutes les heures. Vous choisissez quand télécharger et installer.";
+
+"Signed updates · No account or token needed" = "Mises à jour signées · Aucun compte ni jeton requis";
+
+"Copies to clear" = "Copies à effacer";
+
+"%d unsaved copies" = "%d copies non enregistrées";
+
+"Clear unsaved copies…" = "Effacer les copies non enregistrées…";
+
+"Clear unsaved copies?" = "Effacer les copies non enregistrées ?";
+
+"%d unsaved copies will move to recoverable Library Trash. Pinned items, saved items, folders, tags and original files are kept." = "%d copies non enregistrées seront déplacées vers la corbeille récupérable de la bibliothèque. Les éléments épinglés et enregistrés, les dossiers, les étiquettes et les fichiers d’origine seront conservés.";
+
+
+"A shortcut could not be restored after recording. Choose another combination in Settings." = "Un raccourci n’a pas pu être rétabli après l’enregistrement. Choisissez une autre combinaison dans Réglages.";
+
+"Focus next pane" = "Activer le volet suivant";
+
+"Focus previous pane" = "Activer le volet précédent";
+
+"Undo Move to Trash" = "Annuler le déplacement vers la corbeille";
+
+/* Image markup errors. */
+"The image markup document is invalid." = "Le document de marquage de l’image n’est pas valide.";
+"This image could not be opened for markup." = "Impossible d’ouvrir cette image pour la marquer.";
+"Markup supports images up to 80 megapixels." = "Le marquage prend en charge les images jusqu’à 80 mégapixels.";
+"The marked image could not be rendered." = "Impossible de générer l’image annotée.";
+
+
+/* Permanent deletion from Trash. */
+"Delete %d items permanently?" = "Supprimer définitivement %d éléments ?";
+"Delete permanently" = "Supprimer définitivement";
+"Delete permanently…" = "Supprimer définitivement…";
+"Deleted %d items permanently" = "%d éléments supprimés définitivement";
+"Empty Trash" = "Vider la corbeille";
+"Empty Trash and delete %d items permanently?" = "Vider la corbeille et supprimer définitivement %d éléments ?";
+"Empty Trash…" = "Vider la corbeille…";
+"They cannot be restored. Copies the app made go to the Mac’s Trash; original files elsewhere stay where they are." = "Ils ne pourront pas être restaurés. Les copies créées par l’app vont dans la Corbeille du Mac ; les fichiers originaux situés ailleurs restent en place.";
+"Trash is empty" = "La corbeille est vide";
+
+/* Heybe theme. */
+"Kilim colors" = "Couleurs kilim";

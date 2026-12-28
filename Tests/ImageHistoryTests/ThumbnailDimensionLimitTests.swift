@@ -2,7 +2,7 @@ import XCTest
 import CoreGraphics
 import ImageIO
 import UniformTypeIdentifiers
-@testable import Tendedero
+@testable import Heybe
 
 final class ThumbnailDimensionLimitTests: XCTestCase {
     private func writeSolidPNG(width: Int, height: Int, to url: URL) throws {

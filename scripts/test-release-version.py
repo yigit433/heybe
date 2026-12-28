@@ -17,7 +17,7 @@ SPEC.loader.exec_module(guard)
 
 class ReleaseVersionTests(unittest.TestCase):
     def setUp(self):
-        self.temporary = tempfile.TemporaryDirectory(prefix="clipboardline-shared-version-")
+        self.temporary = tempfile.TemporaryDirectory(prefix="heybe-shared-version-")
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
         self.write("release-version.json", {"version": "1.7.2"})
@@ -69,13 +69,7 @@ class ReleaseVersionTests(unittest.TestCase):
         result = subprocess.run(command, capture_output=True, text=True)
         self.assertEqual(result.returncode, 1)
         self.assertIn("upstream-state.json forkVersion", result.stderr)
-        self.assertIn("Update both platform versions together", result.stderr)
-
-    def test_cli_require_windows_rejects_mac_only_checkout(self):
-        result = subprocess.run([sys.executable, str(SCRIPT), "--root", str(self.root), "--require-windows"],
-                                capture_output=True, text=True)
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("windows/package.json", result.stderr)
+        self.assertIn("requires '1.7.2'", result.stderr)
 
     def test_cli_selected_publisher_version_cannot_bypass_shared_version(self):
         command = [sys.executable, str(SCRIPT), "--root", str(self.root), "--expected-version"]

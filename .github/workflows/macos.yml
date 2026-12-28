@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 jobs:
-  test-and-community-build:
+  test-and-build:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -21,7 +21,7 @@ jobs:
         run: swift test
       - name: Check localization
         run: swift scripts/check-strings.swift
-      - name: Build isolated, keyless developer application
-        run: bash scripts/build-community.sh
-      - name: Verify developer signature
-        run: codesign --verify --deep --strict "build/ClipBoardLine Dev.app"
+      - name: Build the app
+        run: bash scripts/build-app.sh
+      - name: Verify signature
+        run: codesign --verify --deep --strict "build/Heybe.app"

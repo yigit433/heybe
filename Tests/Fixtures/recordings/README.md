@@ -1,6 +1,6 @@
 # Synthetic recording fixtures
 
-These three clips were generated specifically for automated ClipBoardLine tests.
+These three clips were generated specifically for automated Heybe tests.
 They contain no captured screen, user data, speech or third-party media.
 The project dedicates these fixture clips to the public domain under CC0 1.0.
 

@@ -1,7 +1,7 @@
 import AppKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 /// Recognition can be held off the main queue while the test edits/deletes

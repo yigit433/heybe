@@ -1,7 +1,7 @@
 import AppKit
 #if !STANDALONE_TESTS
 import XCTest
-@testable import Tendedero
+@testable import Heybe
 #endif
 
 @MainActor private final class DirectPasteFixture {
@@ -89,7 +89,7 @@ import XCTest
             let latestField = NSObject()
             f.currentField = .init(identity: latestField, editable: true, secure: false)
             // Clicking an already visible Library/Settings window activates
-            // ClipboardLine before an explicit open/search handler can run.
+            // Heybe before an explicit open/search handler can run.
             f.frontmost = f.ownPID; service.recordActivation(f.ownPID)
             service.captureTarget() // A subsequent own-view transition preserves it.
             XCTAssertEqual(paste(service, fixture: f), .pasted)
