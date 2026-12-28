@@ -33,6 +33,8 @@ final class SettingsModel: ObservableObject {
     var recordLibraryShortcut: () -> Void = {}
     var setSearchShortcut: (KeyShortcut?) -> Void = { _ in }
     var recordSearchShortcut: () -> Void = {}
+    var tools: HeybeTools?
+    var recordToolShortcut: (GlobalShortcutSlot) -> Void = { _ in }
     var requestPastePermission: () -> Void = {}
     var recordContextShortcut: (KeyboardAction) -> Void = { _ in }
     var openLibrary: () -> Void = {}
@@ -135,13 +137,14 @@ final class SettingsWindowController: NSWindowController {
 }
 
 enum SettingsSection: String, CaseIterable, Identifiable {
-    case general, history, sources, shortcuts, updates, about
+    case general, history, sources, snippets, shortcuts, updates, about
     var id: Self { self }
     var title: String {
         switch self {
         case .general: L("General")
         case .history: L("History")
         case .sources: L("Sources")
+        case .snippets: L("Snippets")
         case .shortcuts: L("Keyboard shortcuts")
         case .updates: L("Updates")
         case .about: L("About")
@@ -152,6 +155,7 @@ enum SettingsSection: String, CaseIterable, Identifiable {
         case .general: "slider.horizontal.3"
         case .history: "clock.arrow.circlepath"
         case .sources: "tray.and.arrow.down"
+        case .snippets: "text.badge.plus"
         case .shortcuts: "keyboard"
         case .updates: "arrow.triangle.2.circlepath"
         case .about: "info.circle"
@@ -173,7 +177,7 @@ private struct SettingsView: View {
                     Text(AppIdentity.version).font(.caption).foregroundStyle(.secondary)
                 }.padding(.horizontal, 12).padding(.top, 22)
                 VStack(spacing: 4) {
-                    ForEach(SettingsSection.allCases.filter { $0 != .updates || model.updates.isConfigured }) { item in
+                    ForEach(SettingsSection.allCases.filter { ($0 != .updates || model.updates.isConfigured) && ($0 != .snippets || model.tools != nil) }) { item in
                         Button { model.section = item } label: {
                             Label(item.title, systemImage: item.icon).frame(maxWidth: .infinity, alignment: .leading)
                                 .padding(.horizontal, 10).padding(.vertical, 9)
@@ -197,7 +201,10 @@ private struct SettingsView: View {
                     switch model.section {
                     case .general: general
                     case .history: history
-                    case .sources: sources
+                    case .sources:
+                        sources
+                        if let tools = model.tools { ExcludedAppsSettings(exclusions: tools.exclusions) }
+                    case .snippets: if let tools = model.tools { SnippetSettings(tools: tools, store: tools.snippets) }
                     case .shortcuts: shortcuts
                     case .updates: AppUpdatesView(updates: model.updates)
                     case .about: about
@@ -337,6 +344,18 @@ private struct SettingsView: View {
                     Button(L("Open Device Control and Data Access"), action: model.requestPastePermission)
                 } else {
                     Button(L("Open Accessibility Settings"), action: model.requestPastePermission)
+                }
+            }
+            ForEach(model.tools?.shortcuts ?? [], id: \.title) { slot in
+                Section(slot.title) {
+                    LabeledContent(L("Shortcut")) { Text(slot.shortcut?.title ?? L("Off")).monospaced() }
+                    HStack {
+                        Button(L("Record shortcut…")) { model.recordToolShortcut(slot) }
+                        Button(L("Off")) { slot.set(nil); model.refresh() }
+                    }
+                    if slot === model.tools?.queueShortcut {
+                        Text(L("Works only while items are waiting in the paste queue.")).font(.caption).foregroundStyle(.secondary)
+                    }
                 }
             }
             Section(L("Show or hide the line")) {

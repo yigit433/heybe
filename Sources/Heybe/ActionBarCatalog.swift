@@ -31,6 +31,7 @@ enum ActionBarMenuAction: String, CaseIterable {
     case searchAll, searchText, searchVisual, daysAny, days7, days30
     case refreshLink, openFile, quickLook, revealFile, saveToDesktop, takeDownLeft, takeDownRight, trimVideo
     case resetZoom, markupUndo, markupRedo, markupDelete, markupClear, markupSave, markupFinish, markupStyles
+    case snippets, pasteNextQueued, clearPasteQueue, settingsSnippets
     case toggleLine, copyLatestImage, openScreenshotsFolder, checkUpdates, installUpdate, upstreamReleases, quit
 }
 
@@ -62,6 +63,9 @@ enum ActionBarMenuAction: String, CaseIterable {
         var canInstallUpdate = false
         var globalToggleHint = ""
         var copyLatestHint = ""
+        var snippetsHint = ""
+        var pasteNextHint = ""
+        var pasteQueueCount = 0
         var visibleShelves = Set<Shelf>()
         var libraryScope: LibraryQuery.Scope = .saved
         var collections = [LibraryCollection]()
@@ -86,6 +90,8 @@ enum ActionBarMenuAction: String, CaseIterable {
         var isImage: Bool { singleSelection && kind == .image && hasFile && !isRecording && !isDeleted }
         var isText: Bool { singleSelection && kind == .text && !isDeleted }
         var isLink: Bool { singleSelection && kind == .link && !isDeleted }
+        /// Copied web addresses land on the Links shelf, but are text to convert.
+        var isConvertible: Bool { isText || isLink }
     }
     struct Entry {
         let action: ActionBarAction
@@ -103,7 +109,7 @@ enum ActionBarMenuAction: String, CaseIterable {
         var result = [Entry]()
         // Frequently used operations lead the unfiltered list. Every other
         // browsing shortcut remains discoverable, including navigation.
-        let leading: [KeyboardAction] = [.searchShelf, .library, .copy, .paste, .preview, .pin, .pinToFolder, .nameAndPin,
+        let leading: [KeyboardAction] = [.searchShelf, .library, .copy, .paste, .queuePaste, .transformText, .preview, .pin, .pinToFolder, .nameAndPin,
             .tag, .cropImage, .markupMarker, .markup, .editText, .copyImageText, .pinnedOnly]
         let keyboard = leading + KeyboardAction.allCases.filter { ![.commandPalette, .newNote, .newFolder].contains($0) && !leading.contains($0) }
         for action in keyboard {
@@ -185,8 +191,11 @@ enum ActionBarMenuAction: String, CaseIterable {
             return require(c.libraryAvailable, L("Library unavailable"))
         case .searchShelf, .toggleShelves, .toggleImages, .toggleTexts, .toggleLinks: return (true, "")
         case .copy: return require(c.hasSelection, L("Select an item first")) // Trash items can be copied
-        case .paste, .preview, .pin, .pinToFolder, .nameAndPin, .tag:
-            if action == .paste && c.isTextEditing { return (false, L("Finish editing first")) }
+        case .transformText:
+            if c.isTextEditing { return (false, L("Finish editing first")) }
+            return require(c.isConvertible, L("Select one text or link first"))
+        case .paste, .queuePaste, .preview, .pin, .pinToFolder, .nameAndPin, .tag:
+            if [.paste, .queuePaste].contains(action) && c.isTextEditing { return (false, L("Finish editing first")) }
             return require(selected, L("Select an item first"))
         case .open: return require(c.isLink, L("Select a link first"))
         case .cropImage, .markup, .markupSelect, .markupPen, .markupMarker, .markupRectangle, .markupEllipse, .markupArrow, .markupLine, .markupText, .copyImageText:
@@ -323,6 +332,8 @@ enum ActionBarMenuAction: String, CaseIterable {
         case .library: return (L("Library"), "square.grid.2x2", ["library", "open", "kütüphane", "aç"])
         case .copy: return (selection, "doc.on.doc", ["copy", "clipboard", "kopyala", "pano"])
         case .paste: return (selection, "arrow.down.doc", ["paste", "previous app", "yapıştır", "uygulama"])
+        case .queuePaste: return (selection, "list.number", ["queue", "sequence", "paste", "order", "sıra", "kuyruk", "yapıştır"])
+        case .transformText: return (selection, "wand.and.stars", ["convert", "transform", "JSON", "Base64", "URL", "uppercase", "lowercase", "slug", "dönüştür", "büyük harf", "küçük harf", "biçimlendir"])
         case .preview: return (selection, "eye", ["preview", "space", "önizleme", "büyüt"])
         case .pin: return (organization, "pin", ["pin", "unpin", "favorite", "favourite", "sabitle", "favori", "kaldır"])
         case .pinToFolder: return (organization, "folder", ["pin", "folder", "sabitle", "klasör"])
@@ -418,11 +429,12 @@ enum ActionBarMenuAction: String, CaseIterable {
         case .markupDelete: return require(c.isMarkupEditing && c.annotationSelected, L("Select an annotation first"))
         case .markupClear: return require(c.isMarkupEditing && c.hasAnnotations, L("No annotations to clear"))
         case .markupSave, .markupFinish: return require(c.isMarkupEditing, L("Start image markup first"))
+        case .pasteNextQueued, .clearPasteQueue: return require(c.pasteQueueCount > 0, L("The paste queue is empty"))
         case .copyLatestImage: return require(c.hasLatestImage, L("No images on the line"))
         case .checkUpdates: return require(c.canCheckUpdates, L("Update checks unavailable"))
         case .installUpdate: return require(c.canInstallUpdate, L("No update available"))
         case .clearUnsavedHistory: return require(c.libraryAvailable, L("Library unavailable"))
-        case .settings, .settingsGeneral, .settingsHistory, .settingsSources, .settingsShortcuts, .settingsAbout,
+        case .settings, .settingsGeneral, .settingsHistory, .settingsSources, .settingsShortcuts, .settingsAbout, .settingsSnippets, .snippets,
              .toggleLine, .openScreenshotsFolder, .upstreamReleases, .quit: return (true, "")
         }
     }
@@ -433,6 +445,8 @@ enum ActionBarMenuAction: String, CaseIterable {
         case .quit: return "⌘Q"
         case .toggleLine: return c.globalToggleHint
         case .copyLatestImage: return c.copyLatestHint
+        case .snippets: return c.snippetsHint
+        case .pasteNextQueued: return c.pasteNextHint
         case .markupUndo: return c.isMarkupEditing || (c.isPreview && c.canUndoMarkup) ? "⌘Z" : ""
         case .markupRedo: return c.isMarkupEditing || (c.isPreview && c.canRedoMarkup) ? "⇧⌘Z" : ""
         case .markupDelete: return c.isMarkupEditing ? "⌫ / ⌦" : ""
@@ -532,6 +546,10 @@ enum ActionBarMenuAction: String, CaseIterable {
         case .markupSave: return (L("Save") + " · " + L("Image markup"), markup, "square.and.arrow.down", ["save", "markup", "kaydet", "işaretleme"])
         case .markupFinish: return (L("Done") + " · " + L("Image markup"), markup, "checkmark", ["done", "finish", "markup", "bitti", "tamamla", "işaretleme"])
         case .markupStyles: return (L("Annotation style"), markup, "slider.horizontal.3", ["style", "color", "width", "fill", "font", "annotation", "stil", "renk", "kalınlık", "dolgu", "yazı", "işaretleme"])
+        case .snippets: return (L("Snippets") + "…", app, "text.badge.plus", ["snippet", "template", "text", "hazır metin", "şablon", "imza"])
+        case .settingsSnippets: return (L("Snippets") + " · " + L("Settings"), app, "text.badge.plus", ["snippet", "template", "edit", "hazır metin", "şablon", "düzenle"])
+        case .pasteNextQueued: return (L("Paste next from queue"), app, "list.number", ["queue", "sequence", "paste", "next", "sıra", "kuyruk", "yapıştır", "sonraki"])
+        case .clearPasteQueue: return (L("Clear paste queue"), app, "xmark.circle", ["queue", "clear", "sıra", "kuyruk", "temizle"])
         case .toggleLine: return (L("Show line"), app, "rectangle.3.group", ["show", "hide", "shelf", "line", "göster", "gizle", "askı"])
         case .copyLatestImage: return (L("Copy latest image"), app, "doc.on.doc", ["copy", "latest", "image", "kopyala", "son", "görsel"])
         case .openScreenshotsFolder: return (L("Open screenshots folder"), app, "folder", ["screenshots", "folder", "open", "ekran görüntüsü", "klasör", "aç"])

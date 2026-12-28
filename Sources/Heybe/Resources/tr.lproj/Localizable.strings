@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "Kilim renkleri";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ başka bir uygulamada kullanılıyor. Ayarlar'dan başka bir kısayol seçin.";
+"%@ pastes the next one" = "%@ sıradakini yapıştırır";
+"%d in the paste queue" = "Yapıştırma sırasında %d öğe";
+"Add app" = "Uygulama ekle";
+"Add app…" = "Uygulama ekle…";
+"Add to paste queue" = "Yapıştırma sırasına ekle";
+"Allow this app again" = "Bu uygulamaya yeniden izin ver";
+"Clear paste queue" = "Yapıştırma sırasını temizle";
+"Convert text" = "Metni dönüştür";
+"Convert text…" = "Metni dönüştür…";
+"Converted and copied" = "Dönüştürüldü ve kopyalandı";
+"Converted and copied, but not added to the shelf" = "Dönüştürüldü ve kopyalandı, ama askıya eklenemedi";
+"Could not copy the converted text" = "Dönüştürülen metin kopyalanamadı";
+"Could not paste the snippet, so it was copied" = "Hazır metin yapıştırılamadı, onun yerine kopyalandı";
+"Decode Base64" = "Base64 çöz";
+"Decode URL text" = "URL kodlamasını çöz";
+"Delete snippet" = "Hazır metni sil";
+"Delete this snippet?" = "Bu hazır metin silinsin mi?";
+"Edit snippet" = "Hazır metni düzenle";
+"Encode as Base64" = "Base64'e çevir";
+"Encode for URL" = "URL için kodla";
+"Format JSON" = "JSON'u biçimlendir";
+"Name" = "Ad";
+"Never save copies from" = "Şu uygulamalardan kopyalananları kaydetme";
+"New snippet…" = "Yeni hazır metin…";
+"Paste next (%d left)" = "Sıradakini yapıştır (%d kaldı)";
+"Paste next from queue" = "Sıradakini yapıştır";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "Herhangi bir uygulamada hazır metin kısayoluna basın, metni seçin, yapıştırılsın. Uygulama kabul etmezse metin kopyalanır.";
+"Save snippet" = "Hazır metni kaydet";
+"Search conversions…" = "Dönüşüm ara…";
+"Search snippets…" = "Hazır metin ara…";
+"Select one text or link first" = "Önce bir metin veya bağlantı seçin";
+"Slug for web addresses" = "Web adresi için kısa ad (slug)";
+"Snippet text" = "Hazır metin içeriği";
+"Snippets" = "Hazır metinler";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "Bu uygulamalardan biri öndeyken kopyalanan metin, bağlantı ve görseller kaydedilmez. Tarayıcı eklerseniz tek bir site değil, bütün siteler kapsanır. Ekran görüntüleri etkilenmez.";
+"The paste queue is empty" = "Yapıştırma sırası boş";
+"The snippets file could not be read. It was left unchanged." = "Hazır metin dosyası okunamadı. Dosyaya dokunulmadı.";
+"The text has no letters or digits" = "Metinde harf veya rakam yok";
+"The text has no valid URL encoding" = "Metinde geçerli bir URL kodlaması yok";
+"The text is not Base64-encoded text" = "Metin, Base64 ile kodlanmış bir metin değil";
+"The text is not valid JSON" = "Metin geçerli bir JSON değil";
+"UPPERCASE" = "BÜYÜK HARF";
+"Works only while items are waiting in the paste queue." = "Yalnızca yapıştırma sırasında öğe varken çalışır.";
+"lowercase" = "küçük harf";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} bugünün tarihine, {saat} saate, {pano} kopyalanmış metne dönüşür. {date}, {time} ve {clipboard} da çalışır.";

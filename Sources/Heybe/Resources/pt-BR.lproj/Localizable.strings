@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "Cores de kilim";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ já é usado por outro app. Escolha outro atalho nos Ajustes.";
+"%@ pastes the next one" = "%@ cola o próximo";
+"%d in the paste queue" = "%d na fila de colagem";
+"Add app" = "Adicionar app";
+"Add app…" = "Adicionar app…";
+"Add to paste queue" = "Adicionar à fila de colagem";
+"Allow this app again" = "Permitir este app novamente";
+"Clear paste queue" = "Limpar fila de colagem";
+"Convert text" = "Converter texto";
+"Convert text…" = "Converter texto…";
+"Converted and copied" = "Convertido e copiado";
+"Converted and copied, but not added to the shelf" = "Convertido e copiado, mas não adicionado à prateleira";
+"Could not copy the converted text" = "Não foi possível copiar o texto convertido";
+"Could not paste the snippet, so it was copied" = "Não foi possível colar o trecho, então ele foi copiado";
+"Decode Base64" = "Decodificar Base64";
+"Decode URL text" = "Decodificar texto de URL";
+"Delete snippet" = "Apagar trecho";
+"Delete this snippet?" = "Apagar este trecho?";
+"Edit snippet" = "Editar trecho";
+"Encode as Base64" = "Codificar em Base64";
+"Encode for URL" = "Codificar para URL";
+"Format JSON" = "Formatar JSON";
+"Name" = "Nome";
+"Never save copies from" = "Nunca salvar cópias de";
+"New snippet…" = "Novo trecho…";
+"Paste next (%d left)" = "Colar próximo (restam %d)";
+"Paste next from queue" = "Colar próximo da fila";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "Use o atalho de trechos em qualquer app para escolher um e colá-lo. Se o app não puder recebê-lo, o texto será copiado.";
+"Save snippet" = "Salvar trecho";
+"Search conversions…" = "Buscar conversões…";
+"Search snippets…" = "Buscar trechos…";
+"Select one text or link first" = "Selecione primeiro um texto ou link";
+"Slug for web addresses" = "Slug para endereços web";
+"Snippet text" = "Texto do trecho";
+"Snippets" = "Trechos";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "Textos, links e imagens copiados com um destes apps em primeiro plano não são salvos. Em um navegador, isso vale para todos os sites, não apenas um. Capturas de tela não são afetadas.";
+"The paste queue is empty" = "A fila de colagem está vazia";
+"The snippets file could not be read. It was left unchanged." = "Não foi possível ler o arquivo de trechos. Ele não foi alterado.";
+"The text has no letters or digits" = "O texto não tem letras nem números";
+"The text has no valid URL encoding" = "O texto não tem codificação de URL válida";
+"The text is not Base64-encoded text" = "O texto não está codificado em Base64";
+"The text is not valid JSON" = "O texto não é um JSON válido";
+"UPPERCASE" = "MAIÚSCULAS";
+"Works only while items are waiting in the paste queue." = "Funciona apenas quando há itens na fila de colagem.";
+"lowercase" = "minúsculas";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} vira a data de hoje, {saat} a hora e {pano} o texto copiado. {date}, {time} e {clipboard} também funcionam.";

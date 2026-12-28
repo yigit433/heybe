@@ -170,6 +170,7 @@ enum HistoryTestRunner {
         let pasteAccessibility = DirectPasteAccessibilityTests()
         let commandPaletteTests = CommandPaletteTests()
         let actionBarCatalog = ActionBarCatalogTests()
+        let heybeTools = HeybeToolsTests()
         let actionBarControllers = ActionBarControllerTests()
         let actionBarRouting = ActionBarRoutingTests()
         let keyboardPickerTests = KeyboardPickerTests()
@@ -739,7 +740,19 @@ enum HistoryTestRunner {
             ("testTextKeyboardAndWheelDoNotChangeImageScrollOrTriggerImageActions", textZoom.testTextKeyboardAndWheelDoNotChangeImageScrollOrTriggerImageActions),
             ("testZoomBoundsResetAndInvalidDeltas", textZoom.testZoomBoundsResetAndInvalidDeltas),
             ("testZoomedImageMouseDragPansBothAxesAndClampsWithoutMovingWindow", textZoom.testZoomedImageMouseDragPansBothAxesAndClampsWithoutMovingWindow),
-            ("testPreviewWheelZoomAndResetStayLocal", textZoom.testPreviewWheelZoomAndResetStayLocal)
+            ("testPreviewWheelZoomAndResetStayLocal", textZoom.testPreviewWheelZoomAndResetStayLocal),
+            ("testJSONFormatKeepsKeyOrderNumbersEscapesAndEmptyContainers", heybeTools.testJSONFormatKeepsKeyOrderNumbersEscapesAndEmptyContainers),
+            ("testCaseConversionFollowsTheLanguageOfTheText", heybeTools.testCaseConversionFollowsTheLanguageOfTheText),
+            ("testSlugBase64AndURLConversions", heybeTools.testSlugBase64AndURLConversions),
+            ("testConvertingAddsANewItemAndKeepsTheOriginal", heybeTools.testConvertingAddsANewItemAndKeepsTheOriginal),
+            ("testQueuePastesInOrderRetriesFailuresAndSkipsDeletedItems", heybeTools.testQueuePastesInOrderRetriesFailuresAndSkipsDeletedItems),
+            ("testShortcutsAreTakenOnlyWhileUsefulAndPersist", heybeTools.testShortcutsAreTakenOnlyWhileUsefulAndPersist),
+            ("testSnippetFieldsRenderOnceAndUnknownBracesStay", heybeTools.testSnippetFieldsRenderOnceAndUnknownBracesStay),
+            ("testSnippetFileIsPrivateAndAnUnreadableFileIsNeverOverwritten", heybeTools.testSnippetFileIsPrivateAndAnUnreadableFileIsNeverOverwritten),
+            ("testChosenSnippetIsPastedOrCopiedWhenPasteFails", heybeTools.testChosenSnippetIsPastedOrCopiedWhenPasteFails),
+            ("testForegroundHistoryNamesTheAppThatWroteTheClipboard", heybeTools.testForegroundHistoryNamesTheAppThatWroteTheClipboard),
+            ("testCopiesFromExcludedAppsAreNeverRead", heybeTools.testCopiesFromExcludedAppsAreNeverRead),
+            ("testAppRoutesQueueAndConvertFromTheShelf", heybeTools.testAppRoutesQueueAndConvertFromTheShelf)
         ]
         // HEYBE_TEST_FILTER="Paste,Snippet" runs only the cases whose name contains one of the terms.
         let terms = (ProcessInfo.processInfo.environment["HEYBE_TEST_FILTER"] ?? "").split(separator: ",").map(String.init)

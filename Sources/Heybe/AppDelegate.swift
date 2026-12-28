@@ -69,8 +69,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     private var folderWatchers: [ScreenshotWatcher] = []
     private lazy var clipboardWatcher: ClipboardWatcher = {
         let callback: (URL) -> Void = { [weak self] in self?.hangCapture($0) }
-        if let clipboardSource { return ClipboardWatcher(source: clipboardSource, folder: line.historyFiles.inbox, onImage: callback) }
-        return ClipboardWatcher(onImage: callback)
+        let isExcluded: () -> Bool = { [weak self] in self?.tools.isExcludedCopy() ?? false }
+        if let clipboardSource { return ClipboardWatcher(source: clipboardSource, folder: line.historyFiles.inbox, onImage: callback, isExcluded: isExcluded) }
+        return ClipboardWatcher(onImage: callback, isExcluded: isExcluded)
     }()
     private var signalSources: [DispatchSourceSignal] = []
     private var hotKey: HotKey?
@@ -78,6 +79,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     private var libraryHotKey: HotKey?
     private var searchHotKey: HotKey?
     private let directPaste: DirectPasteCoordinator
+    private(set) lazy var tools = HeybeTools(line: line, host: self, declaredOrigin: { [weak self] in
+        guard self?.clipboardSource == nil else { return nil }
+        return NSPasteboard.general.string(forType: .init("org.nspasteboard.source"))
+    })
     private var pasteFocusHandoffDepth = 0
     private lazy var imageTextCopy: ImageTextCopy? = line.library.map { store in
         ImageTextCopy(store: store, writeText: { [weak self] text in
@@ -105,8 +110,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             self?.receiveCopiedText(text)
         }
         let link: (URL) -> Void = { [weak self] url in if let record = self?.line.links.add(url) { self?.metadataService?.request([record.id]) } }
-        if let clipboardSource { return TextClipboardWatcher(source: clipboardSource, onText: callback, onLink: link, capturesText: { TextClipboardWatcher.isEnabled }, capturesLinks: { LinkHistory.isEnabled }) }
-        return TextClipboardWatcher(onText: callback, onLink: link, capturesText: { TextClipboardWatcher.isEnabled }, capturesLinks: { LinkHistory.isEnabled })
+        let isExcluded: () -> Bool = { [weak self] in self?.tools.isExcludedCopy() ?? false }
+        if let clipboardSource { return TextClipboardWatcher(source: clipboardSource, onText: callback, onLink: link, capturesText: { TextClipboardWatcher.isEnabled }, capturesLinks: { LinkHistory.isEnabled }, isExcluded: isExcluded) }
+        return TextClipboardWatcher(onText: callback, onLink: link, capturesText: { TextClipboardWatcher.isEnabled }, capturesLinks: { LinkHistory.isEnabled }, isExcluded: isExcluded)
     }()
     private var shortcutRecorder: ShortcutRecorder?
     private var shortcutRestoreWarning: String?
@@ -231,6 +237,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         line.onNameAndPinRequested = { [weak self] id in self?.showNameAndPin(id) }
         line.onNameAndPinBatchRequested = { [weak self] ids in self?.showNameAndPin(ids) }
         line.onPasteRequested = { [weak self] ids in self?.pasteItems(ids) }
+        line.onQueuePasteRequested = { [weak self] ids in self?.tools.enqueue(ids) }
+        line.onTransformRequested = { [weak self] ids in self?.tools.showTransforms(ids) }
         line.onTagRequested = { [weak self] ids in self?.showTagPicker(ids) }
         line.onImageTextCopyRequested = { [weak self] id in self?.copyImageText(id) }
         line.onCommandsRequested = { [weak self] in self?.showCommands(origin: .line) }
@@ -263,7 +271,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
         registerCopyShortcut(line.copyLatestShortcut, persist: false)
         registerLibraryShortcut(line.libraryShortcut, persist: false)
-        if watchesFiles { registerSearchShortcut(line.globalSearchShortcut, persist: false) }
+        if watchesFiles { registerSearchShortcut(line.globalSearchShortcut, persist: false); tools.start() }
         setUpStatusItem()
         watchMenuBarClicks()
         setUpAutomaticUpdates()
@@ -1009,11 +1017,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let on = ClipboardWatcher.isEnabled || TextClipboardWatcher.isEnabled || LinkHistory.isEnabled
         let summary = StatusSummary(line: line)
         statusItem?.button?.image = summary.image(symbol: HeybeMark.image(filled: on))
+        let queued = tools.queue.isEmpty ? nil : String(format: L("%d in the paste queue"), tools.queue.count)
         let update = appUpdates.availableVersion != nil ? L("Update available") : nil
         statusItem?.button?.appearsDisabled = summary.count == 0 && update == nil
         statusItem?.button?.contentTintColor = update == nil ? nil : .systemBlue
-        statusItem?.button?.toolTip = [AppIdentity.name, summary.description, update].compactMap { $0 }.joined(separator: "\n")
-        statusItem?.button?.setAccessibilityLabel([AppIdentity.name, summary.description, update].compactMap { $0 }.joined(separator: ", "))
+        statusItem?.button?.toolTip = [AppIdentity.name, summary.description, queued, update].compactMap { $0 }.joined(separator: "\n")
+        statusItem?.button?.setAccessibilityLabel([AppIdentity.name, summary.description, queued, update].compactMap { $0 }.joined(separator: ", "))
     }
 
     func menuNeedsUpdate(_ menu: NSMenu) {
@@ -1037,6 +1046,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let copy = ClosureMenuItem(L("Copy latest image")) { [weak self] in self?.copyLatest() }
         copy.isEnabled = line.newestID != nil
         menu.addItem(copy)
+        let snippets = ClosureMenuItem(L("Snippets") + "…" + (tools.snippetShortcut.isRegistered ? "  " + (tools.snippetShortcut.shortcut?.title ?? "") : "")) { [weak self] in self?.tools.showSnippets() }
+        snippets.isEnabled = startupError == nil
+        menu.addItem(snippets)
+        if !tools.queue.isEmpty {
+            menu.addItem(.separator())
+            menu.addItem(ClosureMenuItem(String(format: L("Paste next (%d left)"), tools.queue.count) + "  " + (tools.queueShortcut.shortcut?.title ?? "")) { [weak self] in self?.tools.pasteNext() })
+            menu.addItem(ClosureMenuItem(L("Clear paste queue")) { [weak self] in self?.tools.queue.clear() })
+            menu.addItem(.separator())
+        }
         menu.addItem(ClosureMenuItem(L("Open screenshots folder")) { [weak self] in
             guard let self else { return }
             NSWorkspace.shared.open(self.watcher?.folder ?? self.line.historyFiles.inbox)
@@ -1075,6 +1093,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if settingsController == nil {
             let model = SettingsModel(line: line, allowsSystemChanges: watchesFiles, updates: appUpdates)
             model.shortcutWarning = shortcutRestoreWarning
+            model.tools = tools
+            model.recordToolShortcut = { [weak self] in self?.recordToolShortcut($0) }
             model.onCommands = { [weak self] in self?.showCommands(origin: .application) }
             model.setSize = { [weak self] in self?.setSize($0) }
             model.setImages = { [weak self] in self?.setClipboard($0) }
@@ -1135,6 +1155,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             controller.onBeforePreviewMouseKeyFocus = { [weak self] in self?.capturePasteTarget() }
             controller.onRefreshLink = { [weak self] in self?.metadataService?.request([$0], force: true) }
             controller.model.onVisibleLinks = { [weak self] in self?.metadataService?.request($0) }
+            controller.model.onQueuePasteRequested = { [weak self] in self?.tools.enqueue($0) }
+            controller.model.onTransformRequested = { [weak self] in self?.tools.showTransforms($0) }
             controller.model.onPasteRequested = { [weak self] in self?.pasteItems($0) }
             controller.model.onImageTextCopyRequested = { [weak self] in self?.copyImageText($0) }
             controller.model.onCommandsRequested = { [weak self] in self?.showCommands() }
@@ -1417,6 +1439,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         case .finishEditing:
             if line.keyboardBindings.matches(.paste, event: event), let id = actionablePreviewID { pasteItems([id]) }
             else { return false }
+        case .queuePaste: if flushPreviewEdits(), let id = actionablePreviewID { tools.enqueue([id]) }
+        case .transformText: if flushPreviewEdits(), let id = actionablePreviewID { tools.showTransforms([id]) }
         case .copyImageText: if let id = actionablePreviewID, session.shelf == .images { copyImageText(id) }
         case .commandPalette: showCommands(origin: .shelfPreview)
         case .tag: if let id = actionablePreviewID { showTagPicker([id]) }
@@ -1516,6 +1540,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
         recorder.show()
     }
+    private func recordToolShortcut(_ slot: GlobalShortcutSlot) {
+        shortcutRecorder?.window.close(); let recorder = ShortcutRecorder(); shortcutRecorder = recorder
+        recorder.onRestoreFailure = { [weak self] in self?.reportShortcutRestoreFailure() }
+        recorder.window.title = slot.title
+        recorder.onFinish = { [weak self] value in
+            guard let self else { return }; self.shortcutRecorder = nil
+            if let value, !slot.set(value) { self.line.notice = L("Shortcut unavailable; the previous shortcut is kept") }
+            self.settingsController?.model.refresh()
+        }
+        recorder.show()
+    }
     private func showPastePermission() {
         _ = AXIsProcessTrustedWithOptions([kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary)
         if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") { NSWorkspace.shared.open(url) }
@@ -1527,39 +1562,48 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         textPreview?.controls.position.stringValue = message
         linkPreview?.controls.position.stringValue = message
     }
-    private func pasteItems(_ ids: [UUID]) {
+    /// A paste started by a global shortcut leaves open Heybe windows alone
+    /// unless one of them has the keyboard.
+    private func pasteItems(_ ids: [UUID], keepsUnfocusedWindows: Bool = false, completion: HeybeToolsHost.PasteCompletion? = nil) {
         guard !ids.isEmpty, let store = line.library, flushPreviewEdits(), libraryController?.flush() ?? true else { return }
         do {
             let records = try store.records(ids)
             guard records.allSatisfy({ $0.deletedAt == nil }) else { return }
             let items = try LibraryTransfer.pasteboardItems(records)
-            isPasting = true
-            directPaste.paste(items: items, dismiss: { [weak self] in
-                self?.dismissBrowsingForPaste()
-            }, completion: { [weak self] result in
-                guard let self else { return }; self.isPasting = false
-                switch result {
-                case .pasted:
-                    try? store.markCopied(ids)
-                    self.reportActionStatus(L("Pasted"))
-                case .permissionRequired:
-                    self.reportActionStatus(L("Accessibility permission is needed to paste into another app."))
-                    let alert = NSAlert()
-                    if #available(macOS 27, *) {
-                        alert.messageText = L("Allow this app in Privacy & Security → Device Control and Data Access to paste into another app.")
-                        alert.addButton(withTitle: L("Open Device Control and Data Access"))
-                    } else {
-                        alert.messageText = L("Accessibility permission is needed to paste into another app.")
-                        alert.addButton(withTitle: L("Open Accessibility Settings"))
-                    }
-                    alert.addButton(withTitle: L("Cancel"))
-                    if alert.runModal() == .alertFirstButtonReturn { self.showPastePermission() }
-                case .noTarget: self.reportActionStatus(L("Select a text field in another app, then reopen the shelves."))
-                case .focusChanged: self.reportActionStatus(L("The target text field changed. Reopen the shelves and try again."))
-                case .copyFailed, .pasteFailed: self.reportActionStatus(L("Could not paste into the target app."))
-                }
-            })
+            performPaste(items, keepsUnfocusedWindows: keepsUnfocusedWindows) { result in
+                if result == .pasted { try? store.markCopied(ids) }
+                completion?(result)
+            }
         } catch { reportActionStatus(error.localizedDescription) }
+    }
+    private func performPaste(_ items: [NSPasteboardItem], keepsUnfocusedWindows: Bool = false, completion: @escaping HeybeToolsHost.PasteCompletion) {
+        isPasting = true
+        directPaste.paste(items: items, dismiss: { [weak self] in
+            guard let self, !keepsUnfocusedWindows || self.ownsKeyboardFocus() else { return }
+            self.dismissBrowsingForPaste()
+        }, completion: { [weak self] result in
+            guard let self else { return }; self.isPasting = false
+            switch result {
+            case .pasted:
+                self.reportActionStatus(L("Pasted"))
+            case .permissionRequired:
+                self.reportActionStatus(L("Accessibility permission is needed to paste into another app."))
+                let alert = NSAlert()
+                if #available(macOS 27, *) {
+                    alert.messageText = L("Allow this app in Privacy & Security → Device Control and Data Access to paste into another app.")
+                    alert.addButton(withTitle: L("Open Device Control and Data Access"))
+                } else {
+                    alert.messageText = L("Accessibility permission is needed to paste into another app.")
+                    alert.addButton(withTitle: L("Open Accessibility Settings"))
+                }
+                alert.addButton(withTitle: L("Cancel"))
+                if alert.runModal() == .alertFirstButtonReturn { self.showPastePermission() }
+            case .noTarget: self.reportActionStatus(L("Select a text field in another app, then reopen the shelves."))
+            case .focusChanged: self.reportActionStatus(L("The target text field changed. Reopen the shelves and try again."))
+            case .copyFailed, .pasteFailed: self.reportActionStatus(L("Could not paste into the target app."))
+            }
+            completion(result)
+        })
     }
     private func copyAndDismissShelf() {
         guard line.copySelection() else { return }
@@ -1651,6 +1695,38 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         var inPreview: Bool { origin == .shelfPreview || origin == .libraryPreview }
     }
 
+    var toolPasteboard: NSPasteboard { isolatedCopyBoard ?? .general }
+    func reportToolStatus(_ message: String) { reportActionStatus(message) }
+    func toolStateChanged() { updateStatusIcon(); settingsController?.model.refresh() }
+    func pasteRecords(_ ids: [UUID], completion: @escaping PasteCompletion) {
+        capturePasteTarget()
+        pasteItems(ids, keepsUnfocusedWindows: true, completion: completion)
+    }
+    func pasteText(_ text: String, completion: @escaping PasteCompletion) {
+        performPaste(ClipboardTransfer.textItems([text]), keepsUnfocusedWindows: true, completion: completion)
+    }
+    /// A palette for one of Heybe's tools. It belongs to the window that has the
+    /// keyboard, or floats alone when a global shortcut opened it elsewhere.
+    func presentPalette(heading: String, placeholder: String, commands: [CommandPalette.Command], onExecute: @escaping (String) -> Void) {
+        guard flushPreviewEdits(), libraryController?.flush() ?? true else { return }
+        commandPalette?.window.close()
+        capturePasteTarget()
+        if let shelf = line.searchEditingShelf {
+            line.finishShelfSearchEditing(shelf, selectFirst: false)
+            panel.makeFirstResponder(nil)
+        }
+        let parent = ownsKeyboardFocus() ? NSApp.keyWindow : nil
+        let palette = CommandPalette(commands: commands, heading: heading, placeholder: placeholder, onExecute: onExecute)
+        palette.window.onBeforeMouseKeyFocus = { [weak self] in self?.capturePasteTarget() }
+        commandPalette = palette
+        let returnFocus = focusReturn(to: parent)
+        palette.onClose = { [weak self, weak palette] in
+            if self?.commandPalette === palette { self?.commandPalette = nil }
+            if palette?.shouldRestoreParentFocus == true, let parent = returnFocus(), parent.isVisible { parent.makeKeyAndOrderFront(nil) }
+        }
+        palette.show(relativeTo: parent)
+    }
+
     /// Snapshot the invoking surface before the child panel owns keyboard focus.
     /// Its actions keep these IDs even if a background capture reorders the shelf.
     func showCommands(origin requestedOrigin: ActionBarCatalog.Origin? = nil) {
@@ -1714,6 +1790,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         value.allPinned = !records.isEmpty && records.allSatisfy(\.favorite)
         value.hasLatestImage = line.newestID != nil
         value.globalToggleHint = Shortcut.current?.display ?? ""; value.copyLatestHint = line.copyLatestShortcut?.title ?? ""
+        value.snippetsHint = tools.snippetShortcut.shortcut?.title ?? ""; value.pasteNextHint = tools.queueShortcut.shortcut?.title ?? ""
+        value.pasteQueueCount = tools.queue.count
         value.canUndoShelfRemoval = line.library?.canUndoShelfRemoval == true
         value.canUndoLibraryTrash = line.library?.canUndoTrash == true
         value.activeFavorites = snapshot.inLibrary ? libraryController?.model.showingPinnedOnly == true : line.activeFavoritesOnly
@@ -1812,6 +1890,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             if snapshot.inLibrary { libraryController?.nameAndPin(snapshot.ids) } else { showNameAndPin(snapshot.ids) }
         case .tag:
             if snapshot.inLibrary { libraryController?.promptTag(ids: snapshot.ids) } else { showTagPicker(snapshot.ids) }
+        case .queuePaste: tools.enqueue(snapshot.ids)
+        case .transformText: tools.showTransforms(snapshot.ids)
         case .copyImageText: if let id = snapshot.singleID { copyImageText(id) }
         case .pinnedOnly:
             if snapshot.inLibrary { libraryController?.model.togglePinnedOnly() }
@@ -1890,6 +1970,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         switch action {
         case .settings: showSettings()
         case .clearUnsavedHistory: confirmClearHistory()
+        case .snippets: tools.showSnippets()
+        case .pasteNextQueued: tools.pasteNext()
+        case .clearPasteQueue: tools.queue.clear()
+        case .settingsSnippets: showSnippetSettings()
         case .settingsGeneral, .settingsHistory, .settingsSources, .settingsShortcuts, .settingsAbout:
             showSettings()
             settingsController?.model.section = action == .settingsGeneral ? .general : action == .settingsHistory ? .history : action == .settingsSources ? .sources : action == .settingsShortcuts ? .shortcuts : .about

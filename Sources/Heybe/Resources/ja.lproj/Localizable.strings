@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "キリムカラー";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ は別のアプリで使われています。設定で別のショートカットを選んでください。";
+"%@ pastes the next one" = "%@ で次を貼り付け";
+"%d in the paste queue" = "貼り付けキューに%d件";
+"Add app" = "アプリを追加";
+"Add app…" = "アプリを追加…";
+"Add to paste queue" = "貼り付けキューに追加";
+"Allow this app again" = "このアプリを再び許可";
+"Clear paste queue" = "貼り付けキューを消去";
+"Convert text" = "テキストを変換";
+"Convert text…" = "テキストを変換…";
+"Converted and copied" = "変換してコピーしました";
+"Converted and copied, but not added to the shelf" = "変換してコピーしましたが、シェルフには追加されませんでした";
+"Could not copy the converted text" = "変換したテキストをコピーできませんでした";
+"Could not paste the snippet, so it was copied" = "スニペットを貼り付けられなかったため、コピーしました";
+"Decode Base64" = "Base64をデコード";
+"Decode URL text" = "URLテキストをデコード";
+"Delete snippet" = "スニペットを削除";
+"Delete this snippet?" = "このスニペットを削除しますか？";
+"Edit snippet" = "スニペットを編集";
+"Encode as Base64" = "Base64にエンコード";
+"Encode for URL" = "URL用にエンコード";
+"Format JSON" = "JSONを整形";
+"Name" = "名前";
+"Never save copies from" = "コピーを保存しないアプリ";
+"New snippet…" = "新規スニペット…";
+"Paste next (%d left)" = "次を貼り付け（残り%d件）";
+"Paste next from queue" = "キューの次を貼り付け";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "どのアプリでもスニペットのショートカットを押すと、選んで貼り付けられます。貼り付けられない場合はコピーされます。";
+"Save snippet" = "スニペットを保存";
+"Search conversions…" = "変換を検索…";
+"Search snippets…" = "スニペットを検索…";
+"Select one text or link first" = "先にテキストまたはリンクを1つ選択してください";
+"Slug for web addresses" = "Webアドレス用スラッグ";
+"Snippet text" = "スニペットの本文";
+"Snippets" = "スニペット";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "これらのアプリが前面にあるときにコピーしたテキスト、リンク、画像は保存されません。ブラウザの場合は特定のサイトではなく、すべてのサイトが対象です。スクリーンショットには影響しません。";
+"The paste queue is empty" = "貼り付けキューは空です";
+"The snippets file could not be read. It was left unchanged." = "スニペットのファイルを読み込めませんでした。ファイルは変更していません。";
+"The text has no letters or digits" = "テキストに文字や数字がありません";
+"The text has no valid URL encoding" = "有効なURLエンコードがありません";
+"The text is not Base64-encoded text" = "Base64でエンコードされたテキストではありません";
+"The text is not valid JSON" = "有効なJSONではありません";
+"UPPERCASE" = "大文字";
+"Works only while items are waiting in the paste queue." = "貼り付けキューに項目があるときだけ有効です。";
+"lowercase" = "小文字";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} は今日の日付、{saat} は時刻、{pano} はコピーしたテキストになります。{date}、{time}、{clipboard} も使えます。";

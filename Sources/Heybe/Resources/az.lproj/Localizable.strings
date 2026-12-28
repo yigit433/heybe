@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "Kilim rəngləri";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ başqa tətbiqdə istifadə olunur. Ayarlardan başqa qısayol seçin.";
+"%@ pastes the next one" = "%@ növbətini yapışdırır";
+"%d in the paste queue" = "Yapışdırma növbəsində %d element";
+"Add app" = "Tətbiq əlavə et";
+"Add app…" = "Tətbiq əlavə et…";
+"Add to paste queue" = "Yapışdırma növbəsinə əlavə et";
+"Allow this app again" = "Bu tətbiqə yenidən icazə ver";
+"Clear paste queue" = "Yapışdırma növbəsini təmizlə";
+"Convert text" = "Mətni çevir";
+"Convert text…" = "Mətni çevir…";
+"Converted and copied" = "Çevrildi və kopyalandı";
+"Converted and copied, but not added to the shelf" = "Çevrildi və kopyalandı, amma rəfə əlavə edilmədi";
+"Could not copy the converted text" = "Çevrilən mətn kopyalana bilmədi";
+"Could not paste the snippet, so it was copied" = "Hazır mətn yapışdırıla bilmədi, əvəzinə kopyalandı";
+"Decode Base64" = "Base64 kodunu aç";
+"Decode URL text" = "URL kodunu aç";
+"Delete snippet" = "Hazır mətni sil";
+"Delete this snippet?" = "Bu hazır mətn silinsin?";
+"Edit snippet" = "Hazır mətni redaktə et";
+"Encode as Base64" = "Base64-ə çevir";
+"Encode for URL" = "URL üçün kodla";
+"Format JSON" = "JSON-u formatla";
+"Name" = "Ad";
+"Never save copies from" = "Bu tətbiqlərdən kopyalananları saxlama";
+"New snippet…" = "Yeni hazır mətn…";
+"Paste next (%d left)" = "Növbətini yapışdır (%d qalıb)";
+"Paste next from queue" = "Növbətini yapışdır";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "İstənilən tətbiqdə hazır mətn qısayolunu basıb mətni seçin və yapışdırın. Tətbiq qəbul etməsə, mətn kopyalanır.";
+"Save snippet" = "Hazır mətni saxla";
+"Search conversions…" = "Çevirmə axtar…";
+"Search snippets…" = "Hazır mətn axtar…";
+"Select one text or link first" = "Əvvəlcə bir mətn və ya keçid seçin";
+"Slug for web addresses" = "Veb ünvan üçün qısa ad (slug)";
+"Snippet text" = "Hazır mətnin məzmunu";
+"Snippets" = "Hazır mətnlər";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "Bu tətbiqlərdən biri öndə olarkən kopyalanan mətn, keçid və şəkillər saxlanmır. Brauzer əlavə etsəniz, tək bir sayt deyil, bütün saytlar əhatə olunur. Ekran görüntülərinə təsir etmir.";
+"The paste queue is empty" = "Yapışdırma növbəsi boşdur";
+"The snippets file could not be read. It was left unchanged." = "Hazır mətn faylı oxuna bilmədi. Fayl dəyişdirilmədi.";
+"The text has no letters or digits" = "Mətndə hərf və ya rəqəm yoxdur";
+"The text has no valid URL encoding" = "Mətndə etibarlı URL kodlaşdırması yoxdur";
+"The text is not Base64-encoded text" = "Mətn Base64 ilə kodlaşdırılmış mətn deyil";
+"The text is not valid JSON" = "Mətn etibarlı JSON deyil";
+"UPPERCASE" = "BÖYÜK HƏRF";
+"Works only while items are waiting in the paste queue." = "Yalnız yapışdırma növbəsində element olanda işləyir.";
+"lowercase" = "kiçik hərf";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} bugünkü tarixə, {saat} vaxta, {pano} kopyalanmış mətnə çevrilir. {date}, {time} və {clipboard} da işləyir.";

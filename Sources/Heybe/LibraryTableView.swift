@@ -197,6 +197,10 @@ private final class LibraryNativeTable: NSTableView {
             menu.addItem(ClosureMenuItem(model.actionsArePinned ? L("Unpin") : L("Pin favorite")) { [weak model] in model?.favorite() })
             menu.addItem(ClosureMenuItem(L("Name and pin…")) { [weak model] in model?.requestNameAndPin(id) })
             menu.addItem(ClosureMenuItem(L("Add tag…")) { [weak model] in model?.onTagRequested?() })
+            menu.addItem(ClosureMenuItem(L("Add to paste queue")) { [weak model] in model?.perform(.queuePaste) })
+            if model.actionIDs.count == 1, let record = try? model.store.item(id), record.kind != .image {
+                menu.addItem(ClosureMenuItem(L("Convert text…")) { [weak model] in model?.perform(.transformText) })
+            }
             let folders = NSMenu()
             for folder in model.collections { folders.addItem(ClosureMenuItem(model.folderPath(folder.id) ?? folder.name) { [weak model] in model?.assign(folder.id) }) }
             if !model.collections.isEmpty { let item = NSMenuItem(title: L("Add to folder"), action: nil, keyEquivalent: ""); item.submenu = folders; menu.addItem(item) }

@@ -31,6 +31,8 @@ final class ClipboardWatcher {
     private let source: any ClipboardSource
     private let folder: URL
     private let onImage: (URL) -> Void
+    /// Asked for each new copy before any of its data is read.
+    private let isExcluded: () -> Bool
     private var timer: Timer?
     private var lastCount: Int?
     static var ownChangeCount = -1
@@ -52,14 +54,15 @@ final class ClipboardWatcher {
     static let maximumDataBytes = 32 * 1024 * 1024
     static let maximumPixelCount = 40_000_000
 
-    convenience init(onImage: @escaping (URL) -> Void) {
-        self.init(source: SystemClipboardSource(), folder: Inbox.folder, onImage: onImage)
+    convenience init(onImage: @escaping (URL) -> Void, isExcluded: @escaping () -> Bool = { false }) {
+        self.init(source: SystemClipboardSource(), folder: Inbox.folder, onImage: onImage, isExcluded: isExcluded)
     }
 
-    init(source: any ClipboardSource, folder: URL, onImage: @escaping (URL) -> Void) {
+    init(source: any ClipboardSource, folder: URL, onImage: @escaping (URL) -> Void, isExcluded: @escaping () -> Bool = { false }) {
         self.source = source
         self.folder = folder
         self.onImage = onImage
+        self.isExcluded = isExcluded
     }
 
     func start() {
@@ -85,7 +88,7 @@ final class ClipboardWatcher {
         let count = source.changeCount
         guard count != lastCount else { return }
         lastCount = count
-        guard count != Self.ownChangeCount else { return }
+        guard count != Self.ownChangeCount, !isExcluded() else { return }
 
         let items = source.itemTypes
         // Check every item before requesting any image bytes. File copies are excluded

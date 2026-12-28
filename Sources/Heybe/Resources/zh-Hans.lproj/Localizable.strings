@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "基里姆配色";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ 已被其他 App 使用。请在设置中选择其他快捷键。";
+"%@ pastes the next one" = "%@ 粘贴下一项";
+"%d in the paste queue" = "粘贴队列中有 %d 项";
+"Add app" = "添加 App";
+"Add app…" = "添加 App…";
+"Add to paste queue" = "添加到粘贴队列";
+"Allow this app again" = "重新允许此 App";
+"Clear paste queue" = "清空粘贴队列";
+"Convert text" = "转换文本";
+"Convert text…" = "转换文本…";
+"Converted and copied" = "已转换并复制";
+"Converted and copied, but not added to the shelf" = "已转换并复制，但未添加到搁架";
+"Could not copy the converted text" = "无法复制转换后的文本";
+"Could not paste the snippet, so it was copied" = "无法粘贴文本片段，已改为复制";
+"Decode Base64" = "解码 Base64";
+"Decode URL text" = "解码 URL 文本";
+"Delete snippet" = "删除文本片段";
+"Delete this snippet?" = "要删除此文本片段吗？";
+"Edit snippet" = "编辑文本片段";
+"Encode as Base64" = "编码为 Base64";
+"Encode for URL" = "为 URL 编码";
+"Format JSON" = "格式化 JSON";
+"Name" = "名称";
+"Never save copies from" = "从不保存以下 App 的拷贝";
+"New snippet…" = "新建文本片段…";
+"Paste next (%d left)" = "粘贴下一项（剩余 %d 项）";
+"Paste next from queue" = "粘贴队列中的下一项";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "在任意 App 中按下文本片段快捷键即可选择并粘贴。如果该 App 无法接收，则改为复制文本。";
+"Save snippet" = "保存文本片段";
+"Search conversions…" = "搜索转换…";
+"Search snippets…" = "搜索文本片段…";
+"Select one text or link first" = "请先选择一个文本或链接";
+"Slug for web addresses" = "网址别名（slug）";
+"Snippet text" = "文本片段内容";
+"Snippets" = "文本片段";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "当这些 App 位于最前面时，拷贝的文本、链接和图片不会被保存。对浏览器而言，这适用于所有网站，而非单个网站。截屏不受影响。";
+"The paste queue is empty" = "粘贴队列为空";
+"The snippets file could not be read. It was left unchanged." = "无法读取文本片段文件。文件未作更改。";
+"The text has no letters or digits" = "文本中没有字母或数字";
+"The text has no valid URL encoding" = "文本中没有有效的 URL 编码";
+"The text is not Base64-encoded text" = "该文本不是 Base64 编码的文本";
+"The text is not valid JSON" = "该文本不是有效的 JSON";
+"UPPERCASE" = "大写";
+"Works only while items are waiting in the paste queue." = "仅在粘贴队列中有项目时有效。";
+"lowercase" = "小写";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} 会变为今天的日期，{saat} 变为时间，{pano} 变为拷贝的文本。也可使用 {date}、{time} 和 {clipboard}。";

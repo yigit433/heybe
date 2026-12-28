@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "Colores de kilim";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "Otra app usa %@. Elige otro atajo en Ajustes.";
+"%@ pastes the next one" = "%@ pega el siguiente";
+"%d in the paste queue" = "%d en la cola de pegado";
+"Add app" = "Añadir app";
+"Add app…" = "Añadir app…";
+"Add to paste queue" = "Añadir a la cola de pegado";
+"Allow this app again" = "Volver a permitir esta app";
+"Clear paste queue" = "Vaciar la cola de pegado";
+"Convert text" = "Convertir texto";
+"Convert text…" = "Convertir texto…";
+"Converted and copied" = "Convertido y copiado";
+"Converted and copied, but not added to the shelf" = "Convertido y copiado, pero no añadido al estante";
+"Could not copy the converted text" = "No se pudo copiar el texto convertido";
+"Could not paste the snippet, so it was copied" = "No se pudo pegar el fragmento, así que se copió";
+"Decode Base64" = "Decodificar Base64";
+"Decode URL text" = "Decodificar texto de URL";
+"Delete snippet" = "Eliminar fragmento";
+"Delete this snippet?" = "¿Eliminar este fragmento?";
+"Edit snippet" = "Editar fragmento";
+"Encode as Base64" = "Codificar en Base64";
+"Encode for URL" = "Codificar para URL";
+"Format JSON" = "Dar formato a JSON";
+"Name" = "Nombre";
+"Never save copies from" = "No guardar nunca copias de";
+"New snippet…" = "Nuevo fragmento…";
+"Paste next (%d left)" = "Pegar siguiente (quedan %d)";
+"Paste next from queue" = "Pegar siguiente de la cola";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "Pulsa el atajo de fragmentos en cualquier app para elegir uno y pegarlo. Si la app no puede recibirlo, el texto se copia.";
+"Save snippet" = "Guardar fragmento";
+"Search conversions…" = "Buscar conversiones…";
+"Search snippets…" = "Buscar fragmentos…";
+"Select one text or link first" = "Selecciona primero un texto o enlace";
+"Slug for web addresses" = "Slug para direcciones web";
+"Snippet text" = "Texto del fragmento";
+"Snippets" = "Fragmentos";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "No se guardan los textos, enlaces e imágenes copiados mientras una de estas apps está en primer plano. En un navegador esto abarca todos los sitios, no solo uno. Las capturas de pantalla no se ven afectadas.";
+"The paste queue is empty" = "La cola de pegado está vacía";
+"The snippets file could not be read. It was left unchanged." = "No se pudo leer el archivo de fragmentos. No se ha modificado.";
+"The text has no letters or digits" = "El texto no tiene letras ni números";
+"The text has no valid URL encoding" = "El texto no tiene una codificación de URL válida";
+"The text is not Base64-encoded text" = "El texto no está codificado en Base64";
+"The text is not valid JSON" = "El texto no es JSON válido";
+"UPPERCASE" = "MAYÚSCULAS";
+"Works only while items are waiting in the paste queue." = "Solo funciona mientras haya elementos en la cola de pegado.";
+"lowercase" = "minúsculas";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} se convierte en la fecha de hoy, {saat} en la hora y {pano} en el texto copiado. También sirven {date}, {time} y {clipboard}.";

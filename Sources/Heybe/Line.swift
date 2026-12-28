@@ -584,6 +584,8 @@ final class Line: ObservableObject {
     var onLibraryRequested: (() -> Void)?
     var onPasteRequested: (([UUID]) -> Void)?
     var onTagRequested: (([UUID]) -> Void)?
+    var onTransformRequested: (([UUID]) -> Void)?
+    var onQueuePasteRequested: (([UUID]) -> Void)?
     var onImageMarkupRequested: ((UUID) -> Void)?
     var onFlushPreview: () -> Bool = { true }
     var onImageTextCopyRequested: ((UUID) -> Void)?
@@ -604,7 +606,7 @@ final class Line: ObservableObject {
     private(set) var viewportWidth: CGFloat = 1024
     private let history: ImageHistory
     var historyFiles: HistoryFiles { history.files }
-    private let defaults: UserDefaults
+    let defaults: UserDefaults
     let thumbnails = ThumbnailStore()
     private var arrivalIDs = Set<UUID>()
     private var lastThumbnailIDs = Set<UUID>()

@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "Couleurs kilim";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ est utilisé par une autre app. Choisissez un autre raccourci dans les Réglages.";
+"%@ pastes the next one" = "%@ colle le suivant";
+"%d in the paste queue" = "%d dans la file de collage";
+"Add app" = "Ajouter l’app";
+"Add app…" = "Ajouter une app…";
+"Add to paste queue" = "Ajouter à la file de collage";
+"Allow this app again" = "Autoriser à nouveau cette app";
+"Clear paste queue" = "Vider la file de collage";
+"Convert text" = "Convertir le texte";
+"Convert text…" = "Convertir le texte…";
+"Converted and copied" = "Converti et copié";
+"Converted and copied, but not added to the shelf" = "Converti et copié, mais pas ajouté à l’étagère";
+"Could not copy the converted text" = "Impossible de copier le texte converti";
+"Could not paste the snippet, so it was copied" = "Impossible de coller l’extrait, il a été copié";
+"Decode Base64" = "Décoder le Base64";
+"Decode URL text" = "Décoder le texte d’URL";
+"Delete snippet" = "Supprimer l’extrait";
+"Delete this snippet?" = "Supprimer cet extrait ?";
+"Edit snippet" = "Modifier l’extrait";
+"Encode as Base64" = "Encoder en Base64";
+"Encode for URL" = "Encoder pour une URL";
+"Format JSON" = "Mettre en forme le JSON";
+"Name" = "Nom";
+"Never save copies from" = "Ne jamais enregistrer les copies de";
+"New snippet…" = "Nouvel extrait…";
+"Paste next (%d left)" = "Coller le suivant (%d restants)";
+"Paste next from queue" = "Coller le suivant de la file";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "Utilisez le raccourci des extraits dans n’importe quelle app pour en choisir un et le coller. Si l’app ne peut pas le recevoir, le texte est copié.";
+"Save snippet" = "Enregistrer l’extrait";
+"Search conversions…" = "Rechercher une conversion…";
+"Search snippets…" = "Rechercher un extrait…";
+"Select one text or link first" = "Sélectionnez d’abord un texte ou un lien";
+"Slug for web addresses" = "Slug pour adresse web";
+"Snippet text" = "Texte de l’extrait";
+"Snippets" = "Extraits";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "Les textes, liens et images copiés quand l’une de ces apps est au premier plan ne sont pas enregistrés. Pour un navigateur, cela concerne tous les sites, pas un seul. Les captures d’écran ne sont pas concernées.";
+"The paste queue is empty" = "La file de collage est vide";
+"The snippets file could not be read. It was left unchanged." = "Impossible de lire le fichier des extraits. Il n’a pas été modifié.";
+"The text has no letters or digits" = "Le texte ne contient ni lettre ni chiffre";
+"The text has no valid URL encoding" = "Le texte ne contient pas d’encodage d’URL valide";
+"The text is not Base64-encoded text" = "Le texte n’est pas encodé en Base64";
+"The text is not valid JSON" = "Le texte n’est pas un JSON valide";
+"UPPERCASE" = "MAJUSCULES";
+"Works only while items are waiting in the paste queue." = "Fonctionne uniquement quand la file de collage contient des éléments.";
+"lowercase" = "minuscules";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} devient la date du jour, {saat} l’heure et {pano} le texte copié. {date}, {time} et {clipboard} fonctionnent aussi.";

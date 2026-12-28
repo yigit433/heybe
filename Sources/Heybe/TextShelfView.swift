@@ -122,6 +122,8 @@ struct TextGrabArea: NSViewRepresentable {
             menu.addItem(ClosureMenuItem(L("Copy")) { texts.copyAction(id) })
             menu.addItem(ClosureMenuItem(line.menuPinIsUnpin(id, shelf: .texts) ? L("Unpin") : L("Pin favorite")) { line.pinFromMenu(id, shelf: .texts) })
             menu.addItem(ClosureMenuItem(L("Name and pin…")) { line.requestNameAndPin(id, on: .texts) })
+            menu.addItem(ClosureMenuItem(L("Add to paste queue")) { line.onQueuePasteRequested?([id]) })
+            menu.addItem(ClosureMenuItem(L("Convert text…")) { line.onTransformRequested?([id]) })
             menu.addItem(ClosureMenuItem(L("Preview")) { line.onTextPreviewRequested?(id) })
             menu.addItem(ClosureMenuItem(L("Move to Trash…")) {
                 guard texts.select(id, preservingSelection: true, width: line.viewportWidth) else { return }

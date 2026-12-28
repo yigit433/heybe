@@ -40,6 +40,8 @@ import AppKit
     }
     private var commands: [Command]
     private let onExecute: (String) -> Void
+    private let heading: String
+    private let placeholder: String
     private let count = NSTextField(labelWithString: "")
     private let empty = NSTextField(labelWithString: "")
     private let scroll = NSScrollView()
@@ -47,12 +49,12 @@ import AppKit
     private var listHeight: NSLayoutConstraint!
     private var executed = false
 
-    init(commands: [Command], onExecute: @escaping (String) -> Void) {
-        self.commands = commands; self.onExecute = onExecute
+    init(commands: [Command], heading: String = L("Actions"), placeholder: String = L("Search actions…"), onExecute: @escaping (String) -> Void) {
+        self.commands = commands; self.onExecute = onExecute; self.heading = heading; self.placeholder = placeholder
         window = ActionPreviewPanel(contentRect: NSRect(x: 0, y: 0, width: 600, height: 465),
             styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
         super.init()
-        window.title = L("Actions"); window.isReleasedWhenClosed = false; window.delegate = self
+        window.title = heading; window.isReleasedWhenClosed = false; window.delegate = self
         window.isOpaque = false; window.backgroundColor = .clear; window.hasShadow = true
         window.level = .floating; window.hidesOnDeactivate = false
         window.collectionBehavior = [.fullScreenAuxiliary, .canJoinAllSpaces]
@@ -71,7 +73,7 @@ import AppKit
         NSLayoutConstraint.activate([tint.topAnchor.constraint(equalTo: surface.topAnchor), tint.bottomAnchor.constraint(equalTo: surface.bottomAnchor),
             tint.leadingAnchor.constraint(equalTo: surface.leadingAnchor), tint.trailingAnchor.constraint(equalTo: surface.trailingAnchor)])
         window.contentView = surface
-        let heading = NSTextField(labelWithString: L("Actions"))
+        let heading = NSTextField(labelWithString: heading)
         heading.font = .systemFont(ofSize: 10, weight: .semibold); heading.textColor = .controlAccentColor
         let modeIcon = NSImageView(image: NSImage(systemSymbolName: "command", accessibilityDescription: nil)!)
         modeIcon.symbolConfiguration = .init(pointSize: 10, weight: .semibold); modeIcon.contentTintColor = .controlAccentColor
@@ -104,8 +106,8 @@ import AppKit
         searchField.isEditable = true; searchField.isSelectable = true; searchField.usesSingleLineMode = true
         searchField.isBordered = false; searchField.isBezeled = false; searchField.drawsBackground = false
         searchField.focusRingType = .none; searchField.cell?.isScrollable = true
-        searchField.placeholderString = L("Search actions…"); searchField.delegate = self
-        searchField.setAccessibilityLabel(L("Search actions…")); searchField.setAccessibilityIdentifier("command-palette-search")
+        searchField.placeholderString = placeholder; searchField.delegate = self
+        searchField.setAccessibilityLabel(placeholder); searchField.setAccessibilityIdentifier("command-palette-search")
         searchField.setContentHuggingPriority(.defaultLow, for: .horizontal)
         searchField.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         let input = NSStackView(views: [icon, searchField]); input.spacing = 12
@@ -116,7 +118,7 @@ import AppKit
         table.columnAutoresizingStyle = .uniformColumnAutoresizingStyle
         table.allowsEmptySelection = true; table.allowsMultipleSelection = false
         table.dataSource = self; table.delegate = self; table.target = self; table.action = #selector(clickedCommand)
-        table.setAccessibilityLabel(L("Actions")); table.setAccessibilityIdentifier("command-palette-results")
+        table.setAccessibilityLabel(self.heading); table.setAccessibilityIdentifier("command-palette-results")
         scroll.documentView = table; scroll.hasVerticalScroller = true; scroll.autohidesScrollers = true
         scroll.borderType = .noBorder; scroll.drawsBackground = false
         empty.stringValue = L("No matching actions"); empty.font = .systemFont(ofSize: 13); empty.textColor = .secondaryLabelColor

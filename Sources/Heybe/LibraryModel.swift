@@ -40,6 +40,8 @@ import Combine
     var onEditPreviewRequested: ((KeyboardAction, UUID) -> Void)?
     var onKeyboardSelectionCompleted: ((UUID) -> Void)?
     var onTagRequested: (() -> Void)?
+    var onTransformRequested: (([UUID]) -> Void)?
+    var onQueuePasteRequested: (([UUID]) -> Void)?
     var onPinToFolderRequested: (([UUID]) -> Void)?
     var onNameAndPinRequested: ((UUID) -> Void)?
     var onNameAndPinBatchRequested: (([UUID]) -> Void)?
@@ -546,6 +548,8 @@ import Combine
     @discardableResult func perform(_ action: KeyboardAction) -> Bool {
         switch action {
         case .paste: if flushEdits() { onPasteRequested?(actionIDs) }
+        case .queuePaste: if flushEdits() { onQueuePasteRequested?(actionIDs) }
+        case .transformText: if flushEdits() { onTransformRequested?(actionIDs) }
         case .copyImageText: if let focusedID { onImageTextCopyRequested?(focusedID) }
         case .commandPalette: cancelContentFocus(); onCommandsRequested?()
         case .focusNextPane: cancelContentFocus(); onFocusNextPane?()

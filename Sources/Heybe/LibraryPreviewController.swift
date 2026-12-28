@@ -179,6 +179,8 @@ import Combine
         switch action {
         case .paste: if flush(), let id = currentID { model.onPasteRequested?([id]) }
         case .finishEditing: if model.keyboardBindings.matches(.paste, event: event), flush(), let id = currentID { model.onPasteRequested?([id]) } else { return false }
+        case .queuePaste: if flush(), let id = currentID { model.onQueuePasteRequested?([id]) }
+        case .transformText: if flush(), let id = currentID { model.onTransformRequested?([id]) }
         case .copyImageText: if let id = currentID { model.onImageTextCopyRequested?(id) }
         case .commandPalette: model.onCommandsRequested?()
         case .tag: if flush() { model.onTagRequested?() }

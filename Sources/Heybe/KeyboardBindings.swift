@@ -7,7 +7,7 @@ enum KeyboardAction: String, CaseIterable, Identifiable {
     case copy, paste, selectAll, pin, pinnedOnly, preview, close, switchShelf, toggleShelves, export, trash
     case library, search, allTypes, images, texts, links, tag, open, editText, finishEditing
     case removeFromLine, undoRemoveFromLine, toggleLinks, toggleTexts, toggleImages, pinToFolder, searchShelf
-    case copyImageText, commandPalette, nameAndPin
+    case copyImageText, commandPalette, nameAndPin, queuePaste, transformText
     case focusNextPane, focusPreviousPane, undoTrash, newNote, newFolder
     case markup, cropImage, markupSelect, markupPen, markupMarker, markupRectangle, markupEllipse, markupArrow, markupLine, markupText
     case select1, select2, select3, select4, select5, select6, select7, select8, select9
@@ -55,6 +55,8 @@ enum KeyboardAction: String, CaseIterable, Identifiable {
         case .tag: L("Add tag…"); case .open: L("Open in browser"); case .editText: L("Edit text"); case .finishEditing: L("Finish editing")
         case .paste: L("Paste into previous app")
         case .copyImageText: L("Copy text from image")
+        case .queuePaste: L("Add to paste queue")
+        case .transformText: L("Convert text…")
         case .commandPalette: L("Actions")
         case .markup: L("Image markup")
         case .cropImage: L("Crop image")
@@ -80,6 +82,7 @@ enum KeyboardAction: String, CaseIterable, Identifiable {
         case .focusNextPane, .focusPreviousPane, .undoTrash, .newNote, .newFolder: [.library]
         case .select1, .select2, .select3, .select4, .select5, .select6, .select7, .select8, .select9: [.line]
         case .copyImageText: [.line, .library, .imagePreview]
+        case .transformText: [.line, .library, .textPreview, .linkPreview]
         case .extendPrevious, .extendNext, .extendUp, .extendDown, .selectAll, .export, .trash: [.line, .library]
         case .open: [.library, .linkPreview]
         case .editText: [.library, .textPreview]
@@ -123,6 +126,8 @@ enum KeyboardAction: String, CaseIterable, Identifiable {
         case .editText: [key(14,"E")]; case .finishEditing: [key(36,"↩",cmdKey),key(76,"↩",cmdKey)]
         case .paste: [key(36,"↩",cmdKey),key(76,"↩",cmdKey)]
         case .copyImageText: [key(8,"C",cmdKey | shiftKey)]
+        case .queuePaste: [key(12,"Q")]
+        case .transformText: [key(2,"D",shiftKey)]
         case .commandPalette: [key(40,"K",cmdKey)]
         case .markup: [key(46,"M")]
         case .cropImage: [key(8,"C")]

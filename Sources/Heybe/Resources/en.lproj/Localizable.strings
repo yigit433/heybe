@@ -553,3 +553,51 @@
 
 /* Heybe theme. */
 "Kilim colors" = "Kilim colors";
+
+/* Heybe tools */
+"%@ is used by another app. Choose another shortcut in Settings." = "%@ is used by another app. Choose another shortcut in Settings.";
+"%@ pastes the next one" = "%@ pastes the next one";
+"%d in the paste queue" = "%d in the paste queue";
+"Add app" = "Add app";
+"Add app…" = "Add app…";
+"Add to paste queue" = "Add to paste queue";
+"Allow this app again" = "Allow this app again";
+"Clear paste queue" = "Clear paste queue";
+"Convert text" = "Convert text";
+"Convert text…" = "Convert text…";
+"Converted and copied" = "Converted and copied";
+"Converted and copied, but not added to the shelf" = "Converted and copied, but not added to the shelf";
+"Could not copy the converted text" = "Could not copy the converted text";
+"Could not paste the snippet, so it was copied" = "Could not paste the snippet, so it was copied";
+"Decode Base64" = "Decode Base64";
+"Decode URL text" = "Decode URL text";
+"Delete snippet" = "Delete snippet";
+"Delete this snippet?" = "Delete this snippet?";
+"Edit snippet" = "Edit snippet";
+"Encode as Base64" = "Encode as Base64";
+"Encode for URL" = "Encode for URL";
+"Format JSON" = "Format JSON";
+"Name" = "Name";
+"Never save copies from" = "Never save copies from";
+"New snippet…" = "New snippet…";
+"Paste next (%d left)" = "Paste next (%d left)";
+"Paste next from queue" = "Paste next from queue";
+"Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead." = "Press the snippet shortcut in any app to pick a snippet and paste it. If the app cannot receive it, the text is copied instead.";
+"Save snippet" = "Save snippet";
+"Search conversions…" = "Search conversions…";
+"Search snippets…" = "Search snippets…";
+"Select one text or link first" = "Select one text or link first";
+"Slug for web addresses" = "Slug for web addresses";
+"Snippet text" = "Snippet text";
+"Snippets" = "Snippets";
+"Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected." = "Text, links and images copied while one of these apps is in front are not saved. In a browser this covers every website, not a single one. Screenshots are not affected.";
+"The paste queue is empty" = "The paste queue is empty";
+"The snippets file could not be read. It was left unchanged." = "The snippets file could not be read. It was left unchanged.";
+"The text has no letters or digits" = "The text has no letters or digits";
+"The text has no valid URL encoding" = "The text has no valid URL encoding";
+"The text is not Base64-encoded text" = "The text is not Base64-encoded text";
+"The text is not valid JSON" = "The text is not valid JSON";
+"UPPERCASE" = "UPPERCASE";
+"Works only while items are waiting in the paste queue." = "Works only while items are waiting in the paste queue.";
+"lowercase" = "lowercase";
+"{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too.";
