@@ -16,7 +16,7 @@ struct ShelfPresentationTiming {
 
 @MainActor
 final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
-    private let line: Line
+    let line: Line
 #if STANDALONE_TESTS
     @objc var shelfHitGeometryUpdateCountForTesting: Int { line.shelfHitGeometryUpdateCount }
 #endif
@@ -114,6 +114,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let clipboardSource { return TextClipboardWatcher(source: clipboardSource, onText: callback, onLink: link, capturesText: { TextClipboardWatcher.isEnabled }, capturesLinks: { LinkHistory.isEnabled }, isExcluded: isExcluded) }
         return TextClipboardWatcher(onText: callback, onLink: link, capturesText: { TextClipboardWatcher.isEnabled }, capturesLinks: { LinkHistory.isEnabled }, isExcluded: isExcluded)
     }()
+    /// Replaced in tests, where a modal alert would block.
+    var presentShortcutAlert: (String) -> Void = { let alert = NSAlert(); alert.messageText = $0; alert.runModal() }
     private var shortcutRecorder: ShortcutRecorder?
     private var shortcutRestoreWarning: String?
     private(set) var settingsController: SettingsWindowController?
@@ -931,18 +933,21 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // current combination, and restores them before this completion runs.
         ToggleShortcutRecorder.shared.record(onRestoreFailure: { [weak self] in self?.reportShortcutRestoreFailure() }) { [weak self] result in
             guard let self else { return }
+            var refused = false
             if let result {
+                if let result, self.refusesConflict(keyCode: result.keyCode, modifiers: result.carbonModifiers, owner: L("Show or hide the line")) { return }
                 let previous = Shortcut.current
                 Shortcut.current = result
                 self.registerShortcut()
                 // Taken by another app: keep the one that worked.
                 if result != nil && self.hotKey == nil {
-                    NSSound.beep()
+                    refused = true
                     Shortcut.current = previous
                 }
             }
             self.registerShortcut()
             self.settingsController?.model.refresh()
+            if refused { self.reportShortcutUnavailable() }
         }
     }
 
@@ -1095,6 +1100,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             model.shortcutWarning = shortcutRestoreWarning
             model.tools = tools
             model.recordToolShortcut = { [weak self] in self?.recordToolShortcut($0) }
+            model.resetToolShortcut = { [weak self] slot in
+                self?.applyToolShortcut(slot.standard, to: slot)
+            }
             model.onCommands = { [weak self] in self?.showCommands(origin: .application) }
             model.setSize = { [weak self] in self?.setSize($0) }
             model.setImages = { [weak self] in self?.setClipboard($0) }
@@ -1523,9 +1531,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             if persist { line.saveGlobalSearchShortcut(nil) }; return
         }
         guard value.isValid else { return }
+        if persist, refusesConflict(keyCode: value.keyCode, modifiers: value.modifiers, owner: L("Search shelves from other apps")) { return }
         if searchHotKey?.isRegistered == true && value == line.globalSearchShortcut { return }
         let replacement = HotKey(keyCode: value.keyCode, modifiers: value.modifiers) { [weak self] in self?.openShelfSearch() }
-        guard replacement.isRegistered else { line.notice = L("Shortcut unavailable; the previous shortcut is kept"); return }
+        guard replacement.isRegistered else {
+            if persist { reportShortcutUnavailable() } else { line.notice = L("Shortcut unavailable; the previous shortcut is kept") }
+            return
+        }
         searchHotKey?.invalidate(); searchHotKey = replacement
         if persist { line.saveGlobalSearchShortcut(value) }
         settingsController?.model.refresh()
@@ -1540,14 +1552,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
         recorder.show()
     }
+    /// The notice line is far from the button, so a refusal needs its own alert.
+    func reportShortcutUnavailable() { reportShortcutProblem(L("Shortcut unavailable; the previous shortcut is kept")) }
+    func reportShortcutProblem(_ message: String) {
+        line.notice = message
+        settingsController?.model.refresh()
+        presentShortcutAlert(message)
+    }
     private func recordToolShortcut(_ slot: GlobalShortcutSlot) {
         shortcutRecorder?.window.close(); let recorder = ShortcutRecorder(); shortcutRecorder = recorder
         recorder.onRestoreFailure = { [weak self] in self?.reportShortcutRestoreFailure() }
         recorder.window.title = slot.title
         recorder.onFinish = { [weak self] value in
             guard let self else { return }; self.shortcutRecorder = nil
-            if let value, !slot.set(value) { self.line.notice = L("Shortcut unavailable; the previous shortcut is kept") }
-            self.settingsController?.model.refresh()
+            if let value { self.applyToolShortcut(value, to: slot) }
         }
         recorder.show()
     }
@@ -2083,6 +2101,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         defer { clearResolvedShortcutWarning() }
         guard value != nil else { libraryHotKey?.invalidate(); libraryHotKey = nil; if persist { line.saveLibraryShortcut(nil) }; return }
         guard let value, value.isValid else { return }
+        if persist, refusesConflict(keyCode: value.keyCode, modifiers: value.modifiers, owner: L("Open library")) { return }
         if libraryHotKey?.isRegistered == true && value == line.libraryShortcut { return }
         let replacement = HotKey(keyCode: value.keyCode, modifiers: value.modifiers) { [weak self] in self?.showLibrary() }
         guard replacement.isRegistered else {
@@ -2108,6 +2127,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             return
         }
         guard let value, value.isValid else { return }
+        if persist, refusesConflict(keyCode: value.keyCode, modifiers: value.modifiers, owner: L("Copy latest image")) { return }
         if copyHotKey?.isRegistered == true && value == line.copyLatestShortcut { return }
         let replacement = HotKey(keyCode: value.keyCode, modifiers: value.modifiers) { [weak self] in self?.copyLatest() }
         guard replacement.isRegistered else {

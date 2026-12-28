@@ -601,3 +601,4 @@
 "Works only while items are waiting in the paste queue." = "仅在粘贴队列中有项目时有效。";
 "lowercase" = "小写";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} 会变为今天的日期，{saat} 变为时间，{pano} 变为拷贝的文本。也可使用 {date}、{time} 和 {clipboard}。";
+"Turn off" = "关闭";

@@ -124,6 +124,51 @@ import XCTest
         XCTAssertTrue(tools.queueShortcut.set(nil)); tools.enqueue([id]); XCTAssertFalse(tools.queueShortcut.isRegistered)
         XCTAssertNil(HeybeTools(line: line, host: host, origins: FakeOrigins()).queueShortcut.shortcut)
     }
+    func testRecordedGlobalShortcutIsSavedOnPressAndCanReturnToDefault() throws {
+        _ = NSApplication.shared
+        let f = try SyntheticFixture(); defer { f.cleanup() }
+        let accept = HotKey.Registration(register: { _, _, _ in noErr }, unregister: {})
+        let host = FakeHost(), tools = HeybeTools(line: try library(f), host: host, origins: FakeOrigins(), register: { shortcut, action in
+            HotKey(keyCode: shortcut.keyCode, modifiers: shortcut.modifiers, registration: accept, action: action)
+        })
+        let slot = try XCTUnwrap(tools.queueShortcut)
+        XCTAssertTrue(slot.set(nil)); XCTAssertFalse(slot.isStandard)
+        let recorder = ShortcutRecorder(); var results = [KeyShortcut?]()
+        recorder.onFinish = { results.append($0) }
+        func press(_ code: UInt16, _ text: String, _ flags: NSEvent.ModifierFlags) throws {
+            recorder.window.sendEvent(try XCTUnwrap(NSEvent.keyEvent(with: .keyDown, location: .zero, modifierFlags: flags, timestamp: 0,
+                windowNumber: 0, context: nil, characters: text, charactersIgnoringModifiers: text, isARepeat: false, keyCode: code)))
+        }
+        recorder.beginRecording()
+        try press(5, "g", []); XCTAssertTrue(results.isEmpty)
+        try press(5, "g", [.control, .option]); recorder.windowDidResignKey(Notification(name: NSWindow.didResignKeyNotification))
+        XCTAssertEqual(results.count, 1)
+        XCTAssertTrue(slot.set(try XCTUnwrap(results.first ?? nil))); XCTAssertEqual(slot.shortcut?.title, "⌃⌥G")
+        XCTAssertTrue(slot.set(slot.standard)); XCTAssertTrue(slot.isStandard); XCTAssertEqual(slot.shortcut?.title, "⌃⌥V")
+    }
+    func testTwoFeaturesNeverShareAGlobalShortcutEvenWhileOneIsIdle() throws {
+        _ = NSApplication.shared
+        let f = try SyntheticFixture(); defer { f.cleanup() }
+        let app = AppDelegate(line: try library(f), watchesFiles: false)
+        var alerts = [String](); app.presentShortcutAlert = { alerts.append($0) }
+        let snippets = try XCTUnwrap(app.tools.snippetShortcut), queue = try XCTUnwrap(app.tools.queueShortcut)
+        // Neither slot is registered: there are no snippets and nothing is queued.
+        XCTAssertFalse(snippets.isRegistered); XCTAssertFalse(queue.isRegistered)
+        app.applyToolShortcut(snippets.standard, to: queue)
+        XCTAssertEqual(queue.shortcut, queue.standard)
+        XCTAssertEqual(alerts, [String(format: L("This shortcut is already used for %@"), snippets.title)])
+        let search = try XCTUnwrap(app.line.globalSearchShortcut)
+        app.applyToolShortcut(search, to: snippets)
+        XCTAssertEqual(snippets.shortcut, snippets.standard); XCTAssertEqual(alerts.count, 2)
+        // A feature does not conflict with itself, and "off" frees the keys.
+        XCTAssertNil(app.globalShortcuts.conflict(keyCode: search.keyCode, modifiers: search.modifiers, owner: L("Search shelves from other apps")))
+        XCTAssertTrue(snippets.set(nil))
+        XCTAssertNil(app.globalShortcuts.conflict(keyCode: 4, modifiers: 4096 | 2048, owner: queue.title))
+        // The toggle shortcut is stored in another form but compared by its keys.
+        var registry = GlobalShortcutRegistry(); registry.add("toggle", Shortcut(keyCode: 50, modifiers: .control, key: "<"))
+        XCTAssertEqual(registry.conflict(keyCode: 50, modifiers: 4096, owner: "snippets"), "toggle")
+        XCTAssertNil(registry.conflict(keyCode: 50, modifiers: 4096 | 512, owner: "snippets"))
+    }
     func testSnippetFieldsRenderOnceAndUnknownBracesStay() {
         let date = Date(timeIntervalSince1970: 1_700_000_000)
         let renderer = SnippetRenderer(now: { date }, locale: Locale(identifier: "tr_TR"), clipboard: { "{tarih}" })

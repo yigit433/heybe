@@ -601,3 +601,4 @@
 "Works only while items are waiting in the paste queue." = "Solo funciona mientras haya elementos en la cola de pegado.";
 "lowercase" = "minúsculas";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} se convierte en la fecha de hoy, {saat} en la hora y {pano} en el texto copiado. También sirven {date}, {time} y {clipboard}.";
+"Turn off" = "Desactivar";

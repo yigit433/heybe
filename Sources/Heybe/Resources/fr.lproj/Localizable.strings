@@ -601,3 +601,4 @@
 "Works only while items are waiting in the paste queue." = "Fonctionne uniquement quand la file de collage contient des éléments.";
 "lowercase" = "minuscules";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} devient la date du jour, {saat} l’heure et {pano} le texte copié. {date}, {time} et {clipboard} fonctionnent aussi.";
+"Turn off" = "Désactiver";

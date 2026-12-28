@@ -35,6 +35,7 @@ final class SettingsModel: ObservableObject {
     var recordSearchShortcut: () -> Void = {}
     var tools: HeybeTools?
     var recordToolShortcut: (GlobalShortcutSlot) -> Void = { _ in }
+    var resetToolShortcut: (GlobalShortcutSlot) -> Void = { _ in }
     var requestPastePermission: () -> Void = {}
     var recordContextShortcut: (KeyboardAction) -> Void = { _ in }
     var openLibrary: () -> Void = {}
@@ -332,7 +333,7 @@ private struct SettingsView: View {
                 LabeledContent(L("Shortcut")) { Text(line.globalSearchShortcut?.title ?? L("Off")).monospaced() }
                 HStack {
                     Button(L("Record shortcut…"), action: model.recordSearchShortcut)
-                    Button(L("Off")) { model.setSearchShortcut(nil); model.refresh() }
+                    Button(L("Turn off")) { model.setSearchShortcut(nil); model.refresh() }.disabled(line.globalSearchShortcut == nil)
                 }
                 Text(L("This shortcut opens the shelves with search ready.")).font(.caption).foregroundStyle(.secondary)
             }
@@ -351,7 +352,8 @@ private struct SettingsView: View {
                     LabeledContent(L("Shortcut")) { Text(slot.shortcut?.title ?? L("Off")).monospaced() }
                     HStack {
                         Button(L("Record shortcut…")) { model.recordToolShortcut(slot) }
-                        Button(L("Off")) { slot.set(nil); model.refresh() }
+                        Button(L("Turn off")) { slot.set(nil); model.refresh() }.disabled(slot.shortcut == nil)
+                        if !slot.isStandard { Button(L("Reset to default")) { model.resetToolShortcut(slot) } }
                     }
                     if slot === model.tools?.queueShortcut {
                         Text(L("Works only while items are waiting in the paste queue.")).font(.caption).foregroundStyle(.secondary)
@@ -391,7 +393,7 @@ private struct SettingsView: View {
                 HStack {
                     Button(L("Use ⌃⌥L")) { model.setLibraryShortcut(KeyShortcut(keyCode: 37, modifiers: 4096 | 2048, keyLabel: "L")); model.refresh() }
                     Button(L("Record shortcut…"), action: model.recordLibraryShortcut)
-                    Button(L("Off")) { model.setLibraryShortcut(nil); model.refresh() }
+                    Button(L("Turn off")) { model.setLibraryShortcut(nil); model.refresh() }.disabled(line.libraryShortcut == nil)
                 }
                 Text(L("This shortcut opens Library from other apps. The browsing shortcut above works on the line.")).font(.caption).foregroundStyle(.secondary)
             }

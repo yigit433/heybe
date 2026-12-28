@@ -601,3 +601,4 @@
 "Works only while items are waiting in the paste queue." = "Yalnız yapışdırma növbəsində element olanda işləyir.";
 "lowercase" = "kiçik hərf";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} bugünkü tarixə, {saat} vaxta, {pano} kopyalanmış mətnə çevrilir. {date}, {time} və {clipboard} da işləyir.";
+"Turn off" = "Söndür";

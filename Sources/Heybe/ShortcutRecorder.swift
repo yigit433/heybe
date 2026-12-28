@@ -42,7 +42,7 @@ final class ShortcutRecorder: NSObject, NSWindowDelegate {
         root.addSubview(label)
         saveButton.frame = NSRect(x: 270, y: 25, width: 145, height: 32)
         saveButton.target = self; saveButton.action = #selector(save); saveButton.isEnabled = false
-        root.addSubview(saveButton)
+        if allowPlain { root.addSubview(saveButton) }
         let cancel = NSButton(title: L("Cancel"), target: self, action: #selector(cancel))
         cancel.frame = NSRect(x: 170, y: 25, width: 90, height: 32)
         root.addSubview(cancel)
@@ -61,10 +61,10 @@ final class ShortcutRecorder: NSObject, NSWindowDelegate {
     }
     private func receive(_ event: NSEvent) {
         if event.keyCode == 53 { finish(nil); return }
-        if !allowsPlain && event.keyCode == 36 && event.modifierFlags.intersection([.control, .option, .command, .shift]).isEmpty {
-            if let candidate { finish(candidate) }; return
-        }
         candidate = KeyShortcut.capture(event, allowPlain: allowsPlain)
+        // A global combination is saved as soon as it is pressed. Waiting for a
+        // second step lost the choice when the user clicked elsewhere.
+        if !allowsPlain, let candidate { finish(candidate); return }
         label.stringValue = candidate?.title ?? (allowsPlain ? L("Press a key, then click Save shortcut") : L("Use Control or Command with a key"))
         saveButton.isEnabled = candidate != nil
     }

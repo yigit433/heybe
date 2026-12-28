@@ -747,6 +747,8 @@ enum HistoryTestRunner {
             ("testConvertingAddsANewItemAndKeepsTheOriginal", heybeTools.testConvertingAddsANewItemAndKeepsTheOriginal),
             ("testQueuePastesInOrderRetriesFailuresAndSkipsDeletedItems", heybeTools.testQueuePastesInOrderRetriesFailuresAndSkipsDeletedItems),
             ("testShortcutsAreTakenOnlyWhileUsefulAndPersist", heybeTools.testShortcutsAreTakenOnlyWhileUsefulAndPersist),
+            ("testRecordedGlobalShortcutIsSavedOnPressAndCanReturnToDefault", heybeTools.testRecordedGlobalShortcutIsSavedOnPressAndCanReturnToDefault),
+            ("testTwoFeaturesNeverShareAGlobalShortcutEvenWhileOneIsIdle", heybeTools.testTwoFeaturesNeverShareAGlobalShortcutEvenWhileOneIsIdle),
             ("testSnippetFieldsRenderOnceAndUnknownBracesStay", heybeTools.testSnippetFieldsRenderOnceAndUnknownBracesStay),
             ("testSnippetFileIsPrivateAndAnUnreadableFileIsNeverOverwritten", heybeTools.testSnippetFileIsPrivateAndAnUnreadableFileIsNeverOverwritten),
             ("testChosenSnippetIsPastedOrCopiedWhenPasteFails", heybeTools.testChosenSnippetIsPastedOrCopiedWhenPasteFails),

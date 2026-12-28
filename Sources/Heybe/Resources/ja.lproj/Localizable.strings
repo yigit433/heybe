@@ -601,3 +601,4 @@
 "Works only while items are waiting in the paste queue." = "貼り付けキューに項目があるときだけ有効です。";
 "lowercase" = "小文字";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} は今日の日付、{saat} は時刻、{pano} はコピーしたテキストになります。{date}、{time}、{clipboard} も使えます。";
+"Turn off" = "オフにする";

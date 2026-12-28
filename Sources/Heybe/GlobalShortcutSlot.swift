@@ -7,7 +7,7 @@ import Foundation
     let title: String
     private let defaults: UserDefaults
     private let key: String
-    private let standard: KeyShortcut
+    let standard: KeyShortcut
     private let register: Register
     private let action: () -> Void
     private var hotKey: HotKey?
@@ -30,6 +30,8 @@ import Foundation
         guard let value = try? JSONDecoder().decode(KeyShortcut.self, from: data), value.isValid else { return nil }
         return value
     }
+    var isStandard: Bool { shortcut == standard }
+
     /// Keeps the working shortcut and returns false if macOS refuses the new one.
     @discardableResult func set(_ value: KeyShortcut?) -> Bool {
         if value == shortcut { return true }

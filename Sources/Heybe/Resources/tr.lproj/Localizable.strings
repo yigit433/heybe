@@ -601,3 +601,4 @@
 "Works only while items are waiting in the paste queue." = "Yalnızca yapıştırma sırasında öğe varken çalışır.";
 "lowercase" = "küçük harf";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} bugünün tarihine, {saat} saate, {pano} kopyalanmış metne dönüşür. {date}, {time} ve {clipboard} da çalışır.";
+"Turn off" = "Kapat";
