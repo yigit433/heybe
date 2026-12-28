@@ -69,7 +69,6 @@
 "History" = "历史记录";
 "Image" = "图像";
 "Image preview" = "图像预览";
-"Image, text and link shelves, with a private local library." = "图像、文本和链接挂架，以及私密的本地资料库。";
 "Images" = "图像";
 "Its contents stay in your library." = "其中的内容会保留在资料库中。";
 "Keep for %d days" = "保留 %d 天";
@@ -602,3 +601,17 @@
 "lowercase" = "小写";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} 会变为今天的日期，{saat} 变为时间，{pano} 变为拷贝的文本。也可使用 {date}、{time} 和 {clipboard}。";
 "Turn off" = "关闭";
+"A saddlebag for everything you copy" = "装下你所复制的一切的褡裢";
+"The story" = "名字的由来";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "Heybe 是一种有两个口袋的编织褡裢，走远路时搭在马鞍或肩上。这一个挂在你的菜单栏上。图像、文本和链接在挂架上等候，值得留下的则收入资料库。";
+"What it carries" = "里面装着什么";
+"Paste in order" = "按顺序粘贴";
+"Line up what you need, then paste it one by one in any app." = "把需要的内容排好队，再在任意 App 中逐个粘贴。";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "整理 JSON、切换大小写，或生成 slug、Base64 和 URL 编码。";
+"Keep the text you write often, with the date, time and copied text filled in." = "备好常写的文字，日期、时间和已拷贝的文本会自动填入。";
+"Apps it leaves alone" = "排除的 App";
+"Choose the apps whose copies are never saved." = "选择哪些 App 的拷贝内容从不保存。";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "你的拷贝内容只留在这台 Mac 上，绝不会上传。历史记录未加密，请将密码保存在密码管理器中。";
+"Thanks" = "致谢";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "Heybe 源自 ClipBoardLine，而后者源自 Alejandro Buján 的 Tendedero。它是独立项目，未获两者认可，并以 MIT 许可证发布。";
+"Privacy" = "隐私";

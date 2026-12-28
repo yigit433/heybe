@@ -69,7 +69,6 @@
 "History" = "Geçmiş";
 "Image" = "Görsel";
 "Image preview" = "Görsel önizleme";
-"Image, text and link shelves, with a private local library." = "Görsel, metin ve link askıları; bu Mac’te saklanan özel kütüphane.";
 "Images" = "Görseller";
 "Its contents stay in your library." = "İçerikleri kütüphanenizde kalır.";
 "Keep for %d days" = "%d gün tut";
@@ -602,3 +601,17 @@
 "lowercase" = "küçük harf";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} bugünün tarihine, {saat} saate, {pano} kopyalanmış metne dönüşür. {date}, {time} ve {clipboard} da çalışır.";
 "Turn off" = "Kapat";
+"A saddlebag for everything you copy" = "Kopyaladığın her şey için bir heybe";
+"The story" = "Adının hikâyesi";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "Heybe, uzun yolda eyere ya da omuza atılan, iki gözlü dokuma torbadır. Bu heybe ise menü çubuğunda asılı. Görseller, metinler ve linkler askılarında bekler, saklamaya değer olanlar Kütüphane’ye girer.";
+"What it carries" = "Heybede neler var";
+"Paste in order" = "Sıralı yapıştırma";
+"Line up what you need, then paste it one by one in any app." = "Gerekenleri sıraya diz, istediğin uygulamada tek tek yapıştır.";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "JSON’u düzenle, harfleri büyüt küçült; slug, Base64 ve URL kodu üret.";
+"Keep the text you write often, with the date, time and copied text filled in." = "Sık yazdıkların hazır dursun; tarih, saat ve kopyalanan metin kendiliğinden dolsun.";
+"Apps it leaves alone" = "Uygulama kara listesi";
+"Choose the apps whose copies are never saved." = "Kopyaladıkların kaydedilmesin istediğin uygulamaları seç.";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "Kopyaladıkların bu Mac’te kalır, hiçbir yere yüklenmez. Geçmiş şifrelenmez; parolalarını bir parola yöneticisinde sakla.";
+"Thanks" = "Emeği geçenler";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "Heybe, ClipBoardLine’dan; o da Alejandro Buján’ın Tendedero’sundan doğdu. Heybe ayrı bir projedir, ikisi tarafından da onaylanmış değildir ve MIT Lisansı ile paylaşılır.";
+"Privacy" = "Gizlilik";

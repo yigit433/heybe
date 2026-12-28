@@ -69,7 +69,6 @@
 "History" = "기록";
 "Image" = "이미지";
 "Image preview" = "이미지 미리보기";
-"Image, text and link shelves, with a private local library." = "이미지, 텍스트, 링크 선반과 비공개 로컬 라이브러리.";
 "Images" = "이미지";
 "Its contents stay in your library." = "내용은 라이브러리에 보관됩니다.";
 "Keep for %d days" = "%d일 동안 보관";
@@ -602,3 +601,17 @@
 "lowercase" = "소문자";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih}은 오늘 날짜, {saat}은 시각, {pano}는 복사한 텍스트로 바뀝니다. {date}, {time}, {clipboard}도 사용할 수 있습니다.";
 "Turn off" = "끄기";
+"A saddlebag for everything you copy" = "복사한 모든 것을 담는 안장 가방";
+"The story" = "이름 이야기";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "헤이베(heybe)는 먼 길을 갈 때 안장이나 어깨에 걸치는, 주머니가 두 개 달린 직물 가방입니다. 이 Heybe는 메뉴 막대에 걸려 있습니다. 이미지, 텍스트, 링크는 선반에서 기다리고, 간직할 만한 것은 라이브러리로 들어갑니다.";
+"What it carries" = "담긴 것들";
+"Paste in order" = "순서대로 붙여넣기";
+"Line up what you need, then paste it one by one in any app." = "필요한 것을 줄 세운 뒤 어느 앱에서나 하나씩 붙여넣으세요.";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "JSON을 정리하고, 대소문자를 바꾸고, 슬러그, Base64, URL 코드를 만드세요.";
+"Keep the text you write often, with the date, time and copied text filled in." = "자주 쓰는 글을 준비해 두면 날짜, 시간, 복사한 텍스트가 자동으로 채워집니다.";
+"Apps it leaves alone" = "제외할 앱";
+"Choose the apps whose copies are never saved." = "복사 내용을 저장하지 않을 앱을 고르세요.";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "복사한 내용은 이 Mac에만 남으며 업로드되지 않습니다. 기록은 암호화되지 않으니 암호는 암호 관리자에 보관하세요.";
+"Thanks" = "감사의 말";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "Heybe는 ClipBoardLine에서, ClipBoardLine은 Alejandro Buján의 Tendedero에서 나왔습니다. 두 프로젝트의 보증을 받지 않은 별개의 프로젝트이며 MIT 라이선스로 공유됩니다.";
+"Privacy" = "개인정보 보호";

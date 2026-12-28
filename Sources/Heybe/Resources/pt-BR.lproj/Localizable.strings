@@ -69,7 +69,6 @@
 "History" = "Histórico";
 "Image" = "Imagem";
 "Image preview" = "Pré-visualização da imagem";
-"Image, text and link shelves, with a private local library." = "Prateleiras de imagens, textos e links, com uma biblioteca local privada.";
 "Images" = "Imagens";
 "Its contents stay in your library." = "O conteúdo permanece na sua biblioteca.";
 "Keep for %d days" = "Manter por %d dias";
@@ -602,3 +601,17 @@
 "lowercase" = "minúsculas";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} vira a data de hoje, {saat} a hora e {pano} o texto copiado. {date}, {time} e {clipboard} também funcionam.";
 "Turn off" = "Desativar";
+"A saddlebag for everything you copy" = "Um alforje para tudo o que você copia";
+"The story" = "A história do nome";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "Heybe é uma bolsa de tecido com dois compartimentos, levada sobre a sela ou o ombro em viagens longas. Esta fica pendurada na barra de menus. Imagens, textos e links esperam nas prateleiras, e o que vale a pena guardar vai para a Biblioteca.";
+"What it carries" = "O que ela leva";
+"Paste in order" = "Colar em ordem";
+"Line up what you need, then paste it one by one in any app." = "Enfileire o que precisa e cole um a um em qualquer app.";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "Organize JSON, troque maiúsculas e minúsculas ou crie slugs, Base64 e códigos de URL.";
+"Keep the text you write often, with the date, time and copied text filled in." = "Deixe pronto o que você escreve sempre, com data, hora e texto copiado já preenchidos.";
+"Apps it leaves alone" = "Apps ignorados";
+"Choose the apps whose copies are never saved." = "Escolha os apps cujas cópias nunca são salvas.";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "Suas cópias ficam neste Mac e nunca são enviadas. O histórico não é criptografado, então guarde senhas em um gerenciador de senhas.";
+"Thanks" = "Agradecimentos";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "O Heybe nasceu do ClipBoardLine, que nasceu do Tendedero, de Alejandro Buján. É um projeto separado, sem endosso de nenhum dos dois, compartilhado sob a Licença MIT.";
+"Privacy" = "Privacidade";

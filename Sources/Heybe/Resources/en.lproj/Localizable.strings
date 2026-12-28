@@ -69,7 +69,6 @@
 "History" = "History";
 "Image" = "Image";
 "Image preview" = "Image preview";
-"Image, text and link shelves, with a private local library." = "Image, text and link shelves, with a private local library.";
 "Images" = "Images";
 "Its contents stay in your library." = "Its contents stay in your library.";
 "Keep for %d days" = "Keep for %d days";
@@ -602,3 +601,17 @@
 "lowercase" = "lowercase";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too.";
 "Turn off" = "Turn off";
+"A saddlebag for everything you copy" = "A saddlebag for everything you copy";
+"The story" = "The story";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library.";
+"What it carries" = "What it carries";
+"Paste in order" = "Paste in order";
+"Line up what you need, then paste it one by one in any app." = "Line up what you need, then paste it one by one in any app.";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "Tidy up JSON, change case, or make slugs, Base64 and URL codes.";
+"Keep the text you write often, with the date, time and copied text filled in." = "Keep the text you write often, with the date, time and copied text filled in.";
+"Apps it leaves alone" = "Apps it leaves alone";
+"Choose the apps whose copies are never saved." = "Choose the apps whose copies are never saved.";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager.";
+"Thanks" = "Thanks";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License.";
+"Privacy" = "Privacy";

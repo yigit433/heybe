@@ -418,19 +418,11 @@ private struct SettingsView: View {
 
     private var about: some View {
         Group {
-            Section {
-                LabeledContent(L("Application"), value: AppIdentity.name)
-                LabeledContent(L("Version"), value: "\(AppIdentity.version) (\(AppIdentity.build))")
-                Text(L("Image, text and link shelves, with a private local library."))
-                    .foregroundStyle(.secondary)
-            }
+            AboutSettings()
             if model.updates.isConfigured {
                 Section {
                     Button(L("Check for updates…")) { model.section = .updates; model.updates.manualCheck() }
                 }
-            }
-            Section {
-                Button(L("Check upstream releases…")) { NSWorkspace.shared.open(AppDelegate.updatesURL) }
             }
         }
     }

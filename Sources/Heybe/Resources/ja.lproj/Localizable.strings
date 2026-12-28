@@ -69,7 +69,6 @@
 "History" = "履歴";
 "Image" = "画像";
 "Image preview" = "画像プレビュー";
-"Image, text and link shelves, with a private local library." = "画像、テキスト、リンクのシェルフと、プライベートなローカルライブラリ。";
 "Images" = "画像";
 "Its contents stay in your library." = "内容はライブラリに保存されます。";
 "Keep for %d days" = "%d日間保存";
@@ -602,3 +601,17 @@
 "lowercase" = "小文字";
 "{tarih} becomes today's date, {saat} the time and {pano} the copied text. {date}, {time} and {clipboard} work too." = "{tarih} は今日の日付、{saat} は時刻、{pano} はコピーしたテキストになります。{date}、{time}、{clipboard} も使えます。";
 "Turn off" = "オフにする";
+"A saddlebag for everything you copy" = "コピーしたすべてを入れる鞍袋";
+"The story" = "名前の由来";
+"A heybe is a woven bag with two pouches, slung over a saddle or a shoulder on long roads. This one hangs from your menu bar. Images, text and links wait on its shelves, and whatever is worth keeping goes into the Library." = "ヘイベ（heybe）は、長旅で鞍や肩に掛ける、二つの袋が付いた織物のかばんです。このHeybeはメニューバーに掛かっています。画像、テキスト、リンクはシェルフで待ち、残しておきたいものはライブラリに入ります。";
+"What it carries" = "入っているもの";
+"Paste in order" = "順番に貼り付け";
+"Line up what you need, then paste it one by one in any app." = "必要なものを並べて、どのアプリでも一つずつ貼り付けられます。";
+"Tidy up JSON, change case, or make slugs, Base64 and URL codes." = "JSONの整形、大文字と小文字の変換、スラッグ、Base64、URLエンコードに対応します。";
+"Keep the text you write often, with the date, time and copied text filled in." = "よく書く文章を用意しておけば、日付、時刻、コピーしたテキストが自動で入ります。";
+"Apps it leaves alone" = "対象外のアプリ";
+"Choose the apps whose copies are never saved." = "コピーを保存しないアプリを選べます。";
+"Your copies stay on this Mac and are never uploaded. History is not encrypted, so keep passwords in a password manager." = "コピーはこのMacに残り、アップロードされることはありません。履歴は暗号化されないため、パスワードはパスワードマネージャーに保管してください。";
+"Thanks" = "謝辞";
+"Heybe grew out of ClipBoardLine, which grew out of Alejandro Buján’s Tendedero. It is a separate project, not endorsed by either, and is shared under the MIT License." = "HeybeはClipBoardLineから生まれ、ClipBoardLineはAlejandro Buján氏のTendederoから生まれました。どちらからも承認を受けていない独立したプロジェクトで、MITライセンスで公開しています。";
+"Privacy" = "プライバシー";
