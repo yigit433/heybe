@@ -73,6 +73,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let clipboardSource { return ClipboardWatcher(source: clipboardSource, folder: line.historyFiles.inbox, onImage: callback, isExcluded: isExcluded) }
         return ClipboardWatcher(onImage: callback, isExcluded: isExcluded)
     }()
+    private lazy var screenshotAutoCopy = ScreenshotAutoCopy { [weak self] url in
+        guard let self, !self.isPasting, let items = try? ClipboardTransfer.imageItems([url]) else { return false }
+        return ClipboardTransfer.write(items, to: self.isolatedCopyBoard ?? .general)
+    }
     private var signalSources: [DispatchSourceSignal] = []
     private var hotKey: HotKey?
     private var copyHotKey: HotKey?
@@ -381,7 +385,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         safetyWatcher?.stop()
         safetyWatcher = nil
         watcher = ScreenshotWatcher(
-            onNew: { [weak self] url in self?.hangCapture(url) },
+            onNew: { [weak self] url in self?.hangScreenshot(url) },
             onChange: { [weak self] in self?.line.prune() })
         watcher.start()
         if Inbox.isEnabled, watcher.folder.standardizedFileURL != ScreenshotWatcher.desktop.standardizedFileURL {
@@ -389,7 +393,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                 folder: ScreenshotWatcher.desktop,
                 onNew: { [weak self] url in
                     log.notice("Screenshot landed on the Desktop despite inbox mode: \(url.lastPathComponent, privacy: .public)")
-                    self?.hangCapture(url)
+                    self?.hangScreenshot(url)
                 },
                 onChange: { [weak self] in self?.line.prune() })
             safety.start()
@@ -464,11 +468,28 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if alert.runModal() == .alertFirstButtonReturn { setInbox(true) }
     }
 
-    /// Watching the clipboard remains opt in through Settings.
-    private func setClipboard(_ on: Bool) {
-        ClipboardWatcher.isEnabled = on
-        if on { clipboardWatcher.start() } else { clipboardWatcher.stop() }
+    /// Watching the clipboard for images and text remains opt in, through the
+    /// menu or Settings. Turning a source on also shows its shelf; otherwise
+    /// the copies would be collected where nobody sees them.
+    func setCapture(_ shelf: Shelf, _ on: Bool) {
+        switch shelf {
+        case .images:
+            ClipboardWatcher.isEnabled = on
+            if on { clipboardWatcher.start() } else { clipboardWatcher.stop() }
+        case .texts: TextClipboardWatcher.isEnabled = on; refreshTextSources()
+        case .links: LinkHistory.isEnabled = on; refreshTextSources()
+        }
+        if on { line.setShelfVisible(shelf, visible: true) }
         updateStatusIcon()
+    }
+
+    /// Checked only when new copies are collected and can be seen.
+    private func captureItem(_ title: String, _ shelf: Shelf, isEnabled: Bool) -> NSMenuItem {
+        let on = isEnabled && line.presentation.shelves.contains(shelf)
+        let item = ClosureMenuItem(title) { [weak self] in self?.setCapture(shelf, !on) }
+        item.state = on ? .on : .off
+        item.isEnabled = startupError == nil
+        return item
     }
 
     /// Quitting from the menu or logging out runs applicationWillTerminate.
@@ -522,21 +543,28 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     // MARK: The capture flying to the line
 
+    /// A screenshot that went straight to the clipboard is about to be pasted,
+    /// so the line shows it without taking the keyboard from the app in front.
+    func hangScreenshot(_ url: URL) {
+        let copied = screenshotAutoCopy.receive(url)
+        hangCapture(url, takesFocus: !copied)
+    }
+
     /// A new screenshot lifts off from where it was taken and flies to its
     /// place on the line. Without a known capture area it simply drops in.
-    func hangCapture(_ url: URL) {
+    func hangCapture(_ url: URL, takesFocus: Bool = true) {
         guard line.presentation.shelves.contains(.images) else {
             line.hang(url)
             return
         }
         if !isRevealed && Self.peeksAtNew && !isPasting {
-            withPasteTargetForFocusHandoff { presentCapture(url) }
+            withPasteTargetForFocusHandoff { presentCapture(url, takesFocus: takesFocus) }
         } else {
-            presentCapture(url)
+            presentCapture(url, takesFocus: takesFocus)
         }
     }
 
-    private func presentCapture(_ url: URL) {
+    private func presentCapture(_ url: URL, takesFocus: Bool) {
         let from = captureRect(of: url)
         let screen = from.flatMap { from in
             NSScreen.screens.first { NSMouseInRect(CGPoint(x: from.midX, y: from.midY), $0.frame, false) }
@@ -556,7 +584,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // the user's selection on a line that was already open.
         if !wasRevealed {
             line.selectFirstShelfItems(line.presentation.shelves)
-            if isRevealed && !ownsKeyboardFocus() && !isPasting {
+            if takesFocus && isRevealed && !ownsKeyboardFocus() && !isPasting {
                 focusLine()
                 // Keep the timed peek until a browsing key is used. Enter or
                 // Space then promotes it to the normal keyboard session.
@@ -1060,6 +1088,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             menu.addItem(ClosureMenuItem(L("Clear paste queue")) { [weak self] in self?.tools.queue.clear() })
             menu.addItem(.separator())
         }
+        menu.addItem(.separator())
+        menu.addItem(captureItem(L("Hang copied images"), .images, isEnabled: ClipboardWatcher.isEnabled))
+        menu.addItem(captureItem(L("Hang copied text"), .texts, isEnabled: TextClipboardWatcher.isEnabled))
+        menu.addItem(captureItem(L("Capture copied links"), .links, isEnabled: LinkHistory.isEnabled))
+        menu.addItem(.separator())
         menu.addItem(ClosureMenuItem(L("Open screenshots folder")) { [weak self] in
             guard let self else { return }
             NSWorkspace.shared.open(self.watcher?.folder ?? self.line.historyFiles.inbox)
@@ -1105,13 +1138,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             }
             model.onCommands = { [weak self] in self?.showCommands(origin: .application) }
             model.setSize = { [weak self] in self?.setSize($0) }
-            model.setImages = { [weak self] in self?.setClipboard($0) }
-            model.setTexts = { [weak self] on in
-                TextClipboardWatcher.isEnabled = on
-                self?.refreshTextSources()
-                self?.updateStatusIcon()
-            }
-            model.setLinks = { [weak self] on in LinkHistory.isEnabled = on; self?.refreshTextSources(); self?.updateStatusIcon() }
+            model.setImages = { [weak self] in self?.setCapture(.images, $0) }
+            model.setTexts = { [weak self] in self?.setCapture(.texts, $0) }
+            model.setLinks = { [weak self] in self?.setCapture(.links, $0) }
             model.setMetadata = { [weak self] on in LinkMetadataService.isEnabled = on; if !on { self?.metadataService?.stop() } else { self?.metadataService?.request(self?.line.links.entries.map(\.id) ?? []) } }
             model.setLibraryShortcut = { [weak self] in self?.registerLibraryShortcut($0) }
             model.recordLibraryShortcut = { [weak self] in self?.recordLibraryShortcut() }

@@ -61,10 +61,16 @@ Heybe also has its own icon and "Kilim" colors, runs only on the Mac, and keeps 
 
 ## Requirements
 - macOS 14 or later
+- For the ready-made download: a Mac with Apple silicon
 - To build: a Swift toolchain (the Xcode Command Line Tools are enough) and Python 3
 
 ## Installation
-There is no ready-made download yet, so Heybe is built from source:
+1. Download the zip from the [latest release](https://github.com/yigit433/heybe/releases/latest) and unzip it.
+2. Move `Heybe.app` to your Applications folder and open it.
+3. The app is not notarized by Apple, so macOS blocks the first launch. Allow it in **System Settings → Privacy & Security →
+   Open Anyway**.
+
+### Build from source
 
 ```bash
 git clone https://github.com/yigit433/heybe.git
@@ -76,14 +82,17 @@ open build/Heybe.app
 The first build downloads the pinned [Sparkle](https://sparkle-project.org/) release. To keep the app, move
 `build/Heybe.app` to your Applications folder.
 
-Heybe does not check for updates. To update, run `git pull` and build again. The app is signed ad hoc, so macOS may ask for
-the Accessibility permission again after a rebuild.
+### Updating
+Heybe does not check for updates. Download the new release, or run `git pull` and build again. The app is signed ad hoc, so
+macOS may ask for the Accessibility permission again after an update.
 
 ## Getting started
 1. Open Heybe. It lives in the menu bar and asks once whether it should handle your screenshots; both answers are fine and
    you can change it later.
-2. In **Settings → Sources**, turn on images and texts. Both start off, while single web links are collected from the start.
-3. Copy something and press `⌃⌥T` to see the shelves.
+2. In the menu bar menu, tick **Hang copied images** and **Hang copied text**. Both start off, and turning one on also shows
+   its shelf. **Capture copied links** shows the shelf for single web links.
+3. Copy something and press `⌃⌥T` to see the shelves. New screenshots are also put on the clipboard, ready to paste; you can
+   turn that off in **Settings → Sources**.
 4. To paste into other apps, allow Heybe in **System Settings → Privacy & Security → Accessibility**. Without this
    permission Heybe can still copy.
 

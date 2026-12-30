@@ -324,10 +324,11 @@ final class ScreenshotWatcher {
               values.isRegularFile == true, values.isSymbolicLink != true else { return false }
         if isRecordingFile(url) { return acceptsRecordings }
         guard Self.imageExtensions.contains(url.pathExtension.lowercased()) else { return false }
-        return onlyTaggedScreenshots ? isScreenCapture(url) : true
+        return onlyTaggedScreenshots ? Self.isScreenCapture(url) : true
     }
 
-    private func isScreenCapture(_ url: URL) -> Bool {
+    /// Whether macOS tagged the file as a screenshot.
+    static func isScreenCapture(_ url: URL) -> Bool {
         url.withUnsafeFileSystemRepresentation { path in
             guard let path else { return false }
             return getxattr(path, "com.apple.metadata:kMDItemIsScreenCapture", nil, 0, 0, 0) >= 0

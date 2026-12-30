@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text.";
 "Copy" = "Copy";
 "Copy latest image" = "Copy latest image";
+"Copy new screenshots to the clipboard" = "Copy new screenshots to the clipboard";
 "Copy-latest shortcut" = "Copy-latest shortcut";
 "Could not change the login setting" = "Could not change the login setting";
 "Could not copy selected items" = "Could not copy selected items";

@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "Nüsxələr yerli olaraq saxlanılır. Mətn və keçidlər səssizcə tutulur. Tək veb ünvanı Keçidlər bölməsinə düşür; abzaslar mətn kimi qalır.";
 "Copy" = "Kopyala";
 "Copy latest image" = "Ən son şəkli kopyala";
+"Copy new screenshots to the clipboard" = "Yeni ekran şəkillərini mübadilə buferinə kopyala";
 "Copy-latest shortcut" = "Ən sonuncunu kopyalamaq üçün qısayol";
 "Could not change the login setting" = "Giriş ayarını dəyişmək alınmadı";
 "Could not copy selected items" = "Seçilmiş elementləri kopyalamaq mümkün olmadı";

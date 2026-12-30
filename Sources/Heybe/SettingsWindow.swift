@@ -274,6 +274,7 @@ private struct SettingsView: View {
             Section {
                 Toggle(L("Handle screenshots"), isOn: model.binding(get: { Inbox.isEnabled }, set: model.setScreenshots))
                     .disabled(!model.allowsSystemChanges)
+                Toggle(L("Copy new screenshots to the clipboard"), isOn: model.binding(get: { ScreenshotAutoCopy.isEnabled }, set: { ScreenshotAutoCopy.isEnabled = $0 }))
             } header: { Text(L("Screenshots")) } footer: {
                 Text(L("Screenshots hang instantly and skip the Desktop. Your macOS screenshot settings are restored when the app quits."))
             }

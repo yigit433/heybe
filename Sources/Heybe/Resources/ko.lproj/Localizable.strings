@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "복사본은 로컬에 저장됩니다. 텍스트와 링크는 알림 없이 캡처됩니다. 웹 주소 하나는 링크에, 문단은 텍스트로 저장됩니다.";
 "Copy" = "복사하기";
 "Copy latest image" = "최신 이미지 복사";
+"Copy new screenshots to the clipboard" = "새 스크린샷을 클립보드에 복사";
 "Copy-latest shortcut" = "최신 항목 복사 단축키";
 "Could not change the login setting" = "로그인 설정을 변경할 수 없음";
 "Could not copy selected items" = "선택한 항목을 복사할 수 없습니다";

@@ -16,6 +16,7 @@ Heybe keeps its files in `~/Library/Application Support/Heybe/Screenshots/` and 
 
 - Image and text clipboard capture are separate controls and are opt-in in the macOS implementation. Recognized private clipboard markers are skipped; not every application marks confidential data. A copy consisting only of a checksum-valid payment card number or IBAN is skipped; the same value inside longer text is kept. Beyond that, the watcher cannot infer that an arbitrary value is a password or token.
 - Apps listed under Settings → Sources → Never save copies from are skipped before the clipboard data is read. macOS does not report which app wrote the clipboard, so Heybe goes by the app that was in front, plus the source marker some apps add. A browser is one app: single websites cannot be excluded. Screenshots are not covered.
+- New screenshots are put on the clipboard, replacing what was there, unless you turn this off under Settings → Sources.
 - A snippet with `{pano}` or `{clipboard}` reads the current clipboard text when you insert it, unless its app marked it as private.
 - Standalone URL capture and link enrichment are separate settings. Link enrichment is off until you turn it on. If you enable it, enrichment can request the saved URL from its website. YouTube previews use YouTube's public oEmbed/thumbnail services. Those services can see the request and your network address. Disable link previews to avoid these requests.
 - macOS automatic metadata requests require HTTPS and reject credentials, known secret query parameters and private/reserved network destinations. Each DNS result and redirect is checked; connections use the checked IP with the original hostname for TLS validation. Preview HTML is not executed. A blocked or unsupported preview leaves the saved link available to open yourself.
@@ -35,6 +36,7 @@ Heybe dosyalarını `~/Library/Application Support/Heybe/Screenshots/` klasörü
 
 - macOS'ta görsel ve metin yakalama ayrı, isteğe bağlı ayarlardır. Bilinen özel pano işaretleri atlanır; her uygulama hassas içeriği işaretlemez.
 - Ayarlar → Kaynaklar'daki kara listede olan uygulamaların kopyaları, pano verisi okunmadan atlanır. macOS panoya hangi uygulamanın yazdığını bildirmez; Heybe öndeki uygulamaya ve bazı uygulamaların eklediği kaynak işaretine bakar. Tarayıcı tek bir uygulamadır, siteler ayrı ayrı engellenemez. Ekran görüntüleri kapsam dışıdır.
+- Yeni ekran görüntüleri panoya kopyalanır ve oradakinin yerini alır; Ayarlar → Kaynaklar'dan kapatabilirsiniz.
 - `{pano}` içeren bir hazır metin, eklendiği anda panodaki metni okur; uygulaması özel olarak işaretlediyse okumaz.
 - Link yakalama ve link önizlemesi ayrı ayarlardır. Önizleme siz açana kadar kapalıdır. Açarsanız ilgili siteye veya YouTube'a ağ isteği gönderebilir; istemiyorsanız kapalı bırakın.
 - macOS'taki otomatik metadata HTTPS gerektirir; kimlik bilgilerini, bilinen hassas sorgu alanlarını ve özel/rezerve ağ adreslerini reddeder. DNS cevapları ve yönlendirmeler denetlenir; bağlantı denetlenmiş IP'ye, TLS doğrulaması özgün alan adına göre yapılır. Önizleme HTML'i çalıştırılmaz. Önizleme engellenirse kaydettiğiniz link kendiniz açabilmeniz için korunur.

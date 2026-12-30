@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "コピーはローカルに保存されます。テキストとリンクは通知なしで取得されます。ウェブアドレスが1つだけなら「リンク」に、段落はテキストとして保存されます。";
 "Copy" = "コピー";
 "Copy latest image" = "最新の画像をコピー";
+"Copy new screenshots to the clipboard" = "新しいスクリーンショットをクリップボードにコピー";
 "Copy-latest shortcut" = "最新の項目をコピーするショートカット";
 "Could not change the login setting" = "ログイン時の設定を変更できませんでした";
 "Could not copy selected items" = "選択した項目をコピーできませんでした";

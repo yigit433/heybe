@@ -1,8 +1,8 @@
 {
   "upstreamRepository": "https://github.com/orkunisitmak/clipboardline",
   "upstreamCommit": "c9471003d4581bc2bedc7b00806792917278743a",
-  "forkVersion": "1.0.0",
-  "buildNumber": "1",
+  "forkVersion": "1.0.1",
+  "buildNumber": "2",
   "ancestor": {
     "repository": "https://github.com/alejandrobujan/tendedero",
     "tag": "v1.5.0",

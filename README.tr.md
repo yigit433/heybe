@@ -65,7 +65,13 @@ kapalıdır.
 - Derlemek için Swift araç zinciri (Xcode Komut Satırı Araçları yeterli) ve Python 3
 
 ## Kurulum
-Henüz hazır bir indirme yok; Heybe kaynak koddan derlenir:
+1. [Son sürümün](https://github.com/yigit433/heybe/releases/latest) zip dosyasını indirip açın. Hazır indirme, Apple silicon
+   işlemcili Mac'ler içindir.
+2. `Heybe.app` dosyasını Uygulamalar klasörüne taşıyıp açın.
+3. Uygulama Apple tarafından onaylanmadığı (notarize edilmediği) için macOS ilk açılışı engeller. **Sistem Ayarları → Gizlilik
+   ve Güvenlik → Yine de Aç** ile izin verin.
+
+### Kaynaktan derleme
 
 ```bash
 git clone https://github.com/yigit433/heybe.git
@@ -77,15 +83,17 @@ open build/Heybe.app
 İlk derleme, sürümü sabitlenmiş [Sparkle](https://sparkle-project.org/) paketini indirir. Uygulamayı kalıcı olarak kullanmak
 için `build/Heybe.app` dosyasını Uygulamalar klasörüne taşıyın.
 
-Heybe güncelleme denetimi yapmaz. Güncellemek için `git pull` çalıştırıp yeniden derleyin. Uygulama geçici (ad hoc) imzalıdır;
-bu yüzden yeniden derlemeden sonra macOS, Erişilebilirlik iznini tekrar isteyebilir.
+### Güncelleme
+Heybe güncelleme denetimi yapmaz. Yeni sürümü indirin ya da `git pull` çalıştırıp yeniden derleyin. Uygulama geçici (ad hoc)
+imzalıdır; bu yüzden güncellemeden sonra macOS, Erişilebilirlik iznini tekrar isteyebilir.
 
 ## Başlarken
 1. Heybe'yi açın. Menü çubuğunda durur ve ekran görüntülerinizi yönetip yönetmeyeceğini bir kez sorar. İstediğinizi
    seçebilir, sonra değiştirebilirsiniz.
-2. **Ayarlar → Kaynaklar**'da görselleri ve metinleri açın. İkisi de kapalı gelir; tek başına kopyalanan web linkleri baştan
-   toplanır.
-3. Bir şey kopyalayın ve askıları görmek için `⌃⌥T`'ye basın.
+2. Menü çubuğundaki menüden kopyalanan görselleri ve metinleri asmayı işaretleyin. İkisi de kapalı gelir; açtığınızın askısı
+   da görünür. Aynı yerden tek başına kopyalanan web linklerinin askısını da açabilirsiniz.
+3. Bir şey kopyalayın ve askıları görmek için `⌃⌥T`'ye basın. Yeni ekran görüntüleri yapıştırmaya hazır olarak panoya da
+   kopyalanır; bunu **Ayarlar → Kaynaklar**'dan kapatabilirsiniz.
 4. Başka uygulamalara yapıştırmak için **Sistem Ayarları → Gizlilik ve Güvenlik → Erişilebilirlik**'te Heybe'ye izin verin.
    İzin olmadan da kopyalayabilirsiniz.
 
