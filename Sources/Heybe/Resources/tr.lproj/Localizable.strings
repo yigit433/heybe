@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "Kopyalar bu Mac’te saklanır. Metin ve link yakalama askıyı açmaz. Tek web adresi Linkler’e gider; paragraflar metin olarak kalır.";
 "Copy" = "Kopyala";
 "Copy latest image" = "Son görseli kopyala";
+"Copy new screenshots to the clipboard" = "Yeni ekran görüntülerini panoya kopyala";
 "Copy-latest shortcut" = "Son görseli kopyalama kısayolu";
 "Could not change the login setting" = "Giriş ayarı değiştirilemedi";
 "Could not copy selected items" = "Seçili öğeler kopyalanamadı";

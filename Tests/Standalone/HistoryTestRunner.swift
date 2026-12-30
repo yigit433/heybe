@@ -156,6 +156,7 @@ enum HistoryTestRunner {
         let previewRemoval = PreviewRemovalTests()
         let tests = ImageHistoryTests()
         let settings = SettingsTests()
+        let captureConvenience = CaptureConvenienceTests()
         let favorites = FavoritesTests()
         let textZoom = TextAndZoomTests()
         let unifiedMarkup = UnifiedMarkupToolbarTests()
@@ -627,6 +628,10 @@ enum HistoryTestRunner {
             ("testFastScrollDiscardsIntermediateWorkAndLoadsLatestRangeOffMainThread", interactions.testFastScrollDiscardsIntermediateWorkAndLoadsLatestRangeOffMainThread),
             ("testThumbnailBudgetDoesNotContinuouslyDecodeAnOversizedRange", interactions.testThumbnailBudgetDoesNotContinuouslyDecodeAnOversizedRange),
             ("testRecycledCardsDoNotReplayArrivalAnimations", interactions.testRecycledCardsDoNotReplayArrivalAnimations),
+            ("testLineComesDownOverFullScreenAppsUnlessTurnedOff", captureConvenience.testLineComesDownOverFullScreenAppsUnlessTurnedOff),
+            ("testOnlyTaggedScreenshotsAreCopied", captureConvenience.testOnlyTaggedScreenshotsAreCopied),
+            ("testCopiedScreenshotIsOnTheClipboardAndLeavesTheKeyboardAlone", captureConvenience.testCopiedScreenshotIsOnTheClipboardAndLeavesTheKeyboardAlone),
+            ("testTurningASourceOnShowsItsShelf", captureConvenience.testTurningASourceOnShowsItsShelf),
             ("testOpeningSettingsPreservesPreferencesHistoryAndSelection", settings.testOpeningSettingsPreservesPreferencesHistoryAndSelection),
             ("testSettingsBindingsApplyAppearanceWithoutMovingFocusOrDroppingHistory", settings.testSettingsBindingsApplyAppearanceWithoutMovingFocusOrDroppingHistory),
             ("testCompactMenuIdentifiesTheAppAndKeepsDailyActions", settings.testCompactMenuIdentifiesTheAppAndKeepsDailyActions),

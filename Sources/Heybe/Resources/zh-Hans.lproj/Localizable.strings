@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "复制内容保存在本地。文本和链接会在后台静默捕获。单个网址会归入“链接”；段落仍作为文本。";
 "Copy" = "复制";
 "Copy latest image" = "复制最新图像";
+"Copy new screenshots to the clipboard" = "将新截图拷贝到剪贴板";
 "Copy-latest shortcut" = "复制最新图像的快捷键";
 "Could not change the login setting" = "无法更改登录项设置";
 "Could not copy selected items" = "无法复制所选项目";

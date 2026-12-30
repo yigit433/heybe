@@ -37,6 +37,7 @@
 "Copies are saved locally. Text and link capture is silent. A single web address goes to Links; paragraphs stay as text." = "As cópias são salvas localmente. A captura de texto e links é silenciosa. Um único endereço da web vai para Links; parágrafos permanecem como texto.";
 "Copy" = "Copiar";
 "Copy latest image" = "Copiar a imagem mais recente";
+"Copy new screenshots to the clipboard" = "Copiar novas capturas de tela para a área de transferência";
 "Copy-latest shortcut" = "Atalho para copiar a mais recente";
 "Could not change the login setting" = "Não foi possível alterar a abertura ao iniciar sessão";
 "Could not copy selected items" = "Não foi possível copiar os itens selecionados";
