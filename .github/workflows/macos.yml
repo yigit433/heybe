@@ -4,6 +4,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  # release.yml publishes exactly what these checks passed.
+  workflow_call:
 permissions:
   contents: read
 jobs:
@@ -25,3 +27,15 @@ jobs:
         run: bash scripts/build-app.sh
       - name: Verify signature
         run: codesign --verify --deep --strict "build/Heybe.app"
+      - name: Package
+        run: |
+          version="$(python3 -c "import json; print(json.load(open('release-version.json'))['version'])")"
+          mkdir dist
+          ditto -c -k --keepParent build/Heybe.app "dist/Heybe-$version-$(uname -m).zip"
+          cd dist && shasum -a 256 *.zip > SHA256SUMS.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: Heybe
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14

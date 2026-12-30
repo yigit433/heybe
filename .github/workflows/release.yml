@@ -1,0 +1,40 @@
+name: Release
+# Push an annotated tag such as v1.0.1. Its message becomes the release notes.
+on:
+  push:
+    tags: ["v*.*.*"]
+permissions:
+  contents: read
+jobs:
+  version:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: The tag must match the version files
+        run: python3 scripts/check-release-version.py --expected-version "${GITHUB_REF_NAME#v}"
+  build:
+    needs: version
+    uses: ./.github/workflows/macos.yml
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Publish the tested build
+        run: |
+          # checkout leaves a tag without its message, so fetch the real one.
+          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+          gh run download "$GITHUB_RUN_ID" --name Heybe --dir dist
+          (cd dist && sha256sum --check SHA256SUMS.txt)
+          git tag -l --format='%(contents)' "$GITHUB_REF_NAME" > notes.md
+          gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "Heybe ${GITHUB_REF_NAME#v}" --notes-file notes.md
